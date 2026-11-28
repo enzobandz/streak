@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_luxury_kitchen.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_luxury_kitchen~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

@@ -195,7 +195,8 @@ public struct LevelGenerator: Sendable {
         }
 
         // 4. Pile centres.
-        let piles = max(1, min(8, spec.pileCount))
+        // More piles for bigger rooms so clutter covers the floor instead of forming towers.
+        let piles = max(1, min(8, spec.pileCount + planned.count / 14))
         var centers: [(Int, Int)] = []
         let cols = piles <= 2 ? piles : (piles <= 4 ? 2 : 3)
         let rows = (piles + cols - 1) / cols
@@ -224,7 +225,7 @@ public struct LevelGenerator: Sendable {
                 layer += 1
             }
         }
-        let spread = 70 + (100 - max(0, min(100, spec.density))) * 2
+        let spread = 150 + (100 - max(0, min(100, spec.density))) * 26 / 10
         var placed: [(x: Int, y: Int, r: Int, idx: Int)] = []
         var pileCursor = rng.int(piles)
         for pi in placementOrder where inCompartment[pi] < 0 {

@@ -298,72 +298,107 @@ final class ModesTests: XCTestCase {
     }
 }
 
-@MainActor
+/// GameSession is @MainActor. Test bodies hop to the main actor explicitly (a class-level
+/// @MainActor annotation trips a Linux XCTest discovery bug).
 final class SessionTests: XCTestCase {
-    func testTapUndoRestart() throws {
-        let s = try GameSession(ref: .pack(.classic, index: 0), level: Fixture.simple())
-        guard case .applied = s.tap(piece: 3) else { return XCTFail() }
-        XCTAssertEqual(s.state.tray, [3])
-        XCTAssertTrue(s.undo())
-        XCTAssertTrue(s.state.tray.isEmpty)
-        XCTAssertEqual(s.undosUsed, 1)
-        s.tap(piece: 0); s.restart()
-        XCTAssertEqual(s.state, s.rules.initialState())
+    func testTapUndoRestart() async throws {
+        try await MainActor.run {
+            let s = try GameSession(ref: .pack(.classic, index: 0), level: Fixture.simple())
+            guard case .applied = s.tap(piece: 3) else { return XCTFail() }
+            XCTAssertEqual(s.state.tray, [3])
+            XCTAssertTrue(s.undo())
+            XCTAssertTrue(s.state.tray.isEmpty)
+            XCTAssertEqual(s.undosUsed, 1)
+            s.tap(piece: 0); s.restart()
+            XCTAssertEqual(s.state, s.rules.initialState())
+        }
     }
 
-    func testShieldRefusesOverflowAndContinueWorks() throws {
-        var pieces = ["mug", "mug", "mug", "plate", "plate", "plate", "apple", "apple", "apple"].enumerated().map { Fixture.piece($1, $0) }
-        for m in 0..<3 { pieces[m].blockers = [6] }
-        let l = Fixture.level(pieces, [(.kind("mug"), 3), (.kind("plate"), 3), (.kind("apple"), 3)], slots: 1, tray: 3)
-        let s = try GameSession(ref: .pack(.classic, index: 0), level: l, shield: true)
-        s.tap(piece: 3); s.tap(piece: 4)
-        s.tap(piece: 5)
-        XCTAssertEqual(s.outcome, .lost(.noRoom))
-        XCTAssertTrue(s.continueWithExtraSlot())
-        XCTAssertEqual(s.outcome, .playing)
-        XCTAssertEqual(s.trayCapacity, 4)
-        XCTAssertEqual(s.boostersUsed, 1)
+    func testShieldRefusesOverflowAndContinueWorks() async throws {
+        try await MainActor.run {
+            var pieces = ["mug", "mug", "mug", "plate", "plate", "plate", "apple", "apple", "apple"].enumerated().map { Fixture.piece($1, $0) }
+            for m in 0..<3 { pieces[m].blockers = [6] }
+            let l = Fixture.level(pieces, [(.kind("mug"), 3), (.kind("plate"), 3), (.kind("apple"), 3)], slots: 1, tray: 3)
+            let s = try GameSession(ref: .pack(.classic, index: 0), level: l, shield: true)
+            s.tap(piece: 3); s.tap(piece: 4)
+            s.tap(piece: 5)
+            XCTAssertEqual(s.outcome, .lost(.noRoom))
+            XCTAssertTrue(s.continueWithExtraSlot())
+            XCTAssertEqual(s.outcome, .playing)
+            XCTAssertEqual(s.trayCapacity, 4)
+            XCTAssertEqual(s.boostersUsed, 1)
+        }
     }
 
     func testHintAndHonestUndoAdvice() async throws {
-        let s = try GameSession(ref: .pack(.classic, index: 0), level: Fixture.simple())
+        let s = try await MainActor.run { try GameSession(ref: .pack(.classic, index: 0), level: Fixture.simple()) }
         let h = await s.requestHint()
         guard case .move = h else { return XCTFail("expected a move hint, got \(h)") }
-        XCTAssertEqual(s.hintsUsed, 1)
+        let used = await MainActor.run { s.hintsUsed }
+        XCTAssertEqual(used, 1)
 
-        // Park two plates in a 2-slot tray scenario that dead-ends, then ask.
         var pieces = ["mug", "mug", "mug", "plate", "plate", "plate", "apple", "apple", "apple"].enumerated().map { Fixture.piece($1, $0) }
         pieces[0].blockers = [6, 7, 8]
         let l = Fixture.level(pieces, [(.kind("mug"), 3), (.kind("apple"), 3), (.kind("plate"), 3)], slots: 1, tray: 3)
-        let t = try GameSession(ref: .pack(.classic, index: 1), level: l, shield: true)
-        t.tap(piece: 3); t.tap(piece: 4) // two plates parked: now apples (3) can't all fit
+        let t = try await MainActor.run { () throws -> GameSession in
+            let t = try GameSession(ref: .pack(.classic, index: 1), level: l, shield: true)
+            t.tap(piece: 3); t.tap(piece: 4) // two plates parked: now the three apples can't all fit
+            return t
+        }
         let advice = await t.requestHint()
-        XCTAssertEqual(advice, .undo(1), "one undo frees enough tray space")
+        // After one undo the tray would still need room for a plate plus three apples (4 > 3);
+        // two undos empty it, so the honest answer is 2.
+        XCTAssertEqual(advice, .undo(2))
     }
 
-    func testSaveRestoreReproducesState() throws {
+    func testSaveRestoreReproducesState() async throws {
         let gen = try LevelGenerator().generate(CampaignPlanner.classic(44).spec, seed: 4, id: "r")
-        let s = try GameSession(ref: .pack(.classic, index: 43), level: gen.level)
-        for m in gen.level.solution!.prefix(9) { s.perform(m) }
-        let saved = s.savedRun()
-        let data = try JSONEncoder().encode(saved)
-        let restored = GameSession.restore(try JSONDecoder().decode(SavedRun.self, from: data), level: gen.level, shield: true)
-        XCTAssertEqual(restored?.state, s.state)
+        try await MainActor.run {
+            let s = try GameSession(ref: .pack(.classic, index: 43), level: gen.level)
+            for m in gen.level.solution!.prefix(9) { s.perform(m) }
+            let saved = s.savedRun()
+            let data = try JSONEncoder().encode(saved)
+            let restored = GameSession.restore(try JSONDecoder().decode(SavedRun.self, from: data), level: gen.level, shield: true)
+            XCTAssertEqual(restored?.state, s.state)
+        }
     }
 
-    func testSpeedTimer() throws {
+    func testSpeedTimer() async throws {
         let level = try XCTUnwrap(ProceduralLevels.make(ProceduralLevels.speedPlan(seed: 8)))
-        let s = try GameSession(ref: .speed(seed: 8), level: level)
-        XCTAssertNotNil(s.timeLimit)
-        s.tick(seconds: s.timeLimit! + 1)
-        XCTAssertEqual(s.outcome, .lost(.timeUp))
+        try await MainActor.run {
+            let s = try GameSession(ref: .speed(seed: 8), level: level)
+            XCTAssertNotNil(s.timeLimit)
+            s.tick(seconds: s.timeLimit! + 1)
+            XCTAssertEqual(s.outcome, .lost(.timeUp))
+        }
     }
 
-    func testResultCountsCollectedObjects() throws {
-        let s = try GameSession(ref: .pack(.classic, index: 0), level: Fixture.simple())
-        for p in [0, 1, 2, 3, 4, 5] { s.tap(piece: p) }
-        let r = s.result()
-        XCTAssertTrue(r.won)
-        XCTAssertEqual(r.collected, ["mug": 3, "plate": 3])
+    func testResultCountsCollectedObjects() async throws {
+        try await MainActor.run {
+            let s = try GameSession(ref: .pack(.classic, index: 0), level: Fixture.simple())
+            for p in [0, 1, 2, 3, 4, 5] { s.tap(piece: p) }
+            let r = s.result()
+            XCTAssertTrue(r.won)
+            XCTAssertEqual(r.collected, ["mug": 3, "plate": 3])
+        }
+    }
+}
+
+final class SaveCompatibilityTests: XCTestCase {
+    /// A save from an older version (missing newer fields) must still load with defaults.
+    func testOldSavesMissingFieldsStillDecode() throws {
+        let json = #"{"version":1,"profile":{"coins":42,"xp":10},"settings":{"musicVolume":0.1}}"#
+        let f = try JSONDecoder().decode(SaveFile.self, from: Data(json.utf8))
+        XCTAssertEqual(f.profile.coins, 42)
+        XCTAssertEqual(f.profile.hints, PlayerProfile().hints)
+        XCTAssertEqual(f.settings.musicVolume, 0.1)
+        XCTAssertEqual(f.settings.mistakeShield, true)
+        XCTAssertTrue(f.processedTransactions.isEmpty)
+    }
+
+    func testEmptyObjectDecodesToDefaults() throws {
+        let f = try JSONDecoder().decode(SaveFile.self, from: Data("{}".utf8))
+        XCTAssertEqual(f.profile, PlayerProfile())
+        XCTAssertEqual(f.settings, Settings())
     }
 }

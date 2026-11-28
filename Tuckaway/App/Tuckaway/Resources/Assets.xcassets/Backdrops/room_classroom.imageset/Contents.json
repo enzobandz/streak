@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_classroom.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_classroom~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

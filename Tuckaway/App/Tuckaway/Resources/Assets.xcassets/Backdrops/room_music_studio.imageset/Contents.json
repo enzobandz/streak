@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_music_studio.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_music_studio~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

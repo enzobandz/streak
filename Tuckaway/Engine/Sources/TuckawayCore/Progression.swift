@@ -74,7 +74,8 @@ public struct LevelResult: Hashable, Codable, Sendable {
     }
 }
 
-public enum BoosterKind: String, Codable, CaseIterable, Sendable, CodingKeyRepresentable {
+public enum BoosterKind: String, Codable, CaseIterable, Sendable, CodingKeyRepresentable, Identifiable {
+    public var id: String { rawValue }
     /// +1 tray slot for the current level only (clearly labelled as temporary).
     case extraSlot
     /// Fills the leftmost open container with matching items from anywhere on the field.
@@ -157,6 +158,36 @@ public struct PlayerProfile: Codable, Hashable, Sendable {
     public var claimedMilestones: Set<String> = []
 
     public init() {}
+
+    private enum CodingKeys: String, CodingKey {
+        case xp, coins, hints, boosters, progress, stars, bestSeconds, discovered, achievements, playStreak, dailyStreak
+        case dailyResults, missions, weekly, decor, stats, installDay, lastFreeHintDay, claimedMilestones
+    }
+
+    /// Tolerant decoding so new fields never break older saves.
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        let d = PlayerProfile()
+        xp = try c.decodeIfPresent(Int.self, forKey: .xp) ?? d.xp
+        coins = try c.decodeIfPresent(Int.self, forKey: .coins) ?? d.coins
+        hints = try c.decodeIfPresent(Int.self, forKey: .hints) ?? d.hints
+        boosters = try c.decodeIfPresent([BoosterKind: Int].self, forKey: .boosters) ?? d.boosters
+        progress = try c.decodeIfPresent([String: Int].self, forKey: .progress) ?? [:]
+        stars = try c.decodeIfPresent([String: Int].self, forKey: .stars) ?? [:]
+        bestSeconds = try c.decodeIfPresent([String: Int].self, forKey: .bestSeconds) ?? [:]
+        discovered = try c.decodeIfPresent(Set<String>.self, forKey: .discovered) ?? []
+        achievements = try c.decodeIfPresent([String: Double].self, forKey: .achievements) ?? [:]
+        playStreak = try c.decodeIfPresent(Streak.self, forKey: .playStreak) ?? Streak()
+        dailyStreak = try c.decodeIfPresent(Streak.self, forKey: .dailyStreak) ?? Streak()
+        dailyResults = try c.decodeIfPresent([Int: Int].self, forKey: .dailyResults) ?? [:]
+        missions = try c.decodeIfPresent(MissionBoard.self, forKey: .missions) ?? MissionBoard()
+        weekly = try c.decodeIfPresent(WeeklyChallenge.self, forKey: .weekly) ?? WeeklyChallenge()
+        decor = try c.decodeIfPresent(DecorState.self, forKey: .decor) ?? DecorState()
+        stats = try c.decodeIfPresent(PlayerStats.self, forKey: .stats) ?? PlayerStats()
+        installDay = try c.decodeIfPresent(Int.self, forKey: .installDay)
+        lastFreeHintDay = try c.decodeIfPresent(Int.self, forKey: .lastFreeHintDay)
+        claimedMilestones = try c.decodeIfPresent(Set<String>.self, forKey: .claimedMilestones) ?? []
+    }
 
     public static let xpPerLevelBase = 120
     public static let xpPerLevelStep = 30

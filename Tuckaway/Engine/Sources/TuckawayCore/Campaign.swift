@@ -113,8 +113,8 @@ public enum CampaignPlanner {
         if n <= 3 { return 5 }
         if n <= 10 { return 8 + (n - 3) * 2 }
         let base = 18.0 + 34.0 * (1.0 - exp(-Double(n - 10) / 300.0))
-        let saw = [-8, -4, 0, 3, -6, 1, 5, -3, 6, 12][(n - 1) % 10]
-        return max(5, min(75, Int(base.rounded()) + saw))
+        let saw = [-8, -4, 0, 3, -6, 1, 5, -3, 6, 9][(n - 1) % 10]
+        return max(5, min(58, Int(base.rounded()) + saw))
     }
 
     public static func deepClean(_ n: Int, catalog: Catalog = .shared) -> PlannedLevel {
@@ -235,7 +235,13 @@ public struct TunedBuilder: Sendable {
             } catch {
                 totalAttempts += gen.maxAttempts
                 // Steer: compare the median measured score with the target.
-                // No valid candidate at all means the knobs are too harsh.
+                // No valid candidate at all means the knobs are too harsh. Overlapping flexible
+                // containers are the usual culprit, so shed one (never the mechanic being taught).
+                if scores.isEmpty {
+                    if spec.setContainers > 0 && plan.introduces != .outfitSets { spec.setContainers -= 1 }
+                    else if spec.materialContainers > 0 && plan.introduces != .materialBins { spec.materialContainers -= 1 }
+                    else if spec.categoryContainers > 1 { spec.categoryContainers -= 1 }
+                }
                 let median = scores.isEmpty ? Int.max : scores.sorted()[scores.count / 2]
                 if median > plan.targetScore {
                     if spec.burial > 10 { spec.burial = max(0, spec.burial - 20) }
@@ -248,6 +254,23 @@ public struct TunedBuilder: Sendable {
                     else { spec.activeSlots = max(1, spec.activeSlots - 1) }
                 }
             }
+        }
+        // Safety net: a deliberately gentler variant. A level may miss its target only by
+        // being easier, never harder.
+        var safe = plan.spec
+        safe.burial = 0
+        safe.trayCapacity = max(safe.trayCapacity, 7)
+        safe.activeSlots = max(3, safe.activeSlots)
+        safe.setContainers = plan.introduces == .outfitSets ? 1 : 0
+        safe.materialContainers = plan.introduces == .materialBins ? 1 : 0
+        safe.categoryContainers = min(1, safe.categoryContainers)
+        gen.maxAttempts = 40
+        if let g = try? gen.generate(safe, seed: SeededRandom.derive(plan.seed, 999), id: plan.id, requires: plan.introduces, accept: { m in
+            m.score <= plan.targetScore + plan.tolerance && m.carefulWinRate >= 50
+        }) {
+            var level = g.level
+            level.introduces = plan.introduces
+            return Outcome(level: level, rounds: widenSteps.count + 1, attempts: totalAttempts + g.attempts, widened: 99)
         }
         throw GeneratorError.noValidLevel("could not reach target for \(plan.id)")
     }

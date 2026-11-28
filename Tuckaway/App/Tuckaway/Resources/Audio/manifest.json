@@ -1,0 +1,394 @@
+[
+ {
+  "name": "pick_glass_1",
+  "type": "sfx",
+  "seconds": 1.5,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.4
+ },
+ {
+  "name": "pick_glass_2",
+  "type": "sfx",
+  "seconds": 1.5,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.5
+ },
+ {
+  "name": "place_glass",
+  "type": "sfx",
+  "seconds": 1.5,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -23.3
+ },
+ {
+  "name": "pick_metal_1",
+  "type": "sfx",
+  "seconds": 1.6,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.3
+ },
+ {
+  "name": "pick_metal_2",
+  "type": "sfx",
+  "seconds": 1.6,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.1
+ },
+ {
+  "name": "place_metal",
+  "type": "sfx",
+  "seconds": 1.6,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.8
+ },
+ {
+  "name": "pick_plastic_1",
+  "type": "sfx",
+  "seconds": 0.85,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -26.8
+ },
+ {
+  "name": "pick_plastic_2",
+  "type": "sfx",
+  "seconds": 0.85,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -28.6
+ },
+ {
+  "name": "place_plastic",
+  "type": "sfx",
+  "seconds": 0.85,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -26.9
+ },
+ {
+  "name": "pick_wood_1",
+  "type": "sfx",
+  "seconds": 0.95,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -24.9
+ },
+ {
+  "name": "pick_wood_2",
+  "type": "sfx",
+  "seconds": 0.95,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -25.2
+ },
+ {
+  "name": "place_wood",
+  "type": "sfx",
+  "seconds": 0.95,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -27.6
+ },
+ {
+  "name": "pick_ceramic_1",
+  "type": "sfx",
+  "seconds": 1.2,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -23.1
+ },
+ {
+  "name": "pick_ceramic_2",
+  "type": "sfx",
+  "seconds": 1.2,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -23.7
+ },
+ {
+  "name": "place_ceramic",
+  "type": "sfx",
+  "seconds": 1.2,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -25.5
+ },
+ {
+  "name": "pick_fabric_1",
+  "type": "sfx",
+  "seconds": 0.92,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -25.9
+ },
+ {
+  "name": "pick_fabric_2",
+  "type": "sfx",
+  "seconds": 0.92,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -28.7
+ },
+ {
+  "name": "place_fabric",
+  "type": "sfx",
+  "seconds": 0.92,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -26.5
+ },
+ {
+  "name": "pick_paper_1",
+  "type": "sfx",
+  "seconds": 0.95,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -34.3
+ },
+ {
+  "name": "pick_paper_2",
+  "type": "sfx",
+  "seconds": 0.95,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -33.2
+ },
+ {
+  "name": "place_paper",
+  "type": "sfx",
+  "seconds": 0.95,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -31.2
+ },
+ {
+  "name": "pick_packaging_1",
+  "type": "sfx",
+  "seconds": 1.0,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -32.0
+ },
+ {
+  "name": "pick_packaging_2",
+  "type": "sfx",
+  "seconds": 1.0,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -32.0
+ },
+ {
+  "name": "place_packaging",
+  "type": "sfx",
+  "seconds": 1.0,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -30.5
+ },
+ {
+  "name": "pick_rubber_1",
+  "type": "sfx",
+  "seconds": 0.88,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.7
+ },
+ {
+  "name": "pick_rubber_2",
+  "type": "sfx",
+  "seconds": 0.88,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -22.4
+ },
+ {
+  "name": "place_rubber",
+  "type": "sfx",
+  "seconds": 0.88,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -24.9
+ },
+ {
+  "name": "pick_soft_1",
+  "type": "sfx",
+  "seconds": 0.9,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -25.3
+ },
+ {
+  "name": "pick_soft_2",
+  "type": "sfx",
+  "seconds": 0.9,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -24.3
+ },
+ {
+  "name": "place_soft",
+  "type": "sfx",
+  "seconds": 0.9,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -24.5
+ },
+ {
+  "name": "tray_in",
+  "type": "sfx",
+  "seconds": 0.85,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -26.1
+ },
+ {
+  "name": "tray_out",
+  "type": "sfx",
+  "seconds": 1.0,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -21.5
+ },
+ {
+  "name": "container_complete",
+  "type": "sfx",
+  "seconds": 2.3,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -20.9
+ },
+ {
+  "name": "container_arrive",
+  "type": "sfx",
+  "seconds": 1.5,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -26.2
+ },
+ {
+  "name": "drawer_open",
+  "type": "sfx",
+  "seconds": 1.32,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -23.8
+ },
+ {
+  "name": "cabinet_open",
+  "type": "sfx",
+  "seconds": 1.1,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -24.7
+ },
+ {
+  "name": "box_open",
+  "type": "sfx",
+  "seconds": 1.6,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -34.3
+ },
+ {
+  "name": "wipe",
+  "type": "sfx",
+  "seconds": 1.1,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -27.9
+ },
+ {
+  "name": "scrub",
+  "type": "sfx",
+  "seconds": 1.2,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -27.3
+ },
+ {
+  "name": "sparkle",
+  "type": "sfx",
+  "seconds": 1.43,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -21.2
+ },
+ {
+  "name": "win",
+  "type": "sfx",
+  "seconds": 3.46,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -20.7
+ },
+ {
+  "name": "lose",
+  "type": "sfx",
+  "seconds": 2.48,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -19.9
+ },
+ {
+  "name": "tap",
+  "type": "sfx",
+  "seconds": 0.08,
+  "peak_dbfs": -10.0,
+  "rms_dbfs": -23.0
+ },
+ {
+  "name": "coin",
+  "type": "sfx",
+  "seconds": 1.32,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -20.2
+ },
+ {
+  "name": "star",
+  "type": "sfx",
+  "seconds": 1.71,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -21.7
+ },
+ {
+  "name": "undo",
+  "type": "sfx",
+  "seconds": 0.88,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -25.5
+ },
+ {
+  "name": "hint",
+  "type": "sfx",
+  "seconds": 1.87,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -18.9
+ },
+ {
+  "name": "refuse",
+  "type": "sfx",
+  "seconds": 0.82,
+  "peak_dbfs": -10.0,
+  "rms_dbfs": -25.8
+ },
+ {
+  "name": "magnet",
+  "type": "sfx",
+  "seconds": 1.9,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -21.4
+ },
+ {
+  "name": "extra_slot",
+  "type": "sfx",
+  "seconds": 0.85,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -21.8
+ },
+ {
+  "name": "level_up",
+  "type": "sfx",
+  "seconds": 2.8,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -21.9
+ },
+ {
+  "name": "music_morning",
+  "type": "loop",
+  "seconds": 26.67,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -19.8
+ },
+ {
+  "name": "music_afternoon",
+  "type": "loop",
+  "seconds": 29.09,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -20.4
+ },
+ {
+  "name": "music_evening",
+  "type": "loop",
+  "seconds": 32.0,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -20.1
+ },
+ {
+  "name": "ambience_rain",
+  "type": "loop",
+  "seconds": 28.0,
+  "peak_dbfs": -9.1,
+  "rms_dbfs": -23.4
+ },
+ {
+  "name": "ambience_fireplace",
+  "type": "loop",
+  "seconds": 28.0,
+  "peak_dbfs": -9.1,
+  "rms_dbfs": -35.9
+ }
+]

@@ -1,0 +1,105 @@
+# XcodeGen project definition. On a Mac:
+#   brew install xcodegen && cd Tuckaway/App && xcodegen generate && open Tuckaway.xcodeproj
+# The engine (../Engine) is a local Swift package shared with the Linux test pipeline.
+name: Tuckaway
+options:
+  bundleIdPrefix: com.tuckaway
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.10"
+    SWIFT_STRICT_CONCURRENCY: targeted
+    DEVELOPMENT_TEAM: ""          # set your Apple Developer Team ID
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+packages:
+  TuckawayCore:
+    path: ../Engine
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads
+    majorVersion: 11.0.0
+  GoogleUserMessagingPlatform:
+    url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform
+    majorVersion: 2.0.0
+targets:
+  Tuckaway:
+    type: application
+    platform: iOS
+    sources:
+      - path: Tuckaway
+        excludes: ["Resources/Audio/manifest.json"]
+    dependencies:
+      - package: TuckawayCore
+      - package: GoogleMobileAds
+      - package: GoogleUserMessagingPlatform
+      - sdk: GameKit.framework
+      - sdk: StoreKit.framework
+      - sdk: CoreHaptics.framework
+      - sdk: SpriteKit.framework
+    entitlements:
+      path: Tuckaway/Tuckaway.entitlements
+      properties:
+        com.apple.developer.game-center: true
+    info:
+      path: Tuckaway/Info.plist
+      properties:
+        CFBundleDisplayName: Tuckaway
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: logo_mark
+          UIImageRespectsSafeAreaInsets: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown]
+        UIRequiresFullScreen: true
+        UIStatusBarStyle: UIStatusBarStyleDefault
+        CADisableMinimumFrameDurationOnPhone: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        GKGameCenterBadgingDisabled: false
+        CFBundleLocalizations: [en, es, fr, de, pt-BR, ja, ko, zh-Hans, zh-Hant]
+        # AdMob - replace with your production App ID before release (this is Google's public test ID).
+        GADApplicationIdentifier: ca-app-pub-3940256099942544~1458002511
+        GADDelayAppMeasurementInit: true
+        NSUserTrackingUsageDescription: "Your choice lets ads stay relevant. Tuckaway never requires ads to finish a level, and you can play fully offline."
+        SKAdNetworkItems:
+          - SKAdNetworkIdentifier: cstr6suwn9.skadnetwork
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tuckaway.game
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UIUserInterfaceStyle: Light
+  TuckawayUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [TuckawayUITests]
+    dependencies:
+      - target: Tuckaway
+schemes:
+  Tuckaway:
+    build:
+      targets:
+        Tuckaway: all
+        TuckawayUITests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: Tuckaway/Resources/Tuckaway.storekit
+      environmentVariables:
+        TUCKAWAY_TEST_ADS: "1"
+    test:
+      config: Debug
+      targets: [TuckawayUITests]
+      gatherCoverageData: true
+    archive:
+      config: Release

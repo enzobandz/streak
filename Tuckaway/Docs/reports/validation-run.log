@@ -1,0 +1,19 @@
+VERIFIED 1470 levels: all solvable, stored solutions replay to a win
+
+real	0m1.075s
+user	0m2.464s
+sys	0m0.063s
+stress: 100000 configurations in 679s
+  accepted (solver-verified): 56667   rejected: 43333   engine invariant violations: 0
+  per-config ms: median 0.9 p99 204.2 max 506.6
+  rejected: 22046 x unsolvable
+  rejected: 18354 x solver budget exhausted (treated as unso
+  rejected: 1674 x only 2 actions available at start
+  rejected: 665 x two pieces stacked at the same spot
+  rejected: 594 x only 1 actions available at start
+
+real	11m19.295s
+user	44m37.440s
+sys	0m1.342s
+daily: 120/120 days produced a verified puzzle; failed: []
+wrote /src/.build/LEVEL_REPORT.md

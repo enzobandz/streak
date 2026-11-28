@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_flower_shop.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_flower_shop~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

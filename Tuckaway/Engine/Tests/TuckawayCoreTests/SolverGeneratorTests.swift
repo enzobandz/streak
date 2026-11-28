@@ -152,5 +152,5 @@ final class ValidatorTests: XCTestCase {
 
 enum GoldenValues {
     /// Recorded on the Linux build machine (Swift 6.1). See testCrossPlatformGoldenFingerprint.
-    static let fingerprint321 = "GOLDEN_PLACEHOLDER"
+    static let fingerprint321 = "17896ccefb4cd065"
 }

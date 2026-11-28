@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_walkin_closet.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_walkin_closet~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

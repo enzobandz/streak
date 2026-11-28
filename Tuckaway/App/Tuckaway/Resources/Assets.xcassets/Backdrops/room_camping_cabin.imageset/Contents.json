@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_camping_cabin.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_camping_cabin~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuckaway"
+          }
+        }
+      }
+    },
+    "NSUserTrackingUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your choice lets ads stay relevant. Tuckaway never requires ads to finish a level, and you can play fully offline."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu elección permite que los anuncios sean relevantes. Tuckaway nunca exige ver anuncios para terminar un nivel y puedes jugar sin conexión."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre choix permet d’afficher des publicités pertinentes. Tuckaway n’impose jamais de pub pour finir un niveau, et se joue entièrement hors ligne."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Wahl hält Werbung relevant. Tuckaway verlangt nie Werbung, um ein Level zu schaffen, und läuft komplett offline."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua escolha mantém os anúncios relevantes. O Tuckaway nunca exige anúncios para concluir um nível, e dá para jogar totalmente offline."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "許可すると広告があなたに合った内容になります。Tuckawayはレベルクリアに広告視聴を求めることはなく、完全にオフラインでも遊べます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "허용하면 광고가 더 관련성 있게 표시돼요. Tuckaway는 레벨을 깨기 위해 광고를 요구하지 않으며 완전히 오프라인으로도 즐길 수 있어요."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的选择能让广告更贴合你。Tuckaway 从不要求看广告才能过关，并可完全离线游玩。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的選擇能讓廣告更貼近你。Tuckaway 從不要求看廣告才能過關，並可完全離線遊玩。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

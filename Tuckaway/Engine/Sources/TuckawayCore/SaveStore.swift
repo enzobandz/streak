@@ -32,6 +32,29 @@ public struct Settings: Codable, Hashable, Sendable {
     public var language: String? = nil     // nil = system language
     public var silentMode = false
     public init() {}
+
+    private enum CodingKeys: String, CodingKey {
+        case musicVolume, effectsVolume, ambienceOn, hapticsLevel, reducedMotion, mistakeShield, patternsForColor
+        case showNames, largeText, showStreaks, analyticsEnabled, language, silentMode
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        let d = Settings()
+        musicVolume = try c.decodeIfPresent(Double.self, forKey: .musicVolume) ?? d.musicVolume
+        effectsVolume = try c.decodeIfPresent(Double.self, forKey: .effectsVolume) ?? d.effectsVolume
+        ambienceOn = try c.decodeIfPresent(Bool.self, forKey: .ambienceOn) ?? d.ambienceOn
+        hapticsLevel = try c.decodeIfPresent(Int.self, forKey: .hapticsLevel) ?? d.hapticsLevel
+        reducedMotion = try c.decodeIfPresent(Bool.self, forKey: .reducedMotion)
+        mistakeShield = try c.decodeIfPresent(Bool.self, forKey: .mistakeShield) ?? d.mistakeShield
+        patternsForColor = try c.decodeIfPresent(Bool.self, forKey: .patternsForColor) ?? d.patternsForColor
+        showNames = try c.decodeIfPresent(Bool.self, forKey: .showNames) ?? d.showNames
+        largeText = try c.decodeIfPresent(Bool.self, forKey: .largeText) ?? d.largeText
+        showStreaks = try c.decodeIfPresent(Bool.self, forKey: .showStreaks) ?? d.showStreaks
+        analyticsEnabled = try c.decodeIfPresent(Bool.self, forKey: .analyticsEnabled) ?? d.analyticsEnabled
+        language = try c.decodeIfPresent(String.self, forKey: .language)
+        silentMode = try c.decodeIfPresent(Bool.self, forKey: .silentMode) ?? d.silentMode
+    }
 }
 
 public struct SaveFile: Codable, Hashable, Sendable {
@@ -45,7 +68,40 @@ public struct SaveFile: Codable, Hashable, Sendable {
     public var cachedEntitlements = EntitlementSet()
     public var endlessRun: UInt64? = nil
     public var endlessIndex = 0
+    /// StoreKit transaction ids of consumables already granted (prevents double grants).
+    public var processedTransactions: Set<UInt64> = []
+    public var analytics = LocalAnalytics()
+    public var tutorialsSeen: Set<String> = []
+    public var lastAdDay: Int? = nil
+    public var adsShownToday = 0
+    public var rewardedToday = 0
     public init() {}
+
+    private enum CodingKeys: String, CodingKey {
+        case version, profile, settings, run, placementProgress, cachedEntitlements, endlessRun, endlessIndex
+        case processedTransactions, analytics, tutorialsSeen, lastAdDay, adsShownToday, rewardedToday
+    }
+
+    /// Tolerant decoding: fields added in later versions fall back to defaults, so an update
+    /// never invalidates an existing save.
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        let d = SaveFile()
+        version = try c.decodeIfPresent(Int.self, forKey: .version) ?? 1
+        profile = try c.decodeIfPresent(PlayerProfile.self, forKey: .profile) ?? d.profile
+        settings = try c.decodeIfPresent(Settings.self, forKey: .settings) ?? d.settings
+        run = try c.decodeIfPresent(SavedRun.self, forKey: .run)
+        placementProgress = try c.decodeIfPresent([String: [Int]].self, forKey: .placementProgress) ?? [:]
+        cachedEntitlements = try c.decodeIfPresent(EntitlementSet.self, forKey: .cachedEntitlements) ?? EntitlementSet()
+        endlessRun = try c.decodeIfPresent(UInt64.self, forKey: .endlessRun)
+        endlessIndex = try c.decodeIfPresent(Int.self, forKey: .endlessIndex) ?? 0
+        processedTransactions = try c.decodeIfPresent(Set<UInt64>.self, forKey: .processedTransactions) ?? []
+        analytics = try c.decodeIfPresent(LocalAnalytics.self, forKey: .analytics) ?? LocalAnalytics()
+        tutorialsSeen = try c.decodeIfPresent(Set<String>.self, forKey: .tutorialsSeen) ?? []
+        lastAdDay = try c.decodeIfPresent(Int.self, forKey: .lastAdDay)
+        adsShownToday = try c.decodeIfPresent(Int.self, forKey: .adsShownToday) ?? 0
+        rewardedToday = try c.decodeIfPresent(Int.self, forKey: .rewardedToday) ?? 0
+    }
 }
 
 public enum SaveError: Error, Equatable {

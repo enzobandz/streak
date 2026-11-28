@@ -1,0 +1,139 @@
+{
+  "identifier": "9B1F6E0A",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "6460000001",
+      "localizations": [
+        {
+          "description": "Permanently removes all between-level ads.",
+          "displayName": "Remove Ads",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.removeads",
+      "referenceName": "Remove Ads",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "6460000002",
+      "localizations": [
+        {
+          "description": "120 hand-picked premium levels across every room.",
+          "displayName": "Grand Tour Collection",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.pack.grandtour",
+      "referenceName": "Grand Tour Collection",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "6460000003",
+      "localizations": [
+        {
+          "description": "A walnut, teal and sunset-orange decor style for every room.",
+          "displayName": "Midcentury Decor",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.decor.midcentury",
+      "referenceName": "Midcentury Decor",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "1.99",
+      "familyShareable": false,
+      "internalID": "6460000004",
+      "localizations": [
+        {
+          "description": "A calm, neutral decor style for every room.",
+          "displayName": "Japandi Decor",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.decor.japandi",
+      "referenceName": "Japandi Decor",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "6460000005",
+      "localizations": [
+        {
+          "description": "A purple-and-gold decor style for every room.",
+          "displayName": "Royal Decor",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.decor.royal",
+      "referenceName": "Royal Decor",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "14.99",
+      "familyShareable": false,
+      "internalID": "6460000006",
+      "localizations": [
+        {
+          "description": "Remove Ads, the Grand Tour Collection and all three premium decor styles.",
+          "displayName": "Everything Bundle",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.lifetime",
+      "referenceName": "Everything Bundle",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "1.99",
+      "familyShareable": false,
+      "internalID": "6460000007",
+      "localizations": [
+        {
+          "description": "600 coins for decor, hints and boosters.",
+          "displayName": "Coin Jar",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.coins.small",
+      "referenceName": "Coin Jar",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "6460000008",
+      "localizations": [
+        {
+          "description": "2,000 coins for decor, hints and boosters.",
+          "displayName": "Coin Chest",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.tuckaway.game.coins.large",
+      "referenceName": "Coin Chest",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_applicationInternalID": "6460000000",
+    "_developerTeamID": "",
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

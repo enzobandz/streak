@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "idiom": "universal",
+      "filename": "room_craft_workshop.jpg"
+    },
+    {
+      "idiom": "ipad",
+      "filename": "room_craft_workshop~ipad.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
