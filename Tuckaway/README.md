@@ -31,7 +31,7 @@ cd Tuckaway/Engine
 swift test -c release -Xswiftc -enable-testing          # 73 tests
 swift run -c release tuckaway-tool verify Sources/TuckawayCore/Resources/levels.json
 swift run -c release tuckaway-tool stress 100000
-swift run -c release tuckaway-tool campaign Sources/TuckawayCore/Resources/levels.json  # regenerate (~6 min)
+swift run -c release tuckaway-tool campaign Sources/TuckawayCore/Resources/levels.json  # regenerate (~13 min on 4 cores)
 
 python3 Catalog/build_catalog.py         # validate + rebuild the content catalog
 node ArtPipeline/render.mjs objects      # re-render object art (needs Playwright + Chromium)

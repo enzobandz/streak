@@ -1,19 +1,21 @@
+	 Executed 73 tests, with 0 failures (0 unexpected) in 24.139 (24.139) seconds
+Test Suite 'All tests' passed at 2026-11-28 14:10:12.214
+	 Executed 73 tests, with 0 failures (0 unexpected) in 24.139 (24.139) seconds
 VERIFIED 1470 levels: all solvable, stored solutions replay to a win
 
-real	0m1.075s
-user	0m2.464s
-sys	0m0.063s
-stress: 100000 configurations in 679s
-  accepted (solver-verified): 56667   rejected: 43333   engine invariant violations: 0
-  per-config ms: median 0.9 p99 204.2 max 506.6
-  rejected: 22046 x unsolvable
-  rejected: 18354 x solver budget exhausted (treated as unso
-  rejected: 1674 x only 2 actions available at start
-  rejected: 665 x two pieces stacked at the same spot
-  rejected: 594 x only 1 actions available at start
+real	0m0.871s
+user	0m1.685s
+sys	0m0.060s
+stress: 100000 configurations in 905s
+  accepted (solver-verified): 70322   rejected: 29678   engine invariant violations: 0
+  per-config ms: median 0.8 p99 269.3 max 693.6
+  rejected: 23742 x solver budget exhausted (treated as unso
+  rejected: 5901 x unsolvable
+  rejected: 19 x two pieces stacked at the same spot
+  rejected: 14 x only 2 actions available at start
+  rejected: 2 x only 1 actions available at start
 
-real	11m19.295s
-user	44m37.440s
-sys	0m1.342s
+real	15m5.689s
+user	59m54.333s
+sys	0m0.379s
 daily: 120/120 days produced a verified puzzle; failed: []
-wrote /src/.build/LEVEL_REPORT.md

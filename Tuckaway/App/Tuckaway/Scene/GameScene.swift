@@ -226,7 +226,7 @@ final class GameScene: SKScene {
 
     private func makePiece(_ i: Int, _ p: Piece) -> PieceNode {
         let info = Catalog.shared.kind(p.kind)
-        let side = CGFloat(info?.radius ?? 58) * 2.3 * layout.unit
+        let side = CGFloat(info?.radius ?? 58) * 2.5 * layout.unit
         let node = PieceNode(index: i, kind: p.kind, size: CGSize(width: side, height: side))
         node.position = layout.point(p.x, p.y)
         node.zRotation = -CGFloat(p.rotation) * .pi / 180

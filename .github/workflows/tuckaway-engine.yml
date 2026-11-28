@@ -1,0 +1,32 @@
+name: Tuckaway engine
+
+on:
+  push:
+    paths: ["Tuckaway/**", ".github/workflows/tuckaway-engine.yml"]
+  pull_request:
+    paths: ["Tuckaway/**", ".github/workflows/tuckaway-engine.yml"]
+
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    container: swift:6.1
+    defaults:
+      run:
+        working-directory: Tuckaway/Engine
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit tests
+        run: swift test -c release -Xswiftc -enable-testing
+      - name: Verify every shipped level
+        run: swift run -c release tuckaway-tool verify Sources/TuckawayCore/Resources/levels.json
+      - name: Stress test (10k configurations)
+        run: swift run -c release tuckaway-tool stress 10000
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate content catalog and translations
+        run: |
+          python3 Tuckaway/Catalog/build_catalog.py
+          python3 Tuckaway/Localization/build_xcstrings.py
+          git diff --exit-code -- Tuckaway/Engine/Sources/TuckawayCore/Resources/catalog.json
