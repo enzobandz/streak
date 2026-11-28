@@ -1,0 +1,6985 @@
+{
+ "categories": [
+  {
+   "id": "fruit",
+   "names": {
+    "de": "Obst",
+    "en": "Fruit",
+    "es": "Fruta",
+    "fr": "Fruits",
+    "ja": "果物",
+    "ko": "과일",
+    "pt-BR": "Frutas",
+    "zh-Hans": "水果",
+    "zh-Hant": "水果"
+   }
+  },
+  {
+   "id": "vegetable",
+   "names": {
+    "de": "Gemüse",
+    "en": "Vegetables",
+    "es": "Verduras",
+    "fr": "Légumes",
+    "ja": "野菜",
+    "ko": "채소",
+    "pt-BR": "Legumes",
+    "zh-Hans": "蔬菜",
+    "zh-Hant": "蔬菜"
+   }
+  },
+  {
+   "id": "baked",
+   "names": {
+    "de": "Backwaren",
+    "en": "Baked Goods",
+    "es": "Panadería",
+    "fr": "Viennoiseries",
+    "ja": "パン・焼き菓子",
+    "ko": "베이커리",
+    "pt-BR": "Padaria",
+    "zh-Hans": "烘焙食品",
+    "zh-Hant": "烘焙食品"
+   }
+  },
+  {
+   "id": "groceries",
+   "names": {
+    "de": "Lebensmittel",
+    "en": "Groceries",
+    "es": "Comestibles",
+    "fr": "Épicerie",
+    "ja": "食料品",
+    "ko": "식료품",
+    "pt-BR": "Mercearia",
+    "zh-Hans": "食品杂货",
+    "zh-Hant": "食品雜貨"
+   }
+  },
+  {
+   "id": "drinkware",
+   "names": {
+    "de": "Tassen & Gläser",
+    "en": "Cups & Glasses",
+    "es": "Tazas y vasos",
+    "fr": "Tasses et verres",
+    "ja": "カップ・グラス",
+    "ko": "컵·잔",
+    "pt-BR": "Copos e xícaras",
+    "zh-Hans": "杯具",
+    "zh-Hant": "杯具"
+   }
+  },
+  {
+   "id": "tableware",
+   "names": {
+    "de": "Geschirr",
+    "en": "Tableware",
+    "es": "Vajilla",
+    "fr": "Vaisselle",
+    "ja": "食器",
+    "ko": "식기",
+    "pt-BR": "Louça",
+    "zh-Hans": "餐具",
+    "zh-Hant": "餐具"
+   }
+  },
+  {
+   "id": "utensil",
+   "names": {
+    "de": "Küchenhelfer",
+    "en": "Kitchen Tools",
+    "es": "Utensilios",
+    "fr": "Ustensiles",
+    "ja": "キッチンツール",
+    "ko": "주방 도구",
+    "pt-BR": "Utensílios",
+    "zh-Hans": "厨房用具",
+    "zh-Hant": "廚房用具"
+   }
+  },
+  {
+   "id": "tops",
+   "names": {
+    "de": "Oberteile",
+    "en": "Tops",
+    "es": "Prendas superiores",
+    "fr": "Hauts",
+    "ja": "トップス",
+    "ko": "상의",
+    "pt-BR": "Blusas e camisas",
+    "zh-Hans": "上衣",
+    "zh-Hant": "上衣"
+   }
+  },
+  {
+   "id": "bottoms",
+   "names": {
+    "de": "Hosen & Röcke",
+    "en": "Bottoms",
+    "es": "Pantalones y faldas",
+    "fr": "Bas",
+    "ja": "ボトムス",
+    "ko": "하의",
+    "pt-BR": "Calças e saias",
+    "zh-Hans": "下装",
+    "zh-Hant": "下身"
+   }
+  },
+  {
+   "id": "footwear",
+   "names": {
+    "de": "Schuhe",
+    "en": "Footwear",
+    "es": "Calzado",
+    "fr": "Chaussures",
+    "ja": "靴",
+    "ko": "신발",
+    "pt-BR": "Calçados",
+    "zh-Hans": "鞋类",
+    "zh-Hant": "鞋類"
+   }
+  },
+  {
+   "id": "accessory",
+   "names": {
+    "de": "Accessoires",
+    "en": "Accessories",
+    "es": "Accesorios",
+    "fr": "Accessoires",
+    "ja": "小物",
+    "ko": "액세서리",
+    "pt-BR": "Acessórios",
+    "zh-Hans": "配饰",
+    "zh-Hant": "配飾"
+   }
+  },
+  {
+   "id": "jewelry",
+   "names": {
+    "de": "Schmuck",
+    "en": "Jewelry",
+    "es": "Joyería",
+    "fr": "Bijoux",
+    "ja": "アクセサリー（宝飾）",
+    "ko": "주얼리",
+    "pt-BR": "Joias",
+    "zh-Hans": "首饰",
+    "zh-Hant": "首飾"
+   }
+  },
+  {
+   "id": "toy",
+   "names": {
+    "de": "Spielzeug",
+    "en": "Toys",
+    "es": "Juguetes",
+    "fr": "Jouets",
+    "ja": "おもちゃ",
+    "ko": "장난감",
+    "pt-BR": "Brinquedos",
+    "zh-Hans": "玩具",
+    "zh-Hant": "玩具"
+   }
+  },
+  {
+   "id": "stationery",
+   "names": {
+    "de": "Schreibwaren",
+    "en": "Stationery",
+    "es": "Papelería",
+    "fr": "Papeterie",
+    "ja": "文房具",
+    "ko": "문구",
+    "pt-BR": "Papelaria",
+    "zh-Hans": "文具",
+    "zh-Hant": "文具"
+   }
+  },
+  {
+   "id": "tool",
+   "names": {
+    "de": "Werkzeug",
+    "en": "Tools",
+    "es": "Herramientas",
+    "fr": "Outils",
+    "ja": "工具",
+    "ko": "공구",
+    "pt-BR": "Ferramentas",
+    "zh-Hans": "工具",
+    "zh-Hant": "工具"
+   }
+  },
+  {
+   "id": "cosmetic",
+   "names": {
+    "de": "Make-up",
+    "en": "Makeup",
+    "es": "Maquillaje",
+    "fr": "Maquillage",
+    "ja": "メイク用品",
+    "ko": "화장품",
+    "pt-BR": "Maquiagem",
+    "zh-Hans": "化妆品",
+    "zh-Hant": "化妝品"
+   }
+  },
+  {
+   "id": "toiletry",
+   "names": {
+    "de": "Badartikel",
+    "en": "Bath Items",
+    "es": "Artículos de baño",
+    "fr": "Salle de bain",
+    "ja": "バス用品",
+    "ko": "욕실용품",
+    "pt-BR": "Itens de banho",
+    "zh-Hans": "洗浴用品",
+    "zh-Hant": "衛浴用品"
+   }
+  },
+  {
+   "id": "plant",
+   "names": {
+    "de": "Pflanzen & Blumen",
+    "en": "Plants & Flowers",
+    "es": "Plantas y flores",
+    "fr": "Plantes et fleurs",
+    "ja": "植物・花",
+    "ko": "식물·꽃",
+    "pt-BR": "Plantas e flores",
+    "zh-Hans": "花草",
+    "zh-Hant": "花草"
+   }
+  },
+  {
+   "id": "music",
+   "names": {
+    "de": "Musik",
+    "en": "Music Gear",
+    "es": "Música",
+    "fr": "Musique",
+    "ja": "音楽用品",
+    "ko": "음악 용품",
+    "pt-BR": "Música",
+    "zh-Hans": "音乐用品",
+    "zh-Hant": "音樂用品"
+   }
+  },
+  {
+   "id": "gaming",
+   "names": {
+    "de": "Gaming",
+    "en": "Gaming",
+    "es": "Videojuegos",
+    "fr": "Jeux vidéo",
+    "ja": "ゲーム用品",
+    "ko": "게임 용품",
+    "pt-BR": "Games",
+    "zh-Hans": "游戏用品",
+    "zh-Hant": "遊戲用品"
+   }
+  },
+  {
+   "id": "pet",
+   "names": {
+    "de": "Haustierbedarf",
+    "en": "Pet Supplies",
+    "es": "Mascotas",
+    "fr": "Animaux",
+    "ja": "ペット用品",
+    "ko": "반려동물 용품",
+    "pt-BR": "Pet shop",
+    "zh-Hans": "宠物用品",
+    "zh-Hant": "寵物用品"
+   }
+  },
+  {
+   "id": "decor",
+   "names": {
+    "de": "Deko",
+    "en": "Home Decor",
+    "es": "Decoración",
+    "fr": "Déco",
+    "ja": "インテリア雑貨",
+    "ko": "홈 데코",
+    "pt-BR": "Decoração",
+    "zh-Hans": "家居装饰",
+    "zh-Hant": "居家裝飾"
+   }
+  },
+  {
+   "id": "reading",
+   "names": {
+    "de": "Bücher & Papier",
+    "en": "Books & Paper",
+    "es": "Libros y papel",
+    "fr": "Livres et papier",
+    "ja": "本・紙もの",
+    "ko": "책·종이",
+    "pt-BR": "Livros e papel",
+    "zh-Hans": "书籍纸品",
+    "zh-Hant": "書籍紙品"
+   }
+  },
+  {
+   "id": "sewing",
+   "names": {
+    "de": "Nähen",
+    "en": "Sewing",
+    "es": "Costura",
+    "fr": "Couture",
+    "ja": "裁縫道具",
+    "ko": "바느질 도구",
+    "pt-BR": "Costura",
+    "zh-Hans": "缝纫用品",
+    "zh-Hant": "縫紉用品"
+   }
+  },
+  {
+   "id": "holiday",
+   "names": {
+    "de": "Festtage",
+    "en": "Holiday",
+    "es": "Fiestas",
+    "fr": "Fêtes",
+    "ja": "ホリデー",
+    "ko": "홀리데이",
+    "pt-BR": "Festas",
+    "zh-Hans": "节日装饰",
+    "zh-Hant": "節日裝飾"
+   }
+  },
+  {
+   "id": "outdoor",
+   "names": {
+    "de": "Outdoor",
+    "en": "Outdoor Gear",
+    "es": "Aire libre",
+    "fr": "Plein air",
+    "ja": "アウトドア用品",
+    "ko": "아웃도어 용품",
+    "pt-BR": "Ao ar livre",
+    "zh-Hans": "户外用品",
+    "zh-Hant": "戶外用品"
+   }
+  },
+  {
+   "id": "beach",
+   "names": {
+    "de": "Strand",
+    "en": "Beach",
+    "es": "Playa",
+    "fr": "Plage",
+    "ja": "ビーチ",
+    "ko": "해변",
+    "pt-BR": "Praia",
+    "zh-Hans": "海滩",
+    "zh-Hant": "海灘"
+   }
+  },
+  {
+   "id": "art",
+   "names": {
+    "de": "Künstlerbedarf",
+    "en": "Art Supplies",
+    "es": "Arte",
+    "fr": "Beaux-arts",
+    "ja": "画材",
+    "ko": "미술 용품",
+    "pt-BR": "Arte",
+    "zh-Hans": "美术用品",
+    "zh-Hant": "美術用品"
+   }
+  },
+  {
+   "id": "tech",
+   "names": {
+    "de": "Technik",
+    "en": "Gadgets",
+    "es": "Aparatos",
+    "fr": "Gadgets",
+    "ja": "ガジェット",
+    "ko": "전자기기",
+    "pt-BR": "Eletrônicos",
+    "zh-Hans": "数码用品",
+    "zh-Hant": "數位用品"
+   }
+  },
+  {
+   "id": "travel",
+   "names": {
+    "de": "Reise",
+    "en": "Travel",
+    "es": "Viaje",
+    "fr": "Voyage",
+    "ja": "旅行用品",
+    "ko": "여행 용품",
+    "pt-BR": "Viagem",
+    "zh-Hans": "旅行用品",
+    "zh-Hant": "旅行用品"
+   }
+  },
+  {
+   "id": "miniature",
+   "names": {
+    "de": "Puppenhaus",
+    "en": "Dollhouse",
+    "es": "Casa de muñecas",
+    "fr": "Maison de poupée",
+    "ja": "ドールハウス",
+    "ko": "인형의 집",
+    "pt-BR": "Casa de bonecas",
+    "zh-Hans": "娃娃屋",
+    "zh-Hant": "娃娃屋"
+   }
+  },
+  {
+   "id": "laundry",
+   "names": {
+    "de": "Wäsche",
+    "en": "Laundry",
+    "es": "Lavandería",
+    "fr": "Linge",
+    "ja": "洗濯用品",
+    "ko": "세탁 용품",
+    "pt-BR": "Lavanderia",
+    "zh-Hans": "洗衣用品",
+    "zh-Hant": "洗衣用品"
+   }
+  },
+  {
+   "id": "garden",
+   "names": {
+    "de": "Garten",
+    "en": "Garden",
+    "es": "Jardín",
+    "fr": "Jardin",
+    "ja": "ガーデニング",
+    "ko": "원예",
+    "pt-BR": "Jardim",
+    "zh-Hans": "园艺",
+    "zh-Hant": "園藝"
+   }
+  }
+ ],
+ "environments": [
+  {
+   "id": "cozy_bedroom",
+   "kinds": [
+    "pillow",
+    "teddy_bear",
+    "alarm_clock",
+    "slipper",
+    "book",
+    "sock",
+    "candle",
+    "picture_frame",
+    "tissue_box",
+    "mug",
+    "folded_blanket",
+    "reading_glasses"
+   ],
+   "names": {
+    "de": "Gemütliches Schlafzimmer",
+    "en": "Cozy Bedroom",
+    "es": "Dormitorio acogedor",
+    "fr": "Chambre douillette",
+    "ja": "居心地のいい寝室",
+    "ko": "아늑한 침실",
+    "pt-BR": "Quarto aconchegante",
+    "zh-Hans": "温馨卧室",
+    "zh-Hant": "溫馨臥室"
+   },
+   "order": 0,
+   "palette": {
+    "accent": "#E58F7B",
+    "floor": "#C89F7A",
+    "light": "#FFE9C9",
+    "wall": "#F3D9C7"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "luxury_kitchen",
+   "kinds": [
+    "mug",
+    "plate",
+    "bowl",
+    "whisk",
+    "spatula",
+    "ladle",
+    "teapot",
+    "salt_shaker",
+    "oven_mitt",
+    "rolling_pin",
+    "measuring_cup",
+    "egg",
+    "wooden_spoon",
+    "frying_pan"
+   ],
+   "names": {
+    "de": "Luxusküche",
+    "en": "Luxury Kitchen",
+    "es": "Cocina de lujo",
+    "fr": "Cuisine de luxe",
+    "ja": "高級キッチン",
+    "ko": "럭셔리 주방",
+    "pt-BR": "Cozinha de luxo",
+    "zh-Hans": "豪华厨房",
+    "zh-Hant": "豪華廚房"
+   },
+   "order": 1,
+   "palette": {
+    "accent": "#4F8A72",
+    "floor": "#B9A58F",
+    "light": "#FFF6E4",
+    "wall": "#E7EFE9"
+   },
+   "tags": [
+    "home",
+    "kitchen"
+   ]
+  },
+  {
+   "id": "modern_bathroom",
+   "kinds": [
+    "toothbrush",
+    "toothpaste",
+    "soap_bar",
+    "shampoo",
+    "rubber_duck",
+    "rolled_towel",
+    "bath_sponge",
+    "comb",
+    "hand_mirror",
+    "bath_bomb",
+    "soap_pump"
+   ],
+   "names": {
+    "de": "Modernes Bad",
+    "en": "Modern Bathroom",
+    "es": "Baño moderno",
+    "fr": "Salle de bain moderne",
+    "ja": "モダンなバスルーム",
+    "ko": "모던 욕실",
+    "pt-BR": "Banheiro moderno",
+    "zh-Hans": "现代浴室",
+    "zh-Hant": "現代浴室"
+   },
+   "order": 2,
+   "palette": {
+    "accent": "#3E8FA6",
+    "floor": "#E9E4DC",
+    "light": "#F4FBFF",
+    "wall": "#DCEEF2"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "walkin_closet",
+   "kinds": [
+    "tshirt",
+    "jeans",
+    "sneaker",
+    "high_heel",
+    "handbag",
+    "necktie",
+    "belt",
+    "sunglasses",
+    "baseball_cap",
+    "knit_scarf",
+    "hanger",
+    "boot",
+    "sweater",
+    "skirt",
+    "blouse"
+   ],
+   "names": {
+    "de": "Begehbarer Kleiderschrank",
+    "en": "Walk-in Closet",
+    "es": "Vestidor",
+    "fr": "Dressing",
+    "ja": "ウォークインクローゼット",
+    "ko": "드레스룸",
+    "pt-BR": "Closet",
+    "zh-Hans": "步入式衣帽间",
+    "zh-Hant": "更衣間"
+   },
+   "order": 3,
+   "palette": {
+    "accent": "#B76E99",
+    "floor": "#D8C3A5",
+    "light": "#FFF1F8",
+    "wall": "#EFE3EC"
+   },
+   "tags": [
+    "home",
+    "closet"
+   ]
+  },
+  {
+   "id": "living_room",
+   "kinds": [
+    "tv_remote",
+    "cushion",
+    "succulent",
+    "vase",
+    "coaster",
+    "magazine",
+    "candle",
+    "board_game",
+    "folded_blanket",
+    "picture_frame",
+    "book",
+    "mug"
+   ],
+   "names": {
+    "de": "Wohnzimmer",
+    "en": "Living Room",
+    "es": "Sala de estar",
+    "fr": "Salon",
+    "ja": "リビングルーム",
+    "ko": "거실",
+    "pt-BR": "Sala de estar",
+    "zh-Hans": "客厅",
+    "zh-Hant": "客廳"
+   },
+   "order": 4,
+   "palette": {
+    "accent": "#C7844B",
+    "floor": "#9C7B5B",
+    "light": "#FFF0D6",
+    "wall": "#E9E1D3"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "home_office",
+   "kinds": [
+    "pencil",
+    "stapler",
+    "sticky_notes",
+    "notebook",
+    "scissors",
+    "tape_dispenser",
+    "calculator",
+    "usb_drive",
+    "eraser",
+    "ruler",
+    "paper_clip",
+    "mug",
+    "headphones"
+   ],
+   "names": {
+    "de": "Homeoffice",
+    "en": "Home Office",
+    "es": "Despacho en casa",
+    "fr": "Bureau à domicile",
+    "ja": "ホームオフィス",
+    "ko": "홈 오피스",
+    "pt-BR": "Escritório em casa",
+    "zh-Hans": "家庭办公室",
+    "zh-Hant": "居家辦公室"
+   },
+   "order": 5,
+   "palette": {
+    "accent": "#5672A8",
+    "floor": "#A8906F",
+    "light": "#F5F8FF",
+    "wall": "#E4E8EC"
+   },
+   "tags": [
+    "home",
+    "work"
+   ]
+  },
+  {
+   "id": "gaming_room",
+   "kinds": [
+    "game_controller",
+    "gaming_headset",
+    "computer_mouse",
+    "game_cartridge",
+    "dice",
+    "joystick",
+    "arcade_token",
+    "toy_robot",
+    "water_bottle",
+    "usb_drive"
+   ],
+   "names": {
+    "de": "Gaming-Zimmer",
+    "en": "Gaming Room",
+    "es": "Sala gamer",
+    "fr": "Salle de jeux vidéo",
+    "ja": "ゲーム部屋",
+    "ko": "게임방",
+    "pt-BR": "Quarto gamer",
+    "zh-Hans": "游戏房",
+    "zh-Hant": "電競房"
+   },
+   "order": 6,
+   "palette": {
+    "accent": "#7C5CFF",
+    "floor": "#3E3760",
+    "light": "#B9A8FF",
+    "wall": "#2E2A4A"
+   },
+   "tags": [
+    "home",
+    "night"
+   ]
+  },
+  {
+   "id": "makeup_station",
+   "kinds": [
+    "lipstick",
+    "nail_polish",
+    "makeup_brush",
+    "compact_mirror",
+    "perfume_bottle",
+    "mascara",
+    "eyeshadow_palette",
+    "hair_clip",
+    "hairbrush",
+    "earrings",
+    "necklace"
+   ],
+   "names": {
+    "de": "Schminktisch",
+    "en": "Makeup Station",
+    "es": "Tocador de maquillaje",
+    "fr": "Coiffeuse",
+    "ja": "メイクスペース",
+    "ko": "화장대",
+    "pt-BR": "Penteadeira",
+    "zh-Hans": "化妆台",
+    "zh-Hant": "化妝台"
+   },
+   "order": 7,
+   "palette": {
+    "accent": "#D9798C",
+    "floor": "#E5CFC4",
+    "light": "#FFF2F4",
+    "wall": "#F7E1E4"
+   },
+   "tags": [
+    "home",
+    "closet"
+   ]
+  },
+  {
+   "id": "garage",
+   "kinds": [
+    "wrench",
+    "hammer",
+    "screwdriver",
+    "pliers",
+    "tape_measure",
+    "paint_can",
+    "flashlight",
+    "battery",
+    "work_glove",
+    "oil_can",
+    "spray_paint"
+   ],
+   "names": {
+    "de": "Garagenwerkstatt",
+    "en": "Garage Workshop",
+    "es": "Taller del garaje",
+    "fr": "Atelier du garage",
+    "ja": "ガレージ",
+    "ko": "차고 작업실",
+    "pt-BR": "Oficina da garagem",
+    "zh-Hans": "车库工坊",
+    "zh-Hant": "車庫工作坊"
+   },
+   "order": 8,
+   "palette": {
+    "accent": "#E0913A",
+    "floor": "#7D7468",
+    "light": "#EEF1F3",
+    "wall": "#B8BEC4"
+   },
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "id": "grocery_store",
+   "kinds": [
+    "apple",
+    "banana",
+    "milk_carton",
+    "cereal_box",
+    "cheese_wedge",
+    "bread_loaf",
+    "tomato",
+    "carrot",
+    "egg_carton",
+    "soup_can",
+    "juice_bottle",
+    "orange",
+    "broccoli",
+    "jam_jar"
+   ],
+   "names": {
+    "de": "Lebensmittelladen",
+    "en": "Grocery Store",
+    "es": "Supermercado",
+    "fr": "Épicerie",
+    "ja": "食料品店",
+    "ko": "식료품점",
+    "pt-BR": "Mercado",
+    "zh-Hans": "杂货店",
+    "zh-Hant": "雜貨店"
+   },
+   "order": 9,
+   "palette": {
+    "accent": "#4FA36B",
+    "floor": "#CBBFA8",
+    "light": "#FFFBEF",
+    "wall": "#F2EBD9"
+   },
+   "tags": [
+    "shop",
+    "food"
+   ]
+  },
+  {
+   "id": "coffee_shop",
+   "kinds": [
+    "takeaway_cup",
+    "croissant",
+    "coffee_bag",
+    "latte_glass",
+    "muffin",
+    "milk_jug",
+    "cookie",
+    "tea_box",
+    "teacup",
+    "cinnamon_roll"
+   ],
+   "names": {
+    "de": "Café",
+    "en": "Coffee Shop",
+    "es": "Cafetería",
+    "fr": "Café",
+    "ja": "カフェ",
+    "ko": "카페",
+    "pt-BR": "Cafeteria",
+    "zh-Hans": "咖啡馆",
+    "zh-Hant": "咖啡廳"
+   },
+   "order": 10,
+   "palette": {
+    "accent": "#A0643B",
+    "floor": "#7A5A42",
+    "light": "#FFEBD1",
+    "wall": "#E8D8C4"
+   },
+   "tags": [
+    "shop",
+    "food"
+   ]
+  },
+  {
+   "id": "library",
+   "kinds": [
+    "book",
+    "bookend",
+    "reading_glasses",
+    "bookmark",
+    "globe",
+    "magnifying_glass",
+    "scroll",
+    "ink_bottle",
+    "quill",
+    "postcard",
+    "map",
+    "hourglass"
+   ],
+   "names": {
+    "de": "Große Bibliothek",
+    "en": "Grand Library",
+    "es": "Gran biblioteca",
+    "fr": "Grande bibliothèque",
+    "ja": "大図書館",
+    "ko": "대도서관",
+    "pt-BR": "Grande biblioteca",
+    "zh-Hans": "大图书馆",
+    "zh-Hant": "大圖書館"
+   },
+   "order": 11,
+   "palette": {
+    "accent": "#8E3B2E",
+    "floor": "#6E5038",
+    "light": "#FFE7BF",
+    "wall": "#D9C9AE"
+   },
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "id": "art_studio",
+   "kinds": [
+    "paintbrush",
+    "paint_tube",
+    "artist_palette",
+    "crayon",
+    "colored_pencil",
+    "sketchbook",
+    "spray_paint",
+    "brush_jar",
+    "clay_block",
+    "glue_gun",
+    "eraser"
+   ],
+   "names": {
+    "de": "Kunstatelier",
+    "en": "Art Studio",
+    "es": "Estudio de arte",
+    "fr": "Atelier d'artiste",
+    "ja": "アトリエ",
+    "ko": "미술 작업실",
+    "pt-BR": "Ateliê de arte",
+    "zh-Hans": "画室",
+    "zh-Hant": "畫室"
+   },
+   "order": 12,
+   "palette": {
+    "accent": "#E7663F",
+    "floor": "#C9B79C",
+    "light": "#FFFFFF",
+    "wall": "#F4F0E6"
+   },
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "id": "pet_room",
+   "kinds": [
+    "dog_bone",
+    "pet_bowl",
+    "tennis_ball",
+    "pet_collar",
+    "toy_mouse",
+    "fish_food",
+    "yarn_ball",
+    "pet_brush",
+    "squeaky_toy",
+    "cushion"
+   ],
+   "names": {
+    "de": "Haustierecke",
+    "en": "Pet Corner",
+    "es": "Rincón de mascotas",
+    "fr": "Coin des animaux",
+    "ja": "ペットコーナー",
+    "ko": "반려동물 코너",
+    "pt-BR": "Cantinho dos pets",
+    "zh-Hans": "宠物角",
+    "zh-Hant": "寵物角"
+   },
+   "order": 13,
+   "palette": {
+    "accent": "#D0864A",
+    "floor": "#B99467",
+    "light": "#FFF5DE",
+    "wall": "#F1E7D0"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "laundry_room",
+   "kinds": [
+    "detergent",
+    "clothespin",
+    "clothes_iron",
+    "lint_roller",
+    "spray_bottle",
+    "sock",
+    "rolled_towel",
+    "dryer_sheets",
+    "folded_shirt",
+    "hanger",
+    "bath_sponge",
+    "hoodie",
+    "shorts"
+   ],
+   "names": {
+    "de": "Waschküche",
+    "en": "Laundry Room",
+    "es": "Lavadero",
+    "fr": "Buanderie",
+    "ja": "ランドリールーム",
+    "ko": "세탁실",
+    "pt-BR": "Lavanderia",
+    "zh-Hans": "洗衣房",
+    "zh-Hant": "洗衣間"
+   },
+   "order": 14,
+   "palette": {
+    "accent": "#4D8FC9",
+    "floor": "#C8C2B8",
+    "light": "#F6FBFF",
+    "wall": "#DDEAF3"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "bakery",
+   "kinds": [
+    "baguette",
+    "croissant",
+    "donut",
+    "cupcake",
+    "cookie",
+    "pretzel",
+    "cake_slice",
+    "macaron",
+    "rolling_pin",
+    "flour_bag",
+    "cinnamon_roll",
+    "bread_loaf"
+   ],
+   "names": {
+    "de": "Sonnige Bäckerei",
+    "en": "Sunny Bakery",
+    "es": "Panadería soleada",
+    "fr": "Boulangerie ensoleillée",
+    "ja": "ひだまりベーカリー",
+    "ko": "햇살 베이커리",
+    "pt-BR": "Padaria ensolarada",
+    "zh-Hans": "阳光面包店",
+    "zh-Hant": "陽光麵包店"
+   },
+   "order": 15,
+   "palette": {
+    "accent": "#D9824B",
+    "floor": "#D2A679",
+    "light": "#FFF3DD",
+    "wall": "#F6E3C8"
+   },
+   "tags": [
+    "shop",
+    "food"
+   ]
+  },
+  {
+   "id": "restaurant",
+   "kinds": [
+    "plate",
+    "fork",
+    "spoon",
+    "napkin",
+    "salt_shaker",
+    "ketchup_bottle",
+    "candle",
+    "water_glass",
+    "pizza_slice",
+    "chopsticks",
+    "bowl",
+    "teapot",
+    "espresso_cup"
+   ],
+   "names": {
+    "de": "Bistro-Restaurant",
+    "en": "Bistro Restaurant",
+    "es": "Restaurante bistró",
+    "fr": "Bistrot",
+    "ja": "ビストロ",
+    "ko": "비스트로 레스토랑",
+    "pt-BR": "Bistrô",
+    "zh-Hans": "小酒馆餐厅",
+    "zh-Hant": "小酒館餐廳"
+   },
+   "order": 16,
+   "palette": {
+    "accent": "#B33A3A",
+    "floor": "#6F4E37",
+    "light": "#FFE2C2",
+    "wall": "#EADBC8"
+   },
+   "tags": [
+    "shop",
+    "food"
+   ]
+  },
+  {
+   "id": "flower_shop",
+   "kinds": [
+    "rose",
+    "tulip",
+    "sunflower",
+    "daisy",
+    "cactus",
+    "watering_can",
+    "seed_packet",
+    "twine_spool",
+    "pruning_shears",
+    "succulent",
+    "potted_fern"
+   ],
+   "names": {
+    "de": "Blumenladen",
+    "en": "Flower Shop",
+    "es": "Floristería",
+    "fr": "Fleuriste",
+    "ja": "お花屋さん",
+    "ko": "꽃집",
+    "pt-BR": "Floricultura",
+    "zh-Hans": "花店",
+    "zh-Hant": "花店"
+   },
+   "order": 17,
+   "palette": {
+    "accent": "#E46D8A",
+    "floor": "#BFA98A",
+    "light": "#FFFBF2",
+    "wall": "#EAF2E3"
+   },
+   "tags": [
+    "shop"
+   ]
+  },
+  {
+   "id": "beach_house",
+   "kinds": [
+    "seashell",
+    "starfish",
+    "sunglasses",
+    "flip_flop",
+    "sunscreen",
+    "beach_ball",
+    "sand_bucket",
+    "sun_hat",
+    "snorkel_mask",
+    "coconut",
+    "lifebuoy",
+    "watermelon_slice"
+   ],
+   "names": {
+    "de": "Strandhaus",
+    "en": "Beach House",
+    "es": "Casa de playa",
+    "fr": "Maison de plage",
+    "ja": "ビーチハウス",
+    "ko": "해변 별장",
+    "pt-BR": "Casa de praia",
+    "zh-Hans": "海滨小屋",
+    "zh-Hant": "海濱小屋"
+   },
+   "order": 18,
+   "palette": {
+    "accent": "#2FA4B5",
+    "floor": "#E8D5B0",
+    "light": "#FFFDF3",
+    "wall": "#DFF1F1"
+   },
+   "tags": [
+    "vacation"
+   ]
+  },
+  {
+   "id": "hotel_suite",
+   "kinds": [
+    "key_card",
+    "service_bell",
+    "luggage_tag",
+    "door_hanger",
+    "wrapped_chocolate",
+    "slipper",
+    "mini_toiletry",
+    "rolled_towel",
+    "travel_pillow",
+    "water_glass",
+    "soap_bar",
+    "ballpoint_pen"
+   ],
+   "names": {
+    "de": "Hotelsuite",
+    "en": "Hotel Suite",
+    "es": "Suite de hotel",
+    "fr": "Suite d'hôtel",
+    "ja": "ホテルのスイート",
+    "ko": "호텔 스위트룸",
+    "pt-BR": "Suíte de hotel",
+    "zh-Hans": "酒店套房",
+    "zh-Hant": "飯店套房"
+   },
+   "order": 19,
+   "palette": {
+    "accent": "#C29B4F",
+    "floor": "#8B6F55",
+    "light": "#FFF4E2",
+    "wall": "#E9E2D6"
+   },
+   "tags": [
+    "vacation"
+   ]
+  },
+  {
+   "id": "garden_shed",
+   "kinds": [
+    "trowel",
+    "watering_can",
+    "work_glove",
+    "seed_packet",
+    "flower_pot",
+    "pruning_shears",
+    "twine_spool",
+    "garden_gnome",
+    "plant_label",
+    "pinecone",
+    "rain_boot"
+   ],
+   "names": {
+    "de": "Gartenhaus",
+    "en": "Garden Shed",
+    "es": "Cobertizo de jardín",
+    "fr": "Abri de jardin",
+    "ja": "ガーデン物置",
+    "ko": "정원 창고",
+    "pt-BR": "Galpão do jardim",
+    "zh-Hans": "花园小屋",
+    "zh-Hant": "花園小屋"
+   },
+   "order": 20,
+   "palette": {
+    "accent": "#6B9A4B",
+    "floor": "#8E7556",
+    "light": "#F7FBEF",
+    "wall": "#D9E3CF"
+   },
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "vacation_home",
+   "kinds": [
+    "camera",
+    "passport",
+    "map",
+    "sunglasses",
+    "postcard",
+    "travel_pillow",
+    "snow_globe",
+    "mug",
+    "knit_scarf",
+    "book",
+    "wristwatch"
+   ],
+   "names": {
+    "de": "Ferienhaus in den Bergen",
+    "en": "Mountain Vacation Home",
+    "es": "Casa vacacional en la montaña",
+    "fr": "Chalet de vacances",
+    "ja": "山の別荘",
+    "ko": "산속 휴가 별장",
+    "pt-BR": "Casa de férias na montanha",
+    "zh-Hans": "山间度假屋",
+    "zh-Hant": "山中度假屋"
+   },
+   "order": 21,
+   "palette": {
+    "accent": "#3F6E8C",
+    "floor": "#8A6A4E",
+    "light": "#FFF0DC",
+    "wall": "#E6DCCF"
+   },
+   "tags": [
+    "vacation"
+   ]
+  },
+  {
+   "id": "luxury_apartment",
+   "kinds": [
+    "wristwatch",
+    "perfume_bottle",
+    "handbag",
+    "candle",
+    "vase",
+    "ring_box",
+    "necklace",
+    "bracelet",
+    "earrings",
+    "hourglass",
+    "picture_frame",
+    "high_heel"
+   ],
+   "names": {
+    "de": "Luxuswohnung",
+    "en": "Luxury Apartment",
+    "es": "Apartamento de lujo",
+    "fr": "Appartement de luxe",
+    "ja": "高級マンション",
+    "ko": "고급 아파트",
+    "pt-BR": "Apartamento de luxo",
+    "zh-Hans": "豪华公寓",
+    "zh-Hant": "豪華公寓"
+   },
+   "order": 22,
+   "palette": {
+    "accent": "#B08D57",
+    "floor": "#5B4A3E",
+    "light": "#FFF8EC",
+    "wall": "#ECE8E1"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "toy_store",
+   "kinds": [
+    "teddy_bear",
+    "toy_car",
+    "building_block",
+    "yo_yo",
+    "toy_robot",
+    "toy_rocket",
+    "spinning_top",
+    "toy_train",
+    "kite",
+    "rubber_duck",
+    "dice",
+    "beach_ball"
+   ],
+   "names": {
+    "de": "Spielzeugladen",
+    "en": "Toy Store",
+    "es": "Juguetería",
+    "fr": "Magasin de jouets",
+    "ja": "おもちゃ屋さん",
+    "ko": "장난감 가게",
+    "pt-BR": "Loja de brinquedos",
+    "zh-Hans": "玩具店",
+    "zh-Hant": "玩具店"
+   },
+   "order": 23,
+   "palette": {
+    "accent": "#E9584B",
+    "floor": "#C9A27A",
+    "light": "#FFF7E8",
+    "wall": "#FBEBD3"
+   },
+   "tags": [
+    "shop"
+   ]
+  },
+  {
+   "id": "music_studio",
+   "kinds": [
+    "headphones_studio",
+    "microphone",
+    "vinyl_record",
+    "cassette",
+    "guitar_pick",
+    "drumsticks",
+    "maracas",
+    "harmonica",
+    "metronome",
+    "sheet_music",
+    "ukulele"
+   ],
+   "names": {
+    "de": "Musikstudio",
+    "en": "Music Studio",
+    "es": "Estudio de música",
+    "fr": "Studio de musique",
+    "ja": "音楽スタジオ",
+    "ko": "음악 스튜디오",
+    "pt-BR": "Estúdio de música",
+    "zh-Hans": "音乐工作室",
+    "zh-Hant": "音樂工作室"
+   },
+   "order": 24,
+   "palette": {
+    "accent": "#E2A23B",
+    "floor": "#4A3B33",
+    "light": "#FFD9A0",
+    "wall": "#2F3340"
+   },
+   "tags": [
+    "work",
+    "night"
+   ]
+  },
+  {
+   "id": "classroom",
+   "kinds": [
+    "crayon",
+    "pencil",
+    "eraser",
+    "ruler",
+    "glue_stick",
+    "apple",
+    "calculator",
+    "globe",
+    "pencil_sharpener",
+    "notebook",
+    "scissors"
+   ],
+   "names": {
+    "de": "Klassenzimmer",
+    "en": "School Classroom",
+    "es": "Aula escolar",
+    "fr": "Salle de classe",
+    "ja": "学校の教室",
+    "ko": "학교 교실",
+    "pt-BR": "Sala de aula",
+    "zh-Hans": "学校教室",
+    "zh-Hant": "學校教室"
+   },
+   "order": 25,
+   "palette": {
+    "accent": "#3D8B5A",
+    "floor": "#B48E62",
+    "light": "#FFFDF0",
+    "wall": "#E9EFDF"
+   },
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "id": "camping_cabin",
+   "kinds": [
+    "lantern",
+    "compass",
+    "marshmallow_bag",
+    "canteen",
+    "binoculars",
+    "pinecone",
+    "matchbox",
+    "enamel_mug",
+    "map",
+    "multitool",
+    "firewood",
+    "flashlight"
+   ],
+   "names": {
+    "de": "Campinghütte",
+    "en": "Camping Cabin",
+    "es": "Cabaña de campamento",
+    "fr": "Cabane de camping",
+    "ja": "キャンプ小屋",
+    "ko": "캠핑 오두막",
+    "pt-BR": "Cabana de acampamento",
+    "zh-Hans": "露营小木屋",
+    "zh-Hant": "露營小木屋"
+   },
+   "order": 26,
+   "palette": {
+    "accent": "#C0562F",
+    "floor": "#6B4B33",
+    "light": "#FFDDB0",
+    "wall": "#C9A982"
+   },
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "holiday_room",
+   "kinds": [
+    "ornament",
+    "candy_cane",
+    "gift_box",
+    "star_topper",
+    "stocking",
+    "gingerbread",
+    "snow_globe",
+    "pinecone",
+    "jingle_bell",
+    "mitten",
+    "candle",
+    "cocoa_tin"
+   ],
+   "names": {
+    "de": "Festliches Wohnzimmer",
+    "en": "Holiday Living Room",
+    "es": "Salón festivo",
+    "fr": "Salon des fêtes",
+    "ja": "ホリデーリビング",
+    "ko": "홀리데이 거실",
+    "pt-BR": "Sala de festas",
+    "zh-Hans": "节日客厅",
+    "zh-Hant": "節日客廳"
+   },
+   "order": 27,
+   "palette": {
+    "accent": "#C23B3B",
+    "floor": "#7C5A43",
+    "light": "#FFE6C4",
+    "wall": "#E6D7C6"
+   },
+   "tags": [
+    "seasonal"
+   ]
+  },
+  {
+   "id": "craft_workshop",
+   "kinds": [
+    "yarn_ball",
+    "knitting_needles",
+    "button",
+    "thimble",
+    "pin_cushion",
+    "thread_spool",
+    "soft_tape",
+    "embroidery_hoop",
+    "glue_gun",
+    "scissors",
+    "clay_block"
+   ],
+   "names": {
+    "de": "Bastelwerkstatt",
+    "en": "Craft Workshop",
+    "es": "Taller de manualidades",
+    "fr": "Atelier de loisirs créatifs",
+    "ja": "クラフト工房",
+    "ko": "공예 공방",
+    "pt-BR": "Ateliê de artesanato",
+    "zh-Hans": "手工作坊",
+    "zh-Hant": "手作工坊"
+   },
+   "order": 28,
+   "palette": {
+    "accent": "#8F5DB8",
+    "floor": "#B28A64",
+    "light": "#FFF6EC",
+    "wall": "#F2E6DA"
+   },
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "id": "dream_dollhouse",
+   "kinds": [
+    "mini_chair",
+    "mini_bed",
+    "mini_lamp",
+    "mini_bathtub",
+    "mini_piano",
+    "mini_sofa",
+    "mini_fridge",
+    "teddy_bear",
+    "picture_frame",
+    "building_block",
+    "toy_train"
+   ],
+   "names": {
+    "de": "Miniatur-Traumhaus",
+    "en": "Miniature Dream Home",
+    "es": "Casa de ensueño en miniatura",
+    "fr": "Maison de rêve miniature",
+    "ja": "ミニチュアの夢の家",
+    "ko": "미니어처 드림 하우스",
+    "pt-BR": "Casa dos sonhos em miniatura",
+    "zh-Hans": "迷你梦想之家",
+    "zh-Hant": "迷你夢想之家"
+   },
+   "order": 29,
+   "palette": {
+    "accent": "#8CB6D9",
+    "floor": "#C9A98E",
+    "light": "#FFF6FB",
+    "wall": "#F4E4EE"
+   },
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "id": "farmers_market",
+   "kinds": [
+    "lemon",
+    "pear",
+    "strawberry",
+    "grapes",
+    "cherries",
+    "pineapple",
+    "eggplant",
+    "corn",
+    "bell_pepper",
+    "onion",
+    "mushroom",
+    "honey_jar",
+    "tomato",
+    "carrot",
+    "apple"
+   ],
+   "names": {
+    "de": "Bauernmarkt",
+    "en": "Farmers Market",
+    "es": "Mercado de agricultores",
+    "fr": "Marché fermier",
+    "ja": "ファーマーズマーケット",
+    "ko": "파머스 마켓",
+    "pt-BR": "Feira livre",
+    "zh-Hans": "农夫市集",
+    "zh-Hant": "農夫市集"
+   },
+   "order": 30,
+   "palette": {
+    "accent": "#D95F3B",
+    "floor": "#A98A5E",
+    "light": "#FFFBE6",
+    "wall": "#EFF0D8"
+   },
+   "tags": [
+    "shop",
+    "food"
+   ]
+  }
+ ],
+ "kinds": [
+  {
+   "category": "fruit",
+   "id": "apple",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Apfel",
+    "en": "Apple",
+    "es": "Manzana",
+    "fr": "Pomme",
+    "ja": "りんご",
+    "ko": "사과",
+    "pt-BR": "Maçã",
+    "zh-Hans": "苹果",
+    "zh-Hant": "蘋果"
+   },
+   "size": 1
+  },
+  {
+   "category": "fruit",
+   "id": "banana",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Banane",
+    "en": "Banana",
+    "es": "Plátano",
+    "fr": "Banane",
+    "ja": "バナナ",
+    "ko": "바나나",
+    "pt-BR": "Banana",
+    "zh-Hans": "香蕉",
+    "zh-Hant": "香蕉"
+   },
+   "size": 2
+  },
+  {
+   "category": "fruit",
+   "id": "orange",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Orange",
+    "en": "Orange",
+    "es": "Naranja",
+    "fr": "Orange",
+    "ja": "オレンジ",
+    "ko": "오렌지",
+    "pt-BR": "Laranja",
+    "zh-Hans": "橙子",
+    "zh-Hant": "柳橙"
+   },
+   "size": 1
+  },
+  {
+   "category": "fruit",
+   "id": "lemon",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Zitrone",
+    "en": "Lemon",
+    "es": "Limón",
+    "fr": "Citron",
+    "ja": "レモン",
+    "ko": "레몬",
+    "pt-BR": "Limão-siciliano",
+    "zh-Hans": "柠檬",
+    "zh-Hant": "檸檬"
+   },
+   "size": 1
+  },
+  {
+   "category": "fruit",
+   "id": "pear",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Birne",
+    "en": "Pear",
+    "es": "Pera",
+    "fr": "Poire",
+    "ja": "洋なし",
+    "ko": "배",
+    "pt-BR": "Pera",
+    "zh-Hans": "梨",
+    "zh-Hant": "梨"
+   },
+   "size": 1
+  },
+  {
+   "category": "fruit",
+   "id": "strawberry",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Erdbeere",
+    "en": "Strawberry",
+    "es": "Fresa",
+    "fr": "Fraise",
+    "ja": "いちご",
+    "ko": "딸기",
+    "pt-BR": "Morango",
+    "zh-Hans": "草莓",
+    "zh-Hant": "草莓"
+   },
+   "size": 1
+  },
+  {
+   "category": "fruit",
+   "id": "grapes",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Weintrauben",
+    "en": "Grapes",
+    "es": "Uvas",
+    "fr": "Raisin",
+    "ja": "ぶどう",
+    "ko": "포도",
+    "pt-BR": "Uvas",
+    "zh-Hans": "葡萄",
+    "zh-Hant": "葡萄"
+   },
+   "size": 2
+  },
+  {
+   "category": "fruit",
+   "id": "watermelon_slice",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Melonenscheibe",
+    "en": "Watermelon Slice",
+    "es": "Rodaja de sandía",
+    "fr": "Tranche de pastèque",
+    "ja": "すいか（一切れ）",
+    "ko": "수박 조각",
+    "pt-BR": "Fatia de melancia",
+    "zh-Hans": "西瓜片",
+    "zh-Hant": "西瓜片"
+   },
+   "size": 2
+  },
+  {
+   "category": "fruit",
+   "id": "cherries",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kirschen",
+    "en": "Cherries",
+    "es": "Cerezas",
+    "fr": "Cerises",
+    "ja": "さくらんぼ",
+    "ko": "체리",
+    "pt-BR": "Cerejas",
+    "zh-Hans": "樱桃",
+    "zh-Hant": "櫻桃"
+   },
+   "size": 1
+  },
+  {
+   "category": "fruit",
+   "id": "pineapple",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Ananas",
+    "en": "Pineapple",
+    "es": "Piña",
+    "fr": "Ananas",
+    "ja": "パイナップル",
+    "ko": "파인애플",
+    "pt-BR": "Abacaxi",
+    "zh-Hans": "菠萝",
+    "zh-Hant": "鳳梨"
+   },
+   "size": 3
+  },
+  {
+   "category": "fruit",
+   "id": "coconut",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kokosnuss",
+    "en": "Coconut",
+    "es": "Coco",
+    "fr": "Noix de coco",
+    "ja": "ココナッツ",
+    "ko": "코코넛",
+    "pt-BR": "Coco",
+    "zh-Hans": "椰子",
+    "zh-Hant": "椰子"
+   },
+   "size": 2
+  },
+  {
+   "category": "vegetable",
+   "id": "carrot",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Karotte",
+    "en": "Carrot",
+    "es": "Zanahoria",
+    "fr": "Carotte",
+    "ja": "にんじん",
+    "ko": "당근",
+    "pt-BR": "Cenoura",
+    "zh-Hans": "胡萝卜",
+    "zh-Hant": "紅蘿蔔"
+   },
+   "size": 2
+  },
+  {
+   "category": "vegetable",
+   "id": "tomato",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Tomate",
+    "en": "Tomato",
+    "es": "Tomate",
+    "fr": "Tomate",
+    "ja": "トマト",
+    "ko": "토마토",
+    "pt-BR": "Tomate",
+    "zh-Hans": "番茄",
+    "zh-Hant": "番茄"
+   },
+   "size": 1
+  },
+  {
+   "category": "vegetable",
+   "id": "broccoli",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Brokkoli",
+    "en": "Broccoli",
+    "es": "Brócoli",
+    "fr": "Brocoli",
+    "ja": "ブロッコリー",
+    "ko": "브로콜리",
+    "pt-BR": "Brócolis",
+    "zh-Hans": "西兰花",
+    "zh-Hant": "花椰菜"
+   },
+   "size": 2
+  },
+  {
+   "category": "vegetable",
+   "id": "eggplant",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Aubergine",
+    "en": "Eggplant",
+    "es": "Berenjena",
+    "fr": "Aubergine",
+    "ja": "なす",
+    "ko": "가지",
+    "pt-BR": "Berinjela",
+    "zh-Hans": "茄子",
+    "zh-Hant": "茄子"
+   },
+   "size": 2
+  },
+  {
+   "category": "vegetable",
+   "id": "corn",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Maiskolben",
+    "en": "Corn Cob",
+    "es": "Mazorca",
+    "fr": "Épi de maïs",
+    "ja": "とうもろこし",
+    "ko": "옥수수",
+    "pt-BR": "Espiga de milho",
+    "zh-Hans": "玉米",
+    "zh-Hant": "玉米"
+   },
+   "size": 2
+  },
+  {
+   "category": "vegetable",
+   "id": "bell_pepper",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Paprika",
+    "en": "Bell Pepper",
+    "es": "Pimiento",
+    "fr": "Poivron",
+    "ja": "パプリカ",
+    "ko": "파프리카",
+    "pt-BR": "Pimentão",
+    "zh-Hans": "甜椒",
+    "zh-Hant": "甜椒"
+   },
+   "size": 1
+  },
+  {
+   "category": "vegetable",
+   "id": "onion",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Zwiebel",
+    "en": "Onion",
+    "es": "Cebolla",
+    "fr": "Oignon",
+    "ja": "玉ねぎ",
+    "ko": "양파",
+    "pt-BR": "Cebola",
+    "zh-Hans": "洋葱",
+    "zh-Hant": "洋蔥"
+   },
+   "size": 1
+  },
+  {
+   "category": "vegetable",
+   "id": "mushroom",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Pilz",
+    "en": "Mushroom",
+    "es": "Champiñón",
+    "fr": "Champignon",
+    "ja": "きのこ",
+    "ko": "버섯",
+    "pt-BR": "Cogumelo",
+    "zh-Hans": "蘑菇",
+    "zh-Hant": "蘑菇"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "bread_loaf",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Brotlaib",
+    "en": "Bread Loaf",
+    "es": "Hogaza de pan",
+    "fr": "Miche de pain",
+    "ja": "食パン",
+    "ko": "식빵",
+    "pt-BR": "Pão de forma",
+    "zh-Hans": "面包",
+    "zh-Hant": "吐司"
+   },
+   "size": 2
+  },
+  {
+   "category": "baked",
+   "id": "baguette",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Baguette",
+    "en": "Baguette",
+    "es": "Baguette",
+    "fr": "Baguette",
+    "ja": "バゲット",
+    "ko": "바게트",
+    "pt-BR": "Baguete",
+    "zh-Hans": "法棍",
+    "zh-Hant": "法國麵包"
+   },
+   "size": 3
+  },
+  {
+   "category": "baked",
+   "id": "croissant",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Croissant",
+    "en": "Croissant",
+    "es": "Cruasán",
+    "fr": "Croissant",
+    "ja": "クロワッサン",
+    "ko": "크루아상",
+    "pt-BR": "Croissant",
+    "zh-Hans": "牛角包",
+    "zh-Hant": "可頌"
+   },
+   "size": 2
+  },
+  {
+   "category": "baked",
+   "id": "donut",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Donut",
+    "en": "Donut",
+    "es": "Dónut",
+    "fr": "Beignet",
+    "ja": "ドーナツ",
+    "ko": "도넛",
+    "pt-BR": "Rosquinha",
+    "zh-Hans": "甜甜圈",
+    "zh-Hant": "甜甜圈"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "cupcake",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Cupcake",
+    "en": "Cupcake",
+    "es": "Magdalena",
+    "fr": "Cupcake",
+    "ja": "カップケーキ",
+    "ko": "컵케이크",
+    "pt-BR": "Cupcake",
+    "zh-Hans": "纸杯蛋糕",
+    "zh-Hant": "杯子蛋糕"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "cookie",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Keks",
+    "en": "Cookie",
+    "es": "Galleta",
+    "fr": "Cookie",
+    "ja": "クッキー",
+    "ko": "쿠키",
+    "pt-BR": "Biscoito",
+    "zh-Hans": "曲奇",
+    "zh-Hant": "餅乾"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "pretzel",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Brezel",
+    "en": "Pretzel",
+    "es": "Pretzel",
+    "fr": "Bretzel",
+    "ja": "プレッツェル",
+    "ko": "프레첼",
+    "pt-BR": "Pretzel",
+    "zh-Hans": "椒盐卷饼",
+    "zh-Hant": "蝴蝶餅"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "cake_slice",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kuchenstück",
+    "en": "Cake Slice",
+    "es": "Porción de pastel",
+    "fr": "Part de gâteau",
+    "ja": "ケーキ（一切れ）",
+    "ko": "케이크 조각",
+    "pt-BR": "Fatia de bolo",
+    "zh-Hans": "蛋糕切片",
+    "zh-Hant": "蛋糕切片"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "macaron",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Macaron",
+    "en": "Macaron",
+    "es": "Macaron",
+    "fr": "Macaron",
+    "ja": "マカロン",
+    "ko": "마카롱",
+    "pt-BR": "Macaron",
+    "zh-Hans": "马卡龙",
+    "zh-Hant": "馬卡龍"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "cinnamon_roll",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Zimtschnecke",
+    "en": "Cinnamon Roll",
+    "es": "Rollo de canela",
+    "fr": "Roulé à la cannelle",
+    "ja": "シナモンロール",
+    "ko": "시나몬 롤",
+    "pt-BR": "Rolinho de canela",
+    "zh-Hans": "肉桂卷",
+    "zh-Hant": "肉桂捲"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "muffin",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Muffin",
+    "en": "Muffin",
+    "es": "Muffin",
+    "fr": "Muffin",
+    "ja": "マフィン",
+    "ko": "머핀",
+    "pt-BR": "Muffin",
+    "zh-Hans": "松饼",
+    "zh-Hant": "馬芬"
+   },
+   "size": 1
+  },
+  {
+   "category": "baked",
+   "id": "pizza_slice",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Pizzastück",
+    "en": "Pizza Slice",
+    "es": "Porción de pizza",
+    "fr": "Part de pizza",
+    "ja": "ピザ（一切れ）",
+    "ko": "피자 조각",
+    "pt-BR": "Fatia de pizza",
+    "zh-Hans": "披萨片",
+    "zh-Hant": "披薩片"
+   },
+   "size": 2
+  },
+  {
+   "category": "groceries",
+   "id": "milk_carton",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Milchtüte",
+    "en": "Milk Carton",
+    "es": "Cartón de leche",
+    "fr": "Brique de lait",
+    "ja": "牛乳パック",
+    "ko": "우유팩",
+    "pt-BR": "Caixa de leite",
+    "zh-Hans": "牛奶盒",
+    "zh-Hant": "牛奶盒"
+   },
+   "size": 2
+  },
+  {
+   "category": "groceries",
+   "id": "cereal_box",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Müslipackung",
+    "en": "Cereal Box",
+    "es": "Caja de cereales",
+    "fr": "Boîte de céréales",
+    "ja": "シリアルの箱",
+    "ko": "시리얼 상자",
+    "pt-BR": "Caixa de cereal",
+    "zh-Hans": "麦片盒",
+    "zh-Hant": "穀片盒"
+   },
+   "size": 3
+  },
+  {
+   "category": "groceries",
+   "id": "cheese_wedge",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Käseecke",
+    "en": "Cheese Wedge",
+    "es": "Cuña de queso",
+    "fr": "Part de fromage",
+    "ja": "チーズ",
+    "ko": "치즈 조각",
+    "pt-BR": "Fatia de queijo",
+    "zh-Hans": "奶酪块",
+    "zh-Hant": "起司塊"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "egg_carton",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Eierkarton",
+    "en": "Egg Carton",
+    "es": "Huevera",
+    "fr": "Boîte d'œufs",
+    "ja": "卵パック",
+    "ko": "달걀판",
+    "pt-BR": "Caixa de ovos",
+    "zh-Hans": "鸡蛋盒",
+    "zh-Hant": "雞蛋盒"
+   },
+   "size": 2
+  },
+  {
+   "category": "groceries",
+   "id": "soup_can",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Suppendose",
+    "en": "Soup Can",
+    "es": "Lata de sopa",
+    "fr": "Boîte de soupe",
+    "ja": "スープ缶",
+    "ko": "수프 캔",
+    "pt-BR": "Lata de sopa",
+    "zh-Hans": "汤罐头",
+    "zh-Hant": "湯罐頭"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "juice_bottle",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Saftflasche",
+    "en": "Juice Bottle",
+    "es": "Botella de zumo",
+    "fr": "Bouteille de jus",
+    "ja": "ジュースのボトル",
+    "ko": "주스병",
+    "pt-BR": "Garrafa de suco",
+    "zh-Hans": "果汁瓶",
+    "zh-Hant": "果汁瓶"
+   },
+   "size": 2
+  },
+  {
+   "category": "groceries",
+   "id": "honey_jar",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Honigglas",
+    "en": "Honey Jar",
+    "es": "Tarro de miel",
+    "fr": "Pot de miel",
+    "ja": "はちみつの瓶",
+    "ko": "꿀단지",
+    "pt-BR": "Pote de mel",
+    "zh-Hans": "蜂蜜罐",
+    "zh-Hant": "蜂蜜罐"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "jam_jar",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Marmeladenglas",
+    "en": "Jam Jar",
+    "es": "Tarro de mermelada",
+    "fr": "Pot de confiture",
+    "ja": "ジャムの瓶",
+    "ko": "잼 병",
+    "pt-BR": "Pote de geleia",
+    "zh-Hans": "果酱瓶",
+    "zh-Hant": "果醬罐"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "flour_bag",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Mehltüte",
+    "en": "Flour Bag",
+    "es": "Bolsa de harina",
+    "fr": "Sac de farine",
+    "ja": "小麦粉の袋",
+    "ko": "밀가루 봉지",
+    "pt-BR": "Saco de farinha",
+    "zh-Hans": "面粉袋",
+    "zh-Hant": "麵粉袋"
+   },
+   "size": 2
+  },
+  {
+   "category": "groceries",
+   "id": "coffee_bag",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kaffeebohnen-Beutel",
+    "en": "Coffee Bean Bag",
+    "es": "Bolsa de café",
+    "fr": "Sachet de café",
+    "ja": "コーヒー豆の袋",
+    "ko": "원두 봉지",
+    "pt-BR": "Pacote de café",
+    "zh-Hans": "咖啡豆袋",
+    "zh-Hant": "咖啡豆袋"
+   },
+   "size": 2
+  },
+  {
+   "category": "groceries",
+   "id": "tea_box",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Teeschachtel",
+    "en": "Tea Box",
+    "es": "Caja de té",
+    "fr": "Boîte de thé",
+    "ja": "紅茶の箱",
+    "ko": "차 상자",
+    "pt-BR": "Caixa de chá",
+    "zh-Hans": "茶叶盒",
+    "zh-Hant": "茶葉盒"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "cocoa_tin",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kakaodose",
+    "en": "Cocoa Tin",
+    "es": "Lata de cacao",
+    "fr": "Boîte de cacao",
+    "ja": "ココアの缶",
+    "ko": "코코아 캔",
+    "pt-BR": "Lata de chocolate em pó",
+    "zh-Hans": "可可罐",
+    "zh-Hant": "可可罐"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "marshmallow_bag",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Marshmallow-Tüte",
+    "en": "Marshmallow Bag",
+    "es": "Bolsa de nubes",
+    "fr": "Sachet de guimauves",
+    "ja": "マシュマロの袋",
+    "ko": "마시멜로 봉지",
+    "pt-BR": "Pacote de marshmallow",
+    "zh-Hans": "棉花糖袋",
+    "zh-Hant": "棉花糖袋"
+   },
+   "size": 1
+  },
+  {
+   "category": "groceries",
+   "id": "wrapped_chocolate",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Eingewickelte Praline",
+    "en": "Wrapped Chocolate",
+    "es": "Bombón envuelto",
+    "fr": "Chocolat emballé",
+    "ja": "個包装チョコ",
+    "ko": "포장 초콜릿",
+    "pt-BR": "Bombom embrulhado",
+    "zh-Hans": "独立包装巧克力",
+    "zh-Hant": "包裝巧克力"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "mug",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Becher",
+    "en": "Mug",
+    "es": "Taza",
+    "fr": "Mug",
+    "ja": "マグカップ",
+    "ko": "머그잔",
+    "pt-BR": "Caneca",
+    "zh-Hans": "马克杯",
+    "zh-Hant": "馬克杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "teacup",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Teetasse",
+    "en": "Teacup",
+    "es": "Taza de té",
+    "fr": "Tasse à thé",
+    "ja": "ティーカップ",
+    "ko": "찻잔",
+    "pt-BR": "Xícara de chá",
+    "zh-Hans": "茶杯",
+    "zh-Hant": "茶杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "espresso_cup",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Espressotasse",
+    "en": "Espresso Cup",
+    "es": "Taza de espresso",
+    "fr": "Tasse à expresso",
+    "ja": "エスプレッソカップ",
+    "ko": "에스프레소 잔",
+    "pt-BR": "Xícara de espresso",
+    "zh-Hans": "浓缩咖啡杯",
+    "zh-Hant": "濃縮咖啡杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "takeaway_cup",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "To-go-Becher",
+    "en": "Takeaway Cup",
+    "es": "Vaso para llevar",
+    "fr": "Gobelet à emporter",
+    "ja": "テイクアウトカップ",
+    "ko": "테이크아웃 컵",
+    "pt-BR": "Copo para viagem",
+    "zh-Hans": "外带杯",
+    "zh-Hant": "外帶杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "water_glass",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Wasserglas",
+    "en": "Water Glass",
+    "es": "Vaso de agua",
+    "fr": "Verre d'eau",
+    "ja": "グラス",
+    "ko": "물컵",
+    "pt-BR": "Copo d'água",
+    "zh-Hans": "水杯",
+    "zh-Hant": "水杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "latte_glass",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Latte-Glas",
+    "en": "Latte Glass",
+    "es": "Vaso de latte",
+    "fr": "Verre à latte",
+    "ja": "ラテグラス",
+    "ko": "라테 잔",
+    "pt-BR": "Copo de latte",
+    "zh-Hans": "拿铁杯",
+    "zh-Hant": "拿鐵杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "enamel_mug",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Emaillebecher",
+    "en": "Enamel Camp Mug",
+    "es": "Taza esmaltada",
+    "fr": "Tasse émaillée",
+    "ja": "ホーローマグ",
+    "ko": "법랑 머그",
+    "pt-BR": "Caneca esmaltada",
+    "zh-Hans": "搪瓷杯",
+    "zh-Hant": "琺瑯杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "drinkware",
+   "id": "water_bottle",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Trinkflasche",
+    "en": "Water Bottle",
+    "es": "Botella de agua",
+    "fr": "Gourde",
+    "ja": "水筒",
+    "ko": "물병",
+    "pt-BR": "Garrafa de água",
+    "zh-Hans": "水瓶",
+    "zh-Hant": "水壺"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "plate",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Teller",
+    "en": "Plate",
+    "es": "Plato",
+    "fr": "Assiette",
+    "ja": "皿",
+    "ko": "접시",
+    "pt-BR": "Prato",
+    "zh-Hans": "盘子",
+    "zh-Hant": "盤子"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "bowl",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schüssel",
+    "en": "Bowl",
+    "es": "Cuenco",
+    "fr": "Bol",
+    "ja": "ボウル",
+    "ko": "그릇",
+    "pt-BR": "Tigela",
+    "zh-Hans": "碗",
+    "zh-Hant": "碗"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "teapot",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Teekanne",
+    "en": "Teapot",
+    "es": "Tetera",
+    "fr": "Théière",
+    "ja": "ティーポット",
+    "ko": "찻주전자",
+    "pt-BR": "Bule",
+    "zh-Hans": "茶壶",
+    "zh-Hant": "茶壺"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "fork",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gabel",
+    "en": "Fork",
+    "es": "Tenedor",
+    "fr": "Fourchette",
+    "ja": "フォーク",
+    "ko": "포크",
+    "pt-BR": "Garfo",
+    "zh-Hans": "叉子",
+    "zh-Hant": "叉子"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "spoon",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Löffel",
+    "en": "Spoon",
+    "es": "Cuchara",
+    "fr": "Cuillère",
+    "ja": "スプーン",
+    "ko": "숟가락",
+    "pt-BR": "Colher",
+    "zh-Hans": "勺子",
+    "zh-Hant": "湯匙"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "salt_shaker",
+   "material": "glass",
+   "materialBinnable": false,
+   "names": {
+    "de": "Salzstreuer",
+    "en": "Salt Shaker",
+    "es": "Salero",
+    "fr": "Salière",
+    "ja": "塩入れ",
+    "ko": "소금통",
+    "pt-BR": "Saleiro",
+    "zh-Hans": "盐瓶",
+    "zh-Hant": "鹽罐"
+   },
+   "size": 1
+  },
+  {
+   "category": "tableware",
+   "id": "napkin",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gefaltete Serviette",
+    "en": "Folded Napkin",
+    "es": "Servilleta doblada",
+    "fr": "Serviette pliée",
+    "ja": "ナプキン",
+    "ko": "냅킨",
+    "pt-BR": "Guardanapo dobrado",
+    "zh-Hans": "餐巾",
+    "zh-Hant": "餐巾"
+   },
+   "size": 1
+  },
+  {
+   "category": "tableware",
+   "id": "milk_jug",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Milchkännchen",
+    "en": "Milk Jug",
+    "es": "Jarrita de leche",
+    "fr": "Pot à lait",
+    "ja": "ミルクピッチャー",
+    "ko": "우유 주전자",
+    "pt-BR": "Leiteira",
+    "zh-Hans": "奶盅",
+    "zh-Hant": "奶盅"
+   },
+   "size": 1
+  },
+  {
+   "category": "tableware",
+   "id": "ketchup_bottle",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Ketchupflasche",
+    "en": "Ketchup Bottle",
+    "es": "Bote de kétchup",
+    "fr": "Flacon de ketchup",
+    "ja": "ケチャップ",
+    "ko": "케첩 병",
+    "pt-BR": "Frasco de ketchup",
+    "zh-Hans": "番茄酱瓶",
+    "zh-Hant": "番茄醬瓶"
+   },
+   "size": 2
+  },
+  {
+   "category": "tableware",
+   "id": "chopsticks",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Essstäbchen",
+    "en": "Chopsticks",
+    "es": "Palillos",
+    "fr": "Baguettes",
+    "ja": "箸",
+    "ko": "젓가락",
+    "pt-BR": "Hashi",
+    "zh-Hans": "筷子",
+    "zh-Hant": "筷子"
+   },
+   "size": 2
+  },
+  {
+   "category": "utensil",
+   "id": "whisk",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schneebesen",
+    "en": "Whisk",
+    "es": "Batidor",
+    "fr": "Fouet",
+    "ja": "泡立て器",
+    "ko": "거품기",
+    "pt-BR": "Batedor",
+    "zh-Hans": "打蛋器",
+    "zh-Hant": "打蛋器"
+   },
+   "size": 2
+  },
+  {
+   "category": "utensil",
+   "id": "spatula",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Pfannenwender",
+    "en": "Spatula",
+    "es": "Espátula",
+    "fr": "Spatule",
+    "ja": "フライ返し",
+    "ko": "뒤집개",
+    "pt-BR": "Espátula",
+    "zh-Hans": "锅铲",
+    "zh-Hant": "鍋鏟"
+   },
+   "size": 2
+  },
+  {
+   "category": "utensil",
+   "id": "ladle",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schöpfkelle",
+    "en": "Ladle",
+    "es": "Cucharón",
+    "fr": "Louche",
+    "ja": "おたま",
+    "ko": "국자",
+    "pt-BR": "Concha de cozinha",
+    "zh-Hans": "汤勺",
+    "zh-Hant": "湯勺"
+   },
+   "size": 2
+  },
+  {
+   "category": "utensil",
+   "id": "rolling_pin",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Nudelholz",
+    "en": "Rolling Pin",
+    "es": "Rodillo",
+    "fr": "Rouleau à pâtisserie",
+    "ja": "めん棒",
+    "ko": "밀대",
+    "pt-BR": "Rolo de massa",
+    "zh-Hans": "擀面杖",
+    "zh-Hant": "擀麵棍"
+   },
+   "size": 3
+  },
+  {
+   "category": "utensil",
+   "id": "oven_mitt",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Ofenhandschuh",
+    "en": "Oven Mitt",
+    "es": "Manopla de horno",
+    "fr": "Gant de cuisine",
+    "ja": "鍋つかみ",
+    "ko": "오븐 장갑",
+    "pt-BR": "Luva térmica",
+    "zh-Hans": "隔热手套",
+    "zh-Hant": "隔熱手套"
+   },
+   "size": 2
+  },
+  {
+   "category": "utensil",
+   "id": "measuring_cup",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Messbecher",
+    "en": "Measuring Cup",
+    "es": "Taza medidora",
+    "fr": "Verre doseur",
+    "ja": "計量カップ",
+    "ko": "계량컵",
+    "pt-BR": "Copo medidor",
+    "zh-Hans": "量杯",
+    "zh-Hant": "量杯"
+   },
+   "size": 1
+  },
+  {
+   "category": "utensil",
+   "id": "wooden_spoon",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kochlöffel",
+    "en": "Wooden Spoon",
+    "es": "Cuchara de madera",
+    "fr": "Cuillère en bois",
+    "ja": "木べら",
+    "ko": "나무 주걱",
+    "pt-BR": "Colher de pau",
+    "zh-Hans": "木勺",
+    "zh-Hant": "木湯匙"
+   },
+   "size": 2
+  },
+  {
+   "category": "utensil",
+   "id": "frying_pan",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Bratpfanne",
+    "en": "Frying Pan",
+    "es": "Sartén",
+    "fr": "Poêle",
+    "ja": "フライパン",
+    "ko": "프라이팬",
+    "pt-BR": "Frigideira",
+    "zh-Hans": "平底锅",
+    "zh-Hant": "平底鍋"
+   },
+   "size": 3
+  },
+  {
+   "category": "groceries",
+   "id": "egg",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Ei",
+    "en": "Egg",
+    "es": "Huevo",
+    "fr": "Œuf",
+    "ja": "卵",
+    "ko": "달걀",
+    "pt-BR": "Ovo",
+    "zh-Hans": "鸡蛋",
+    "zh-Hant": "雞蛋"
+   },
+   "size": 1
+  },
+  {
+   "category": "tops",
+   "id": "tshirt",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "T-Shirt",
+    "en": "T-Shirt",
+    "es": "Camiseta",
+    "fr": "T-shirt",
+    "ja": "Tシャツ",
+    "ko": "티셔츠",
+    "pt-BR": "Camiseta",
+    "zh-Hans": "T恤",
+    "zh-Hant": "T恤"
+   },
+   "size": 2
+  },
+  {
+   "category": "tops",
+   "id": "sweater",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Pullover",
+    "en": "Sweater",
+    "es": "Jersey",
+    "fr": "Pull",
+    "ja": "セーター",
+    "ko": "스웨터",
+    "pt-BR": "Suéter",
+    "zh-Hans": "毛衣",
+    "zh-Hant": "毛衣"
+   },
+   "size": 2
+  },
+  {
+   "category": "tops",
+   "id": "hoodie",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kapuzenpulli",
+    "en": "Hoodie",
+    "es": "Sudadera con capucha",
+    "fr": "Sweat à capuche",
+    "ja": "パーカー",
+    "ko": "후드티",
+    "pt-BR": "Moletom com capuz",
+    "zh-Hans": "连帽衫",
+    "zh-Hant": "連帽衫"
+   },
+   "size": 2
+  },
+  {
+   "category": "tops",
+   "id": "blouse",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Bluse",
+    "en": "Blouse",
+    "es": "Blusa",
+    "fr": "Chemisier",
+    "ja": "ブラウス",
+    "ko": "블라우스",
+    "pt-BR": "Blusa",
+    "zh-Hans": "女式衬衫",
+    "zh-Hant": "女用襯衫"
+   },
+   "size": 2
+  },
+  {
+   "category": "tops",
+   "id": "folded_shirt",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gefaltetes Hemd",
+    "en": "Folded Shirt",
+    "es": "Camisa doblada",
+    "fr": "Chemise pliée",
+    "ja": "たたんだシャツ",
+    "ko": "갠 셔츠",
+    "pt-BR": "Camisa dobrada",
+    "zh-Hans": "叠好的衬衫",
+    "zh-Hant": "摺好的襯衫"
+   },
+   "size": 2
+  },
+  {
+   "category": "bottoms",
+   "id": "jeans",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Jeans",
+    "en": "Jeans",
+    "es": "Vaqueros",
+    "fr": "Jean",
+    "ja": "ジーンズ",
+    "ko": "청바지",
+    "pt-BR": "Calça jeans",
+    "zh-Hans": "牛仔裤",
+    "zh-Hant": "牛仔褲"
+   },
+   "size": 2
+  },
+  {
+   "category": "bottoms",
+   "id": "skirt",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Rock",
+    "en": "Skirt",
+    "es": "Falda",
+    "fr": "Jupe",
+    "ja": "スカート",
+    "ko": "치마",
+    "pt-BR": "Saia",
+    "zh-Hans": "裙子",
+    "zh-Hant": "裙子"
+   },
+   "size": 2
+  },
+  {
+   "category": "bottoms",
+   "id": "shorts",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Shorts",
+    "en": "Shorts",
+    "es": "Pantalón corto",
+    "fr": "Short",
+    "ja": "ショートパンツ",
+    "ko": "반바지",
+    "pt-BR": "Short",
+    "zh-Hans": "短裤",
+    "zh-Hant": "短褲"
+   },
+   "size": 2
+  },
+  {
+   "category": "footwear",
+   "id": "sneaker",
+   "material": "fabric",
+   "materialBinnable": false,
+   "names": {
+    "de": "Sneaker",
+    "en": "Sneaker",
+    "es": "Zapatilla",
+    "fr": "Basket",
+    "ja": "スニーカー",
+    "ko": "운동화",
+    "pt-BR": "Tênis",
+    "zh-Hans": "运动鞋",
+    "zh-Hant": "運動鞋"
+   },
+   "size": 2
+  },
+  {
+   "category": "footwear",
+   "id": "high_heel",
+   "material": "leather",
+   "materialBinnable": true,
+   "names": {
+    "de": "High Heel",
+    "en": "High Heel",
+    "es": "Zapato de tacón",
+    "fr": "Escarpin",
+    "ja": "ハイヒール",
+    "ko": "하이힐",
+    "pt-BR": "Salto alto",
+    "zh-Hans": "高跟鞋",
+    "zh-Hant": "高跟鞋"
+   },
+   "size": 2
+  },
+  {
+   "category": "footwear",
+   "id": "boot",
+   "material": "leather",
+   "materialBinnable": true,
+   "names": {
+    "de": "Stiefel",
+    "en": "Boot",
+    "es": "Bota",
+    "fr": "Botte",
+    "ja": "ブーツ",
+    "ko": "부츠",
+    "pt-BR": "Bota",
+    "zh-Hans": "靴子",
+    "zh-Hant": "靴子"
+   },
+   "size": 2
+  },
+  {
+   "category": "footwear",
+   "id": "slipper",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Hausschuh",
+    "en": "Slipper",
+    "es": "Zapatilla de casa",
+    "fr": "Chausson",
+    "ja": "スリッパ",
+    "ko": "실내화",
+    "pt-BR": "Pantufa",
+    "zh-Hans": "拖鞋",
+    "zh-Hant": "室內拖鞋"
+   },
+   "size": 2
+  },
+  {
+   "category": "footwear",
+   "id": "flip_flop",
+   "material": "rubber",
+   "materialBinnable": true,
+   "names": {
+    "de": "Flip-Flop",
+    "en": "Flip-Flop",
+    "es": "Chancla",
+    "fr": "Tong",
+    "ja": "ビーチサンダル",
+    "ko": "쪼리",
+    "pt-BR": "Chinelo",
+    "zh-Hans": "人字拖",
+    "zh-Hant": "夾腳拖"
+   },
+   "size": 2
+  },
+  {
+   "category": "footwear",
+   "id": "rain_boot",
+   "material": "rubber",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gummistiefel",
+    "en": "Rain Boot",
+    "es": "Bota de agua",
+    "fr": "Botte de pluie",
+    "ja": "長ぐつ",
+    "ko": "장화",
+    "pt-BR": "Galocha",
+    "zh-Hans": "雨靴",
+    "zh-Hant": "雨鞋"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "sock",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Socke",
+    "en": "Sock",
+    "es": "Calcetín",
+    "fr": "Chaussette",
+    "ja": "靴下",
+    "ko": "양말",
+    "pt-BR": "Meia",
+    "zh-Hans": "袜子",
+    "zh-Hant": "襪子"
+   },
+   "size": 1
+  },
+  {
+   "category": "accessory",
+   "id": "necktie",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Krawatte",
+    "en": "Necktie",
+    "es": "Corbata",
+    "fr": "Cravate",
+    "ja": "ネクタイ",
+    "ko": "넥타이",
+    "pt-BR": "Gravata",
+    "zh-Hans": "领带",
+    "zh-Hant": "領帶"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "belt",
+   "material": "leather",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gürtel",
+    "en": "Belt",
+    "es": "Cinturón",
+    "fr": "Ceinture",
+    "ja": "ベルト",
+    "ko": "벨트",
+    "pt-BR": "Cinto",
+    "zh-Hans": "腰带",
+    "zh-Hant": "皮帶"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "sunglasses",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Sonnenbrille",
+    "en": "Sunglasses",
+    "es": "Gafas de sol",
+    "fr": "Lunettes de soleil",
+    "ja": "サングラス",
+    "ko": "선글라스",
+    "pt-BR": "Óculos de sol",
+    "zh-Hans": "太阳镜",
+    "zh-Hant": "太陽眼鏡"
+   },
+   "size": 1
+  },
+  {
+   "category": "accessory",
+   "id": "baseball_cap",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Baseballkappe",
+    "en": "Baseball Cap",
+    "es": "Gorra",
+    "fr": "Casquette",
+    "ja": "キャップ",
+    "ko": "야구 모자",
+    "pt-BR": "Boné",
+    "zh-Hans": "棒球帽",
+    "zh-Hant": "棒球帽"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "knit_scarf",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Strickschal",
+    "en": "Knit Scarf",
+    "es": "Bufanda de punto",
+    "fr": "Écharpe tricotée",
+    "ja": "ニットマフラー",
+    "ko": "니트 목도리",
+    "pt-BR": "Cachecol de tricô",
+    "zh-Hans": "针织围巾",
+    "zh-Hant": "針織圍巾"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "handbag",
+   "material": "leather",
+   "materialBinnable": true,
+   "names": {
+    "de": "Handtasche",
+    "en": "Handbag",
+    "es": "Bolso",
+    "fr": "Sac à main",
+    "ja": "ハンドバッグ",
+    "ko": "핸드백",
+    "pt-BR": "Bolsa",
+    "zh-Hans": "手提包",
+    "zh-Hant": "手提包"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "sun_hat",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Sonnenhut",
+    "en": "Sun Hat",
+    "es": "Sombrero de sol",
+    "fr": "Chapeau de soleil",
+    "ja": "麦わら帽子",
+    "ko": "밀짚모자",
+    "pt-BR": "Chapéu de sol",
+    "zh-Hans": "遮阳帽",
+    "zh-Hant": "遮陽帽"
+   },
+   "size": 3
+  },
+  {
+   "category": "accessory",
+   "id": "mitten",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Fäustling",
+    "en": "Mitten",
+    "es": "Manopla",
+    "fr": "Moufle",
+    "ja": "ミトン",
+    "ko": "벙어리장갑",
+    "pt-BR": "Luva de inverno",
+    "zh-Hans": "连指手套",
+    "zh-Hant": "連指手套"
+   },
+   "size": 1
+  },
+  {
+   "category": "accessory",
+   "id": "hanger",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kleiderbügel",
+    "en": "Clothes Hanger",
+    "es": "Percha",
+    "fr": "Cintre",
+    "ja": "ハンガー",
+    "ko": "옷걸이",
+    "pt-BR": "Cabide",
+    "zh-Hans": "衣架",
+    "zh-Hant": "衣架"
+   },
+   "size": 2
+  },
+  {
+   "category": "accessory",
+   "id": "reading_glasses",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Lesebrille",
+    "en": "Reading Glasses",
+    "es": "Gafas de lectura",
+    "fr": "Lunettes de lecture",
+    "ja": "老眼鏡",
+    "ko": "돋보기안경",
+    "pt-BR": "Óculos de leitura",
+    "zh-Hans": "老花镜",
+    "zh-Hant": "老花眼鏡"
+   },
+   "size": 1
+  },
+  {
+   "category": "jewelry",
+   "id": "wristwatch",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Armbanduhr",
+    "en": "Wristwatch",
+    "es": "Reloj de pulsera",
+    "fr": "Montre",
+    "ja": "腕時計",
+    "ko": "손목시계",
+    "pt-BR": "Relógio de pulso",
+    "zh-Hans": "手表",
+    "zh-Hant": "手錶"
+   },
+   "size": 1
+  },
+  {
+   "category": "jewelry",
+   "id": "necklace",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Perlenkette",
+    "en": "Pearl Necklace",
+    "es": "Collar de perlas",
+    "fr": "Collier de perles",
+    "ja": "真珠のネックレス",
+    "ko": "진주 목걸이",
+    "pt-BR": "Colar de pérolas",
+    "zh-Hans": "珍珠项链",
+    "zh-Hant": "珍珠項鍊"
+   },
+   "size": 1
+  },
+  {
+   "category": "jewelry",
+   "id": "ring_box",
+   "material": "fabric",
+   "materialBinnable": false,
+   "names": {
+    "de": "Ringschachtel",
+    "en": "Ring Box",
+    "es": "Estuche de anillo",
+    "fr": "Écrin à bague",
+    "ja": "指輪ケース",
+    "ko": "반지 상자",
+    "pt-BR": "Porta-anel",
+    "zh-Hans": "戒指盒",
+    "zh-Hant": "戒指盒"
+   },
+   "size": 1
+  },
+  {
+   "category": "jewelry",
+   "id": "earrings",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Ohrringe",
+    "en": "Earrings",
+    "es": "Pendientes",
+    "fr": "Boucles d'oreilles",
+    "ja": "イヤリング",
+    "ko": "귀걸이",
+    "pt-BR": "Brincos",
+    "zh-Hans": "耳环",
+    "zh-Hant": "耳環"
+   },
+   "size": 1
+  },
+  {
+   "category": "jewelry",
+   "id": "bracelet",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Armreif",
+    "en": "Bangle Bracelet",
+    "es": "Brazalete",
+    "fr": "Bracelet jonc",
+    "ja": "バングル",
+    "ko": "팔찌",
+    "pt-BR": "Pulseira",
+    "zh-Hans": "手镯",
+    "zh-Hant": "手鐲"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "teddy_bear",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Teddybär",
+    "en": "Teddy Bear",
+    "es": "Osito de peluche",
+    "fr": "Ours en peluche",
+    "ja": "テディベア",
+    "ko": "곰 인형",
+    "pt-BR": "Ursinho de pelúcia",
+    "zh-Hans": "泰迪熊",
+    "zh-Hant": "泰迪熊"
+   },
+   "size": 2
+  },
+  {
+   "category": "toy",
+   "id": "rubber_duck",
+   "material": "rubber",
+   "materialBinnable": true,
+   "names": {
+    "de": "Quietscheente",
+    "en": "Rubber Duck",
+    "es": "Patito de goma",
+    "fr": "Canard en caoutchouc",
+    "ja": "アヒルのおもちゃ",
+    "ko": "고무 오리",
+    "pt-BR": "Patinho de borracha",
+    "zh-Hans": "小黄鸭",
+    "zh-Hant": "小黃鴨"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "toy_car",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Spielzeugauto",
+    "en": "Toy Car",
+    "es": "Coche de juguete",
+    "fr": "Petite voiture",
+    "ja": "ミニカー",
+    "ko": "장난감 자동차",
+    "pt-BR": "Carrinho",
+    "zh-Hans": "玩具车",
+    "zh-Hant": "玩具車"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "building_block",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Bauklotz",
+    "en": "Building Block",
+    "es": "Bloque de construcción",
+    "fr": "Cube de construction",
+    "ja": "積み木",
+    "ko": "블록",
+    "pt-BR": "Bloco de montar",
+    "zh-Hans": "积木",
+    "zh-Hant": "積木"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "yo_yo",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Jo-Jo",
+    "en": "Yo-Yo",
+    "es": "Yoyó",
+    "fr": "Yo-yo",
+    "ja": "ヨーヨー",
+    "ko": "요요",
+    "pt-BR": "Ioiô",
+    "zh-Hans": "溜溜球",
+    "zh-Hant": "溜溜球"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "toy_robot",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Spielzeugroboter",
+    "en": "Toy Robot",
+    "es": "Robot de juguete",
+    "fr": "Robot jouet",
+    "ja": "ロボットのおもちゃ",
+    "ko": "장난감 로봇",
+    "pt-BR": "Robô de brinquedo",
+    "zh-Hans": "玩具机器人",
+    "zh-Hant": "玩具機器人"
+   },
+   "size": 2
+  },
+  {
+   "category": "toy",
+   "id": "toy_rocket",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Spielzeugrakete",
+    "en": "Toy Rocket",
+    "es": "Cohete de juguete",
+    "fr": "Fusée jouet",
+    "ja": "おもちゃのロケット",
+    "ko": "장난감 로켓",
+    "pt-BR": "Foguete de brinquedo",
+    "zh-Hans": "玩具火箭",
+    "zh-Hant": "玩具火箭"
+   },
+   "size": 2
+  },
+  {
+   "category": "toy",
+   "id": "spinning_top",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kreisel",
+    "en": "Spinning Top",
+    "es": "Peonza",
+    "fr": "Toupie",
+    "ja": "こま",
+    "ko": "팽이",
+    "pt-BR": "Pião",
+    "zh-Hans": "陀螺",
+    "zh-Hant": "陀螺"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "toy_train",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Spielzeugzug",
+    "en": "Toy Train",
+    "es": "Tren de juguete",
+    "fr": "Train jouet",
+    "ja": "おもちゃの汽車",
+    "ko": "장난감 기차",
+    "pt-BR": "Trenzinho",
+    "zh-Hans": "玩具火车",
+    "zh-Hant": "玩具火車"
+   },
+   "size": 2
+  },
+  {
+   "category": "toy",
+   "id": "kite",
+   "material": "fabric",
+   "materialBinnable": false,
+   "names": {
+    "de": "Drachen",
+    "en": "Kite",
+    "es": "Cometa",
+    "fr": "Cerf-volant",
+    "ja": "凧",
+    "ko": "연",
+    "pt-BR": "Pipa",
+    "zh-Hans": "风筝",
+    "zh-Hant": "風箏"
+   },
+   "size": 3
+  },
+  {
+   "category": "toy",
+   "id": "beach_ball",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Wasserball",
+    "en": "Beach Ball",
+    "es": "Pelota de playa",
+    "fr": "Ballon de plage",
+    "ja": "ビーチボール",
+    "ko": "비치볼",
+    "pt-BR": "Bola de praia",
+    "zh-Hans": "沙滩球",
+    "zh-Hant": "海灘球"
+   },
+   "size": 2
+  },
+  {
+   "category": "toy",
+   "id": "dice",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Würfel",
+    "en": "Dice",
+    "es": "Dado",
+    "fr": "Dé",
+    "ja": "サイコロ",
+    "ko": "주사위",
+    "pt-BR": "Dado",
+    "zh-Hans": "骰子",
+    "zh-Hant": "骰子"
+   },
+   "size": 1
+  },
+  {
+   "category": "toy",
+   "id": "board_game",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Brettspiel",
+    "en": "Board Game Box",
+    "es": "Juego de mesa",
+    "fr": "Jeu de société",
+    "ja": "ボードゲーム",
+    "ko": "보드게임 상자",
+    "pt-BR": "Jogo de tabuleiro",
+    "zh-Hans": "桌游盒",
+    "zh-Hant": "桌遊盒"
+   },
+   "size": 3
+  },
+  {
+   "category": "stationery",
+   "id": "pencil",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Bleistift",
+    "en": "Pencil",
+    "es": "Lápiz",
+    "fr": "Crayon à papier",
+    "ja": "鉛筆",
+    "ko": "연필",
+    "pt-BR": "Lápis",
+    "zh-Hans": "铅笔",
+    "zh-Hant": "鉛筆"
+   },
+   "size": 2
+  },
+  {
+   "category": "stationery",
+   "id": "ballpoint_pen",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kugelschreiber",
+    "en": "Ballpoint Pen",
+    "es": "Bolígrafo",
+    "fr": "Stylo à bille",
+    "ja": "ボールペン",
+    "ko": "볼펜",
+    "pt-BR": "Caneta esferográfica",
+    "zh-Hans": "圆珠笔",
+    "zh-Hant": "原子筆"
+   },
+   "size": 2
+  },
+  {
+   "category": "stationery",
+   "id": "stapler",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Hefter",
+    "en": "Stapler",
+    "es": "Grapadora",
+    "fr": "Agrafeuse",
+    "ja": "ホッチキス",
+    "ko": "스테이플러",
+    "pt-BR": "Grampeador",
+    "zh-Hans": "订书机",
+    "zh-Hant": "釘書機"
+   },
+   "size": 2
+  },
+  {
+   "category": "stationery",
+   "id": "sticky_notes",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Haftnotizen",
+    "en": "Sticky Notes",
+    "es": "Notas adhesivas",
+    "fr": "Notes adhésives",
+    "ja": "付箋",
+    "ko": "포스트잇",
+    "pt-BR": "Post-its",
+    "zh-Hans": "便利贴",
+    "zh-Hant": "便利貼"
+   },
+   "size": 1
+  },
+  {
+   "category": "stationery",
+   "id": "notebook",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Notizbuch",
+    "en": "Notebook",
+    "es": "Cuaderno",
+    "fr": "Carnet",
+    "ja": "ノート",
+    "ko": "공책",
+    "pt-BR": "Caderno",
+    "zh-Hans": "笔记本",
+    "zh-Hant": "筆記本"
+   },
+   "size": 2
+  },
+  {
+   "category": "stationery",
+   "id": "scissors",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Schere",
+    "en": "Scissors",
+    "es": "Tijeras",
+    "fr": "Ciseaux",
+    "ja": "はさみ",
+    "ko": "가위",
+    "pt-BR": "Tesoura",
+    "zh-Hans": "剪刀",
+    "zh-Hant": "剪刀"
+   },
+   "size": 2
+  },
+  {
+   "category": "stationery",
+   "id": "tape_dispenser",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Klebebandabroller",
+    "en": "Tape Dispenser",
+    "es": "Portacelo",
+    "fr": "Dévidoir de ruban adhésif",
+    "ja": "テープカッター",
+    "ko": "테이프 커터",
+    "pt-BR": "Porta-fita adesiva",
+    "zh-Hans": "胶带座",
+    "zh-Hant": "膠帶台"
+   },
+   "size": 2
+  },
+  {
+   "category": "stationery",
+   "id": "eraser",
+   "material": "rubber",
+   "materialBinnable": true,
+   "names": {
+    "de": "Radiergummi",
+    "en": "Eraser",
+    "es": "Goma de borrar",
+    "fr": "Gomme",
+    "ja": "消しゴム",
+    "ko": "지우개",
+    "pt-BR": "Borracha",
+    "zh-Hans": "橡皮",
+    "zh-Hant": "橡皮擦"
+   },
+   "size": 1
+  },
+  {
+   "category": "stationery",
+   "id": "ruler",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Lineal",
+    "en": "Ruler",
+    "es": "Regla",
+    "fr": "Règle",
+    "ja": "定規",
+    "ko": "자",
+    "pt-BR": "Régua",
+    "zh-Hans": "尺子",
+    "zh-Hant": "尺"
+   },
+   "size": 3
+  },
+  {
+   "category": "stationery",
+   "id": "glue_stick",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Klebestift",
+    "en": "Glue Stick",
+    "es": "Barra de pegamento",
+    "fr": "Bâton de colle",
+    "ja": "スティックのり",
+    "ko": "딱풀",
+    "pt-BR": "Cola bastão",
+    "zh-Hans": "固体胶",
+    "zh-Hant": "口紅膠"
+   },
+   "size": 1
+  },
+  {
+   "category": "stationery",
+   "id": "pencil_sharpener",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Anspitzer",
+    "en": "Pencil Sharpener",
+    "es": "Sacapuntas",
+    "fr": "Taille-crayon",
+    "ja": "鉛筆削り",
+    "ko": "연필깎이",
+    "pt-BR": "Apontador",
+    "zh-Hans": "卷笔刀",
+    "zh-Hant": "削鉛筆器"
+   },
+   "size": 1
+  },
+  {
+   "category": "stationery",
+   "id": "paper_clip",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Büroklammer",
+    "en": "Paper Clip",
+    "es": "Clip",
+    "fr": "Trombone",
+    "ja": "クリップ",
+    "ko": "클립",
+    "pt-BR": "Clipe",
+    "zh-Hans": "回形针",
+    "zh-Hant": "迴紋針"
+   },
+   "size": 1
+  },
+  {
+   "category": "tech",
+   "id": "calculator",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Taschenrechner",
+    "en": "Calculator",
+    "es": "Calculadora",
+    "fr": "Calculatrice",
+    "ja": "電卓",
+    "ko": "계산기",
+    "pt-BR": "Calculadora",
+    "zh-Hans": "计算器",
+    "zh-Hant": "計算機"
+   },
+   "size": 2
+  },
+  {
+   "category": "tech",
+   "id": "usb_drive",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "USB-Stick",
+    "en": "USB Drive",
+    "es": "Memoria USB",
+    "fr": "Clé USB",
+    "ja": "USBメモリ",
+    "ko": "USB 메모리",
+    "pt-BR": "Pen drive",
+    "zh-Hans": "U盘",
+    "zh-Hant": "隨身碟"
+   },
+   "size": 1
+  },
+  {
+   "category": "tech",
+   "id": "headphones",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kopfhörer",
+    "en": "Headphones",
+    "es": "Auriculares",
+    "fr": "Casque audio",
+    "ja": "ヘッドホン",
+    "ko": "헤드폰",
+    "pt-BR": "Fones de ouvido",
+    "zh-Hans": "头戴式耳机",
+    "zh-Hant": "耳罩式耳機"
+   },
+   "size": 2
+  },
+  {
+   "category": "tech",
+   "id": "tv_remote",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Fernbedienung",
+    "en": "TV Remote",
+    "es": "Mando de la tele",
+    "fr": "Télécommande",
+    "ja": "テレビのリモコン",
+    "ko": "TV 리모컨",
+    "pt-BR": "Controle remoto",
+    "zh-Hans": "电视遥控器",
+    "zh-Hant": "電視遙控器"
+   },
+   "size": 2
+  },
+  {
+   "category": "tech",
+   "id": "camera",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kamera",
+    "en": "Camera",
+    "es": "Cámara",
+    "fr": "Appareil photo",
+    "ja": "カメラ",
+    "ko": "카메라",
+    "pt-BR": "Câmera",
+    "zh-Hans": "相机",
+    "zh-Hant": "相機"
+   },
+   "size": 2
+  },
+  {
+   "category": "tech",
+   "id": "alarm_clock",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Wecker",
+    "en": "Alarm Clock",
+    "es": "Despertador",
+    "fr": "Réveil",
+    "ja": "目覚まし時計",
+    "ko": "자명종",
+    "pt-BR": "Despertador",
+    "zh-Hans": "闹钟",
+    "zh-Hant": "鬧鐘"
+   },
+   "size": 2
+  },
+  {
+   "category": "tech",
+   "id": "battery",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Batterie",
+    "en": "Battery",
+    "es": "Pila",
+    "fr": "Pile",
+    "ja": "電池",
+    "ko": "건전지",
+    "pt-BR": "Pilha",
+    "zh-Hans": "电池",
+    "zh-Hant": "電池"
+   },
+   "size": 1
+  },
+  {
+   "category": "gaming",
+   "id": "computer_mouse",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Computermaus",
+    "en": "Computer Mouse",
+    "es": "Ratón",
+    "fr": "Souris",
+    "ja": "マウス",
+    "ko": "마우스",
+    "pt-BR": "Mouse",
+    "zh-Hans": "鼠标",
+    "zh-Hant": "滑鼠"
+   },
+   "size": 1
+  },
+  {
+   "category": "gaming",
+   "id": "game_controller",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Controller",
+    "en": "Game Controller",
+    "es": "Mando de juego",
+    "fr": "Manette",
+    "ja": "ゲームコントローラー",
+    "ko": "게임 컨트롤러",
+    "pt-BR": "Controle de videogame",
+    "zh-Hans": "游戏手柄",
+    "zh-Hant": "遊戲手把"
+   },
+   "size": 2
+  },
+  {
+   "category": "gaming",
+   "id": "gaming_headset",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Gaming-Headset",
+    "en": "Gaming Headset",
+    "es": "Cascos gaming",
+    "fr": "Casque gaming",
+    "ja": "ゲーミングヘッドセット",
+    "ko": "게이밍 헤드셋",
+    "pt-BR": "Headset gamer",
+    "zh-Hans": "游戏耳麦",
+    "zh-Hant": "電競耳機"
+   },
+   "size": 2
+  },
+  {
+   "category": "gaming",
+   "id": "game_cartridge",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Spielmodul",
+    "en": "Game Cartridge",
+    "es": "Cartucho de juego",
+    "fr": "Cartouche de jeu",
+    "ja": "ゲームカセット",
+    "ko": "게임 팩",
+    "pt-BR": "Cartucho de jogo",
+    "zh-Hans": "游戏卡带",
+    "zh-Hant": "遊戲卡帶"
+   },
+   "size": 1
+  },
+  {
+   "category": "gaming",
+   "id": "joystick",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Arcade-Joystick",
+    "en": "Arcade Joystick",
+    "es": "Joystick arcade",
+    "fr": "Joystick d'arcade",
+    "ja": "アーケードスティック",
+    "ko": "아케이드 조이스틱",
+    "pt-BR": "Joystick de fliperama",
+    "zh-Hans": "街机摇杆",
+    "zh-Hant": "街機搖桿"
+   },
+   "size": 2
+  },
+  {
+   "category": "gaming",
+   "id": "arcade_token",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Spielautomaten-Münze",
+    "en": "Arcade Token",
+    "es": "Ficha de arcade",
+    "fr": "Jeton d'arcade",
+    "ja": "ゲームメダル",
+    "ko": "오락실 코인",
+    "pt-BR": "Ficha de fliperama",
+    "zh-Hans": "游戏币",
+    "zh-Hant": "遊戲代幣"
+   },
+   "size": 1
+  },
+  {
+   "category": "tool",
+   "id": "wrench",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schraubenschlüssel",
+    "en": "Wrench",
+    "es": "Llave inglesa",
+    "fr": "Clé plate",
+    "ja": "スパナ",
+    "ko": "스패너",
+    "pt-BR": "Chave inglesa",
+    "zh-Hans": "扳手",
+    "zh-Hant": "扳手"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "hammer",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Hammer",
+    "en": "Hammer",
+    "es": "Martillo",
+    "fr": "Marteau",
+    "ja": "金づち",
+    "ko": "망치",
+    "pt-BR": "Martelo",
+    "zh-Hans": "锤子",
+    "zh-Hant": "鐵鎚"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "screwdriver",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schraubendreher",
+    "en": "Screwdriver",
+    "es": "Destornillador",
+    "fr": "Tournevis",
+    "ja": "ドライバー",
+    "ko": "드라이버",
+    "pt-BR": "Chave de fenda",
+    "zh-Hans": "螺丝刀",
+    "zh-Hant": "螺絲起子"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "pliers",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Zange",
+    "en": "Pliers",
+    "es": "Alicates",
+    "fr": "Pince",
+    "ja": "ペンチ",
+    "ko": "펜치",
+    "pt-BR": "Alicate",
+    "zh-Hans": "钳子",
+    "zh-Hant": "鉗子"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "tape_measure",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Maßband",
+    "en": "Tape Measure",
+    "es": "Cinta métrica",
+    "fr": "Mètre ruban",
+    "ja": "メジャー",
+    "ko": "줄자",
+    "pt-BR": "Trena",
+    "zh-Hans": "卷尺",
+    "zh-Hant": "捲尺"
+   },
+   "size": 1
+  },
+  {
+   "category": "tool",
+   "id": "paint_can",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Farbeimer",
+    "en": "Paint Can",
+    "es": "Lata de pintura",
+    "fr": "Pot de peinture",
+    "ja": "ペンキ缶",
+    "ko": "페인트 통",
+    "pt-BR": "Lata de tinta",
+    "zh-Hans": "油漆桶",
+    "zh-Hant": "油漆桶"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "flashlight",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Taschenlampe",
+    "en": "Flashlight",
+    "es": "Linterna",
+    "fr": "Lampe torche",
+    "ja": "懐中電灯",
+    "ko": "손전등",
+    "pt-BR": "Lanterna",
+    "zh-Hans": "手电筒",
+    "zh-Hant": "手電筒"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "work_glove",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Arbeitshandschuh",
+    "en": "Work Glove",
+    "es": "Guante de trabajo",
+    "fr": "Gant de travail",
+    "ja": "軍手",
+    "ko": "작업 장갑",
+    "pt-BR": "Luva de trabalho",
+    "zh-Hans": "劳保手套",
+    "zh-Hant": "工作手套"
+   },
+   "size": 2
+  },
+  {
+   "category": "tool",
+   "id": "oil_can",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Ölkanne",
+    "en": "Oil Can",
+    "es": "Aceitera",
+    "fr": "Burette d'huile",
+    "ja": "油差し",
+    "ko": "기름통",
+    "pt-BR": "Almotolia",
+    "zh-Hans": "油壶",
+    "zh-Hant": "油壺"
+   },
+   "size": 2
+  },
+  {
+   "category": "cosmetic",
+   "id": "lipstick",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Lippenstift",
+    "en": "Lipstick",
+    "es": "Pintalabios",
+    "fr": "Rouge à lèvres",
+    "ja": "口紅",
+    "ko": "립스틱",
+    "pt-BR": "Batom",
+    "zh-Hans": "口红",
+    "zh-Hant": "口紅"
+   },
+   "size": 1
+  },
+  {
+   "category": "cosmetic",
+   "id": "nail_polish",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Nagellack",
+    "en": "Nail Polish",
+    "es": "Esmalte de uñas",
+    "fr": "Vernis à ongles",
+    "ja": "マニキュア",
+    "ko": "매니큐어",
+    "pt-BR": "Esmalte",
+    "zh-Hans": "指甲油",
+    "zh-Hant": "指甲油"
+   },
+   "size": 1
+  },
+  {
+   "category": "cosmetic",
+   "id": "makeup_brush",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Make-up-Pinsel",
+    "en": "Makeup Brush",
+    "es": "Brocha de maquillaje",
+    "fr": "Pinceau de maquillage",
+    "ja": "メイクブラシ",
+    "ko": "메이크업 브러시",
+    "pt-BR": "Pincel de maquiagem",
+    "zh-Hans": "化妆刷",
+    "zh-Hant": "化妝刷"
+   },
+   "size": 2
+  },
+  {
+   "category": "cosmetic",
+   "id": "compact_mirror",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Taschenspiegel",
+    "en": "Compact Mirror",
+    "es": "Espejo de bolsillo",
+    "fr": "Miroir de poche",
+    "ja": "コンパクトミラー",
+    "ko": "손거울",
+    "pt-BR": "Espelho de bolsa",
+    "zh-Hans": "随身镜",
+    "zh-Hant": "隨身鏡"
+   },
+   "size": 1
+  },
+  {
+   "category": "cosmetic",
+   "id": "perfume_bottle",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Parfümflakon",
+    "en": "Perfume Bottle",
+    "es": "Frasco de perfume",
+    "fr": "Flacon de parfum",
+    "ja": "香水瓶",
+    "ko": "향수병",
+    "pt-BR": "Frasco de perfume",
+    "zh-Hans": "香水瓶",
+    "zh-Hant": "香水瓶"
+   },
+   "size": 1
+  },
+  {
+   "category": "cosmetic",
+   "id": "mascara",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Wimperntusche",
+    "en": "Mascara",
+    "es": "Rímel",
+    "fr": "Mascara",
+    "ja": "マスカラ",
+    "ko": "마스카라",
+    "pt-BR": "Rímel",
+    "zh-Hans": "睫毛膏",
+    "zh-Hant": "睫毛膏"
+   },
+   "size": 1
+  },
+  {
+   "category": "cosmetic",
+   "id": "eyeshadow_palette",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Lidschattenpalette",
+    "en": "Eyeshadow Palette",
+    "es": "Paleta de sombras",
+    "fr": "Palette de fards",
+    "ja": "アイシャドウパレット",
+    "ko": "아이섀도 팔레트",
+    "pt-BR": "Paleta de sombras",
+    "zh-Hans": "眼影盘",
+    "zh-Hant": "眼影盤"
+   },
+   "size": 2
+  },
+  {
+   "category": "cosmetic",
+   "id": "hair_clip",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Haarklammer",
+    "en": "Hair Claw Clip",
+    "es": "Pinza de pelo",
+    "fr": "Pince à cheveux",
+    "ja": "ヘアクリップ",
+    "ko": "집게핀",
+    "pt-BR": "Piranha de cabelo",
+    "zh-Hans": "抓夹",
+    "zh-Hant": "鯊魚夾"
+   },
+   "size": 1
+  },
+  {
+   "category": "cosmetic",
+   "id": "hairbrush",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Haarbürste",
+    "en": "Hairbrush",
+    "es": "Cepillo de pelo",
+    "fr": "Brosse à cheveux",
+    "ja": "ヘアブラシ",
+    "ko": "헤어브러시",
+    "pt-BR": "Escova de cabelo",
+    "zh-Hans": "梳子",
+    "zh-Hant": "梳子"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "toothbrush",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Zahnbürste",
+    "en": "Toothbrush",
+    "es": "Cepillo de dientes",
+    "fr": "Brosse à dents",
+    "ja": "歯ブラシ",
+    "ko": "칫솔",
+    "pt-BR": "Escova de dentes",
+    "zh-Hans": "牙刷",
+    "zh-Hant": "牙刷"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "toothpaste",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Zahnpasta",
+    "en": "Toothpaste",
+    "es": "Pasta de dientes",
+    "fr": "Dentifrice",
+    "ja": "歯みがき粉",
+    "ko": "치약",
+    "pt-BR": "Pasta de dente",
+    "zh-Hans": "牙膏",
+    "zh-Hant": "牙膏"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "soap_bar",
+   "material": "soap",
+   "materialBinnable": false,
+   "names": {
+    "de": "Seifenstück",
+    "en": "Soap Bar",
+    "es": "Pastilla de jabón",
+    "fr": "Savon",
+    "ja": "石けん",
+    "ko": "비누",
+    "pt-BR": "Sabonete",
+    "zh-Hans": "肥皂",
+    "zh-Hant": "肥皂"
+   },
+   "size": 1
+  },
+  {
+   "category": "toiletry",
+   "id": "shampoo",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Shampooflasche",
+    "en": "Shampoo Bottle",
+    "es": "Bote de champú",
+    "fr": "Flacon de shampoing",
+    "ja": "シャンプー",
+    "ko": "샴푸",
+    "pt-BR": "Frasco de xampu",
+    "zh-Hans": "洗发水",
+    "zh-Hant": "洗髮精"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "rolled_towel",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gerolltes Handtuch",
+    "en": "Rolled Towel",
+    "es": "Toalla enrollada",
+    "fr": "Serviette roulée",
+    "ja": "丸めたタオル",
+    "ko": "돌돌 만 수건",
+    "pt-BR": "Toalha enrolada",
+    "zh-Hans": "卷起的毛巾",
+    "zh-Hant": "捲好的毛巾"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "bath_sponge",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Badeschwamm",
+    "en": "Bath Sponge",
+    "es": "Esponja de baño",
+    "fr": "Éponge de bain",
+    "ja": "バススポンジ",
+    "ko": "목욕 스펀지",
+    "pt-BR": "Esponja de banho",
+    "zh-Hans": "沐浴海绵",
+    "zh-Hant": "沐浴海綿"
+   },
+   "size": 1
+  },
+  {
+   "category": "toiletry",
+   "id": "comb",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kamm",
+    "en": "Comb",
+    "es": "Peine",
+    "fr": "Peigne",
+    "ja": "くし",
+    "ko": "빗",
+    "pt-BR": "Pente",
+    "zh-Hans": "梳子（细齿）",
+    "zh-Hant": "扁梳"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "hand_mirror",
+   "material": "glass",
+   "materialBinnable": false,
+   "names": {
+    "de": "Handspiegel",
+    "en": "Hand Mirror",
+    "es": "Espejo de mano",
+    "fr": "Miroir à main",
+    "ja": "手鏡",
+    "ko": "손잡이 거울",
+    "pt-BR": "Espelho de mão",
+    "zh-Hans": "手镜",
+    "zh-Hant": "手鏡"
+   },
+   "size": 2
+  },
+  {
+   "category": "toiletry",
+   "id": "bath_bomb",
+   "material": "soap",
+   "materialBinnable": false,
+   "names": {
+    "de": "Badekugel",
+    "en": "Bath Bomb",
+    "es": "Bomba de baño",
+    "fr": "Bombe de bain",
+    "ja": "バスボム",
+    "ko": "배스 밤",
+    "pt-BR": "Bomba de banho",
+    "zh-Hans": "沐浴球",
+    "zh-Hant": "沐浴球"
+   },
+   "size": 1
+  },
+  {
+   "category": "toiletry",
+   "id": "soap_pump",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Seifenspender",
+    "en": "Soap Dispenser",
+    "es": "Dosificador de jabón",
+    "fr": "Distributeur de savon",
+    "ja": "ソープディスペンサー",
+    "ko": "비누 디스펜서",
+    "pt-BR": "Saboneteira líquida",
+    "zh-Hans": "洗手液瓶",
+    "zh-Hant": "洗手乳瓶"
+   },
+   "size": 2
+  },
+  {
+   "category": "plant",
+   "id": "rose",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Rose",
+    "en": "Rose",
+    "es": "Rosa",
+    "fr": "Rose",
+    "ja": "バラ",
+    "ko": "장미",
+    "pt-BR": "Rosa",
+    "zh-Hans": "玫瑰",
+    "zh-Hant": "玫瑰"
+   },
+   "size": 2
+  },
+  {
+   "category": "plant",
+   "id": "tulip",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Tulpe",
+    "en": "Tulip",
+    "es": "Tulipán",
+    "fr": "Tulipe",
+    "ja": "チューリップ",
+    "ko": "튤립",
+    "pt-BR": "Tulipa",
+    "zh-Hans": "郁金香",
+    "zh-Hant": "鬱金香"
+   },
+   "size": 2
+  },
+  {
+   "category": "plant",
+   "id": "sunflower",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Sonnenblume",
+    "en": "Sunflower",
+    "es": "Girasol",
+    "fr": "Tournesol",
+    "ja": "ひまわり",
+    "ko": "해바라기",
+    "pt-BR": "Girassol",
+    "zh-Hans": "向日葵",
+    "zh-Hant": "向日葵"
+   },
+   "size": 2
+  },
+  {
+   "category": "plant",
+   "id": "daisy",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Gänseblümchen",
+    "en": "Daisy",
+    "es": "Margarita",
+    "fr": "Marguerite",
+    "ja": "デイジー",
+    "ko": "데이지",
+    "pt-BR": "Margarida",
+    "zh-Hans": "雏菊",
+    "zh-Hant": "雛菊"
+   },
+   "size": 1
+  },
+  {
+   "category": "plant",
+   "id": "cactus",
+   "material": "ceramic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kaktus im Topf",
+    "en": "Potted Cactus",
+    "es": "Cactus en maceta",
+    "fr": "Cactus en pot",
+    "ja": "鉢植えのサボテン",
+    "ko": "화분 선인장",
+    "pt-BR": "Cacto no vaso",
+    "zh-Hans": "盆栽仙人掌",
+    "zh-Hant": "盆栽仙人掌"
+   },
+   "size": 2
+  },
+  {
+   "category": "plant",
+   "id": "succulent",
+   "material": "ceramic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Sukkulente",
+    "en": "Succulent",
+    "es": "Suculenta",
+    "fr": "Plante grasse",
+    "ja": "多肉植物",
+    "ko": "다육식물",
+    "pt-BR": "Suculenta",
+    "zh-Hans": "多肉植物",
+    "zh-Hant": "多肉植物"
+   },
+   "size": 1
+  },
+  {
+   "category": "plant",
+   "id": "potted_fern",
+   "material": "ceramic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Farn im Topf",
+    "en": "Potted Fern",
+    "es": "Helecho en maceta",
+    "fr": "Fougère en pot",
+    "ja": "鉢植えのシダ",
+    "ko": "화분 고사리",
+    "pt-BR": "Samambaia no vaso",
+    "zh-Hans": "盆栽蕨类",
+    "zh-Hant": "盆栽蕨類"
+   },
+   "size": 2
+  },
+  {
+   "category": "garden",
+   "id": "watering_can",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gießkanne",
+    "en": "Watering Can",
+    "es": "Regadera",
+    "fr": "Arrosoir",
+    "ja": "じょうろ",
+    "ko": "물뿌리개",
+    "pt-BR": "Regador",
+    "zh-Hans": "洒水壶",
+    "zh-Hant": "澆水壺"
+   },
+   "size": 3
+  },
+  {
+   "category": "garden",
+   "id": "flower_pot",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Leerer Blumentopf",
+    "en": "Empty Flower Pot",
+    "es": "Maceta vacía",
+    "fr": "Pot de fleurs vide",
+    "ja": "空の植木鉢",
+    "ko": "빈 화분",
+    "pt-BR": "Vaso vazio",
+    "zh-Hans": "空花盆",
+    "zh-Hant": "空花盆"
+   },
+   "size": 2
+  },
+  {
+   "category": "garden",
+   "id": "seed_packet",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Samentüte",
+    "en": "Seed Packet",
+    "es": "Sobre de semillas",
+    "fr": "Sachet de graines",
+    "ja": "種の袋",
+    "ko": "씨앗 봉투",
+    "pt-BR": "Pacote de sementes",
+    "zh-Hans": "种子袋",
+    "zh-Hant": "種子包"
+   },
+   "size": 1
+  },
+  {
+   "category": "garden",
+   "id": "trowel",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Pflanzkelle",
+    "en": "Garden Trowel",
+    "es": "Paleta de jardín",
+    "fr": "Transplantoir",
+    "ja": "移植ごて",
+    "ko": "모종삽",
+    "pt-BR": "Pá de jardim",
+    "zh-Hans": "小铲子",
+    "zh-Hant": "小鏟子"
+   },
+   "size": 2
+  },
+  {
+   "category": "garden",
+   "id": "pruning_shears",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Gartenschere",
+    "en": "Pruning Shears",
+    "es": "Tijeras de podar",
+    "fr": "Sécateur",
+    "ja": "剪定ばさみ",
+    "ko": "전지가위",
+    "pt-BR": "Tesoura de poda",
+    "zh-Hans": "修枝剪",
+    "zh-Hant": "修枝剪"
+   },
+   "size": 2
+  },
+  {
+   "category": "garden",
+   "id": "twine_spool",
+   "material": "fabric",
+   "materialBinnable": false,
+   "names": {
+    "de": "Schnurrolle",
+    "en": "Twine Spool",
+    "es": "Ovillo de cordel",
+    "fr": "Bobine de ficelle",
+    "ja": "麻ひも",
+    "ko": "노끈 타래",
+    "pt-BR": "Rolo de barbante",
+    "zh-Hans": "麻绳卷",
+    "zh-Hant": "麻繩捲"
+   },
+   "size": 1
+  },
+  {
+   "category": "garden",
+   "id": "garden_gnome",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gartenzwerg",
+    "en": "Garden Gnome",
+    "es": "Gnomo de jardín",
+    "fr": "Nain de jardin",
+    "ja": "ガーデンノーム",
+    "ko": "정원 난쟁이",
+    "pt-BR": "Gnomo de jardim",
+    "zh-Hans": "花园小矮人",
+    "zh-Hant": "花園小矮人"
+   },
+   "size": 2
+  },
+  {
+   "category": "garden",
+   "id": "plant_label",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Pflanzenschild",
+    "en": "Plant Label",
+    "es": "Etiqueta de planta",
+    "fr": "Étiquette de plante",
+    "ja": "植物ラベル",
+    "ko": "식물 이름표",
+    "pt-BR": "Etiqueta de planta",
+    "zh-Hans": "植物标签",
+    "zh-Hant": "植物標籤"
+   },
+   "size": 1
+  },
+  {
+   "category": "music",
+   "id": "headphones_studio",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Studiokopfhörer",
+    "en": "Studio Headphones",
+    "es": "Auriculares de estudio",
+    "fr": "Casque de studio",
+    "ja": "スタジオヘッドホン",
+    "ko": "스튜디오 헤드폰",
+    "pt-BR": "Fones de estúdio",
+    "zh-Hans": "录音室耳机",
+    "zh-Hant": "錄音室耳機"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "microphone",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Mikrofon",
+    "en": "Microphone",
+    "es": "Micrófono",
+    "fr": "Microphone",
+    "ja": "マイク",
+    "ko": "마이크",
+    "pt-BR": "Microfone",
+    "zh-Hans": "麦克风",
+    "zh-Hant": "麥克風"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "vinyl_record",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schallplatte",
+    "en": "Vinyl Record",
+    "es": "Disco de vinilo",
+    "fr": "Disque vinyle",
+    "ja": "レコード",
+    "ko": "LP 레코드",
+    "pt-BR": "Disco de vinil",
+    "zh-Hans": "黑胶唱片",
+    "zh-Hant": "黑膠唱片"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "cassette",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kassette",
+    "en": "Cassette Tape",
+    "es": "Casete",
+    "fr": "Cassette audio",
+    "ja": "カセットテープ",
+    "ko": "카세트테이프",
+    "pt-BR": "Fita cassete",
+    "zh-Hans": "磁带",
+    "zh-Hant": "錄音帶"
+   },
+   "size": 1
+  },
+  {
+   "category": "music",
+   "id": "guitar_pick",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Plektrum",
+    "en": "Guitar Pick",
+    "es": "Púa de guitarra",
+    "fr": "Médiator",
+    "ja": "ピック",
+    "ko": "기타 피크",
+    "pt-BR": "Palheta",
+    "zh-Hans": "吉他拨片",
+    "zh-Hant": "吉他撥片"
+   },
+   "size": 1
+  },
+  {
+   "category": "music",
+   "id": "drumsticks",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Drumsticks",
+    "en": "Drumsticks",
+    "es": "Baquetas",
+    "fr": "Baguettes de batterie",
+    "ja": "ドラムスティック",
+    "ko": "드럼 스틱",
+    "pt-BR": "Baquetas",
+    "zh-Hans": "鼓棒",
+    "zh-Hant": "鼓棒"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "maracas",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Maracas",
+    "en": "Maracas",
+    "es": "Maracas",
+    "fr": "Maracas",
+    "ja": "マラカス",
+    "ko": "마라카스",
+    "pt-BR": "Maracas",
+    "zh-Hans": "沙锤",
+    "zh-Hant": "沙鈴"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "harmonica",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Mundharmonika",
+    "en": "Harmonica",
+    "es": "Armónica",
+    "fr": "Harmonica",
+    "ja": "ハーモニカ",
+    "ko": "하모니카",
+    "pt-BR": "Gaita de boca",
+    "zh-Hans": "口琴",
+    "zh-Hant": "口琴"
+   },
+   "size": 1
+  },
+  {
+   "category": "music",
+   "id": "metronome",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Metronom",
+    "en": "Metronome",
+    "es": "Metrónomo",
+    "fr": "Métronome",
+    "ja": "メトロノーム",
+    "ko": "메트로놈",
+    "pt-BR": "Metrônomo",
+    "zh-Hans": "节拍器",
+    "zh-Hant": "節拍器"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "sheet_music",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Notenblatt",
+    "en": "Sheet Music",
+    "es": "Partitura",
+    "fr": "Partition",
+    "ja": "楽譜",
+    "ko": "악보",
+    "pt-BR": "Partitura",
+    "zh-Hans": "乐谱",
+    "zh-Hant": "樂譜"
+   },
+   "size": 2
+  },
+  {
+   "category": "music",
+   "id": "ukulele",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Ukulele",
+    "en": "Ukulele",
+    "es": "Ukelele",
+    "fr": "Ukulélé",
+    "ja": "ウクレレ",
+    "ko": "우쿨렐레",
+    "pt-BR": "Ukulele",
+    "zh-Hans": "尤克里里",
+    "zh-Hant": "烏克麗麗"
+   },
+   "size": 3
+  },
+  {
+   "category": "pet",
+   "id": "dog_bone",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Hundeknochen",
+    "en": "Dog Bone Treat",
+    "es": "Hueso para perro",
+    "fr": "Os pour chien",
+    "ja": "犬用ボーン",
+    "ko": "개 뼈다귀 간식",
+    "pt-BR": "Osso de cachorro",
+    "zh-Hans": "狗骨头零食",
+    "zh-Hant": "狗骨頭零食"
+   },
+   "size": 2
+  },
+  {
+   "category": "pet",
+   "id": "pet_bowl",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Futternapf",
+    "en": "Pet Bowl",
+    "es": "Comedero",
+    "fr": "Gamelle",
+    "ja": "ペット用の食器",
+    "ko": "반려동물 밥그릇",
+    "pt-BR": "Tigela de ração",
+    "zh-Hans": "宠物碗",
+    "zh-Hant": "寵物碗"
+   },
+   "size": 2
+  },
+  {
+   "category": "pet",
+   "id": "tennis_ball",
+   "material": "rubber",
+   "materialBinnable": false,
+   "names": {
+    "de": "Tennisball",
+    "en": "Tennis Ball",
+    "es": "Pelota de tenis",
+    "fr": "Balle de tennis",
+    "ja": "テニスボール",
+    "ko": "테니스공",
+    "pt-BR": "Bola de tênis",
+    "zh-Hans": "网球",
+    "zh-Hant": "網球"
+   },
+   "size": 1
+  },
+  {
+   "category": "pet",
+   "id": "pet_collar",
+   "material": "leather",
+   "materialBinnable": true,
+   "names": {
+    "de": "Halsband",
+    "en": "Pet Collar",
+    "es": "Collar de mascota",
+    "fr": "Collier pour animal",
+    "ja": "首輪",
+    "ko": "목줄 칼라",
+    "pt-BR": "Coleira",
+    "zh-Hans": "宠物项圈",
+    "zh-Hant": "寵物項圈"
+   },
+   "size": 1
+  },
+  {
+   "category": "pet",
+   "id": "toy_mouse",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Spielmaus",
+    "en": "Cat Toy Mouse",
+    "es": "Ratón de juguete para gato",
+    "fr": "Souris jouet pour chat",
+    "ja": "猫用ネズミのおもちゃ",
+    "ko": "고양이 쥐 장난감",
+    "pt-BR": "Ratinho de brinquedo",
+    "zh-Hans": "猫玩具老鼠",
+    "zh-Hant": "貓玩具老鼠"
+   },
+   "size": 1
+  },
+  {
+   "category": "pet",
+   "id": "fish_food",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Fischfutter",
+    "en": "Fish Food",
+    "es": "Comida para peces",
+    "fr": "Nourriture pour poissons",
+    "ja": "魚のえさ",
+    "ko": "물고기 먹이",
+    "pt-BR": "Ração para peixes",
+    "zh-Hans": "鱼食",
+    "zh-Hant": "魚飼料"
+   },
+   "size": 1
+  },
+  {
+   "category": "pet",
+   "id": "pet_brush",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Tierbürste",
+    "en": "Pet Brush",
+    "es": "Cepillo para mascotas",
+    "fr": "Brosse pour animal",
+    "ja": "ペット用ブラシ",
+    "ko": "반려동물 브러시",
+    "pt-BR": "Escova para pets",
+    "zh-Hans": "宠物梳",
+    "zh-Hant": "寵物梳"
+   },
+   "size": 2
+  },
+  {
+   "category": "pet",
+   "id": "squeaky_toy",
+   "material": "rubber",
+   "materialBinnable": true,
+   "names": {
+    "de": "Quietschspielzeug",
+    "en": "Squeaky Toy",
+    "es": "Juguete chillón",
+    "fr": "Jouet couineur",
+    "ja": "鳴るおもちゃ",
+    "ko": "삑삑이 장난감",
+    "pt-BR": "Brinquedo que apita",
+    "zh-Hans": "发声玩具",
+    "zh-Hant": "發聲玩具"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "yarn_ball",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Wollknäuel",
+    "en": "Yarn Ball",
+    "es": "Ovillo de lana",
+    "fr": "Pelote de laine",
+    "ja": "毛糸玉",
+    "ko": "털실 뭉치",
+    "pt-BR": "Novelo de lã",
+    "zh-Hans": "毛线球",
+    "zh-Hant": "毛線球"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "knitting_needles",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Stricknadeln",
+    "en": "Knitting Needles",
+    "es": "Agujas de tejer",
+    "fr": "Aiguilles à tricoter",
+    "ja": "編み針",
+    "ko": "뜨개바늘",
+    "pt-BR": "Agulhas de tricô",
+    "zh-Hans": "织针",
+    "zh-Hant": "棒針"
+   },
+   "size": 2
+  },
+  {
+   "category": "sewing",
+   "id": "button",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Knopf",
+    "en": "Button",
+    "es": "Botón",
+    "fr": "Bouton",
+    "ja": "ボタン",
+    "ko": "단추",
+    "pt-BR": "Botão",
+    "zh-Hans": "纽扣",
+    "zh-Hant": "鈕扣"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "thimble",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Fingerhut",
+    "en": "Thimble",
+    "es": "Dedal",
+    "fr": "Dé à coudre",
+    "ja": "指ぬき",
+    "ko": "골무",
+    "pt-BR": "Dedal",
+    "zh-Hans": "顶针",
+    "zh-Hant": "頂針"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "pin_cushion",
+   "material": "fabric",
+   "materialBinnable": false,
+   "names": {
+    "de": "Nadelkissen",
+    "en": "Pin Cushion",
+    "es": "Acerico",
+    "fr": "Pelote à épingles",
+    "ja": "針山",
+    "ko": "바늘꽂이",
+    "pt-BR": "Alfineteira",
+    "zh-Hans": "针插",
+    "zh-Hant": "針插"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "thread_spool",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Garnrolle",
+    "en": "Thread Spool",
+    "es": "Carrete de hilo",
+    "fr": "Bobine de fil",
+    "ja": "糸巻き",
+    "ko": "실패",
+    "pt-BR": "Carretel de linha",
+    "zh-Hans": "线轴",
+    "zh-Hant": "線軸"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "soft_tape",
+   "material": "fabric",
+   "materialBinnable": false,
+   "names": {
+    "de": "Schneidermaßband",
+    "en": "Sewing Tape Measure",
+    "es": "Cinta de costura",
+    "fr": "Mètre de couturière",
+    "ja": "裁縫用メジャー",
+    "ko": "재봉용 줄자",
+    "pt-BR": "Fita métrica de costura",
+    "zh-Hans": "软尺",
+    "zh-Hant": "軟尺"
+   },
+   "size": 1
+  },
+  {
+   "category": "sewing",
+   "id": "embroidery_hoop",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Stickrahmen",
+    "en": "Embroidery Hoop",
+    "es": "Bastidor de bordado",
+    "fr": "Tambour à broder",
+    "ja": "刺しゅう枠",
+    "ko": "자수틀",
+    "pt-BR": "Bastidor de bordado",
+    "zh-Hans": "刺绣绷",
+    "zh-Hant": "刺繡框"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "glue_gun",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Heißklebepistole",
+    "en": "Glue Gun",
+    "es": "Pistola de silicona",
+    "fr": "Pistolet à colle",
+    "ja": "グルーガン",
+    "ko": "글루건",
+    "pt-BR": "Pistola de cola quente",
+    "zh-Hans": "热熔胶枪",
+    "zh-Hant": "熱熔膠槍"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "paintbrush",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Pinsel",
+    "en": "Paintbrush",
+    "es": "Pincel",
+    "fr": "Pinceau",
+    "ja": "絵筆",
+    "ko": "붓",
+    "pt-BR": "Pincel",
+    "zh-Hans": "画笔",
+    "zh-Hant": "畫筆"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "paint_tube",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Farbtube",
+    "en": "Paint Tube",
+    "es": "Tubo de pintura",
+    "fr": "Tube de peinture",
+    "ja": "絵の具チューブ",
+    "ko": "물감 튜브",
+    "pt-BR": "Bisnaga de tinta",
+    "zh-Hans": "颜料管",
+    "zh-Hant": "顏料管"
+   },
+   "size": 1
+  },
+  {
+   "category": "art",
+   "id": "artist_palette",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Malpalette",
+    "en": "Artist Palette",
+    "es": "Paleta de pintor",
+    "fr": "Palette de peintre",
+    "ja": "パレット",
+    "ko": "팔레트",
+    "pt-BR": "Paleta de pintor",
+    "zh-Hans": "调色板",
+    "zh-Hant": "調色盤"
+   },
+   "size": 3
+  },
+  {
+   "category": "art",
+   "id": "crayon",
+   "material": "wax",
+   "materialBinnable": false,
+   "names": {
+    "de": "Wachsmalstift",
+    "en": "Crayon",
+    "es": "Cera de colores",
+    "fr": "Crayon de cire",
+    "ja": "クレヨン",
+    "ko": "크레용",
+    "pt-BR": "Giz de cera",
+    "zh-Hans": "蜡笔",
+    "zh-Hant": "蠟筆"
+   },
+   "size": 1
+  },
+  {
+   "category": "art",
+   "id": "colored_pencil",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Buntstift",
+    "en": "Colored Pencil",
+    "es": "Lápiz de color",
+    "fr": "Crayon de couleur",
+    "ja": "色鉛筆",
+    "ko": "색연필",
+    "pt-BR": "Lápis de cor",
+    "zh-Hans": "彩色铅笔",
+    "zh-Hant": "色鉛筆"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "sketchbook",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Skizzenbuch",
+    "en": "Sketchbook",
+    "es": "Cuaderno de dibujo",
+    "fr": "Carnet de croquis",
+    "ja": "スケッチブック",
+    "ko": "스케치북",
+    "pt-BR": "Caderno de desenho",
+    "zh-Hans": "素描本",
+    "zh-Hant": "素描本"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "spray_paint",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Sprühdose",
+    "en": "Spray Paint Can",
+    "es": "Bote de espray",
+    "fr": "Bombe de peinture",
+    "ja": "スプレー缶",
+    "ko": "스프레이 페인트",
+    "pt-BR": "Lata de spray",
+    "zh-Hans": "喷漆罐",
+    "zh-Hant": "噴漆罐"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "brush_jar",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Pinselglas",
+    "en": "Brush Water Jar",
+    "es": "Bote para pinceles",
+    "fr": "Pot à pinceaux",
+    "ja": "筆洗いの瓶",
+    "ko": "붓 씻는 병",
+    "pt-BR": "Pote de água para pincéis",
+    "zh-Hans": "洗笔罐",
+    "zh-Hant": "洗筆罐"
+   },
+   "size": 2
+  },
+  {
+   "category": "art",
+   "id": "clay_block",
+   "material": "clay",
+   "materialBinnable": false,
+   "names": {
+    "de": "Knete",
+    "en": "Modeling Clay",
+    "es": "Plastilina",
+    "fr": "Pâte à modeler",
+    "ja": "ねんど",
+    "ko": "점토",
+    "pt-BR": "Massinha de modelar",
+    "zh-Hans": "橡皮泥",
+    "zh-Hant": "黏土"
+   },
+   "size": 1
+  },
+  {
+   "category": "reading",
+   "id": "book",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gebundenes Buch",
+    "en": "Hardcover Book",
+    "es": "Libro de tapa dura",
+    "fr": "Livre relié",
+    "ja": "ハードカバーの本",
+    "ko": "양장본",
+    "pt-BR": "Livro de capa dura",
+    "zh-Hans": "精装书",
+    "zh-Hant": "精裝書"
+   },
+   "size": 2
+  },
+  {
+   "category": "reading",
+   "id": "magazine",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Zeitschrift",
+    "en": "Magazine",
+    "es": "Revista",
+    "fr": "Magazine",
+    "ja": "雑誌",
+    "ko": "잡지",
+    "pt-BR": "Revista",
+    "zh-Hans": "杂志",
+    "zh-Hant": "雜誌"
+   },
+   "size": 2
+  },
+  {
+   "category": "reading",
+   "id": "bookend",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Buchstütze",
+    "en": "Bookend",
+    "es": "Sujetalibros",
+    "fr": "Serre-livres",
+    "ja": "ブックエンド",
+    "ko": "북엔드",
+    "pt-BR": "Aparador de livros",
+    "zh-Hans": "书挡",
+    "zh-Hant": "書擋"
+   },
+   "size": 2
+  },
+  {
+   "category": "reading",
+   "id": "bookmark",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Lesezeichen",
+    "en": "Bookmark",
+    "es": "Marcapáginas",
+    "fr": "Marque-page",
+    "ja": "しおり",
+    "ko": "책갈피",
+    "pt-BR": "Marcador de página",
+    "zh-Hans": "书签",
+    "zh-Hant": "書籤"
+   },
+   "size": 1
+  },
+  {
+   "category": "reading",
+   "id": "globe",
+   "material": "plastic",
+   "materialBinnable": false,
+   "names": {
+    "de": "Globus",
+    "en": "Desk Globe",
+    "es": "Globo terráqueo",
+    "fr": "Globe terrestre",
+    "ja": "地球儀",
+    "ko": "지구본",
+    "pt-BR": "Globo terrestre",
+    "zh-Hans": "地球仪",
+    "zh-Hant": "地球儀"
+   },
+   "size": 3
+  },
+  {
+   "category": "reading",
+   "id": "magnifying_glass",
+   "material": "glass",
+   "materialBinnable": false,
+   "names": {
+    "de": "Lupe",
+    "en": "Magnifying Glass",
+    "es": "Lupa",
+    "fr": "Loupe",
+    "ja": "虫めがね",
+    "ko": "돋보기",
+    "pt-BR": "Lupa",
+    "zh-Hans": "放大镜",
+    "zh-Hant": "放大鏡"
+   },
+   "size": 2
+  },
+  {
+   "category": "reading",
+   "id": "scroll",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schriftrolle",
+    "en": "Scroll",
+    "es": "Pergamino",
+    "fr": "Parchemin",
+    "ja": "巻物",
+    "ko": "두루마리",
+    "pt-BR": "Pergaminho",
+    "zh-Hans": "卷轴",
+    "zh-Hant": "卷軸"
+   },
+   "size": 2
+  },
+  {
+   "category": "reading",
+   "id": "ink_bottle",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Tintenfass",
+    "en": "Ink Bottle",
+    "es": "Tintero",
+    "fr": "Encrier",
+    "ja": "インク瓶",
+    "ko": "잉크병",
+    "pt-BR": "Tinteiro",
+    "zh-Hans": "墨水瓶",
+    "zh-Hant": "墨水瓶"
+   },
+   "size": 1
+  },
+  {
+   "category": "reading",
+   "id": "quill",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Federkiel",
+    "en": "Quill Pen",
+    "es": "Pluma de ave",
+    "fr": "Plume d'oie",
+    "ja": "羽根ペン",
+    "ko": "깃펜",
+    "pt-BR": "Pena de escrever",
+    "zh-Hans": "羽毛笔",
+    "zh-Hant": "羽毛筆"
+   },
+   "size": 2
+  },
+  {
+   "category": "reading",
+   "id": "postcard",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Postkarte",
+    "en": "Postcard",
+    "es": "Postal",
+    "fr": "Carte postale",
+    "ja": "絵はがき",
+    "ko": "엽서",
+    "pt-BR": "Cartão-postal",
+    "zh-Hans": "明信片",
+    "zh-Hant": "明信片"
+   },
+   "size": 1
+  },
+  {
+   "category": "reading",
+   "id": "map",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gefaltete Karte",
+    "en": "Folded Map",
+    "es": "Mapa doblado",
+    "fr": "Carte pliée",
+    "ja": "地図",
+    "ko": "접힌 지도",
+    "pt-BR": "Mapa dobrado",
+    "zh-Hans": "折叠地图",
+    "zh-Hant": "摺疊地圖"
+   },
+   "size": 2
+  },
+  {
+   "category": "decor",
+   "id": "pillow",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kopfkissen",
+    "en": "Bed Pillow",
+    "es": "Almohada",
+    "fr": "Oreiller",
+    "ja": "まくら",
+    "ko": "베개",
+    "pt-BR": "Travesseiro",
+    "zh-Hans": "枕头",
+    "zh-Hant": "枕頭"
+   },
+   "size": 3
+  },
+  {
+   "category": "decor",
+   "id": "cushion",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Zierkissen",
+    "en": "Throw Cushion",
+    "es": "Cojín",
+    "fr": "Coussin",
+    "ja": "クッション",
+    "ko": "쿠션",
+    "pt-BR": "Almofada",
+    "zh-Hans": "靠垫",
+    "zh-Hant": "抱枕"
+   },
+   "size": 2
+  },
+  {
+   "category": "decor",
+   "id": "folded_blanket",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Gefaltete Decke",
+    "en": "Folded Blanket",
+    "es": "Manta doblada",
+    "fr": "Couverture pliée",
+    "ja": "たたんだ毛布",
+    "ko": "갠 담요",
+    "pt-BR": "Manta dobrada",
+    "zh-Hans": "叠好的毯子",
+    "zh-Hant": "摺好的毯子"
+   },
+   "size": 3
+  },
+  {
+   "category": "decor",
+   "id": "candle",
+   "material": "wax",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kerze",
+    "en": "Candle",
+    "es": "Vela",
+    "fr": "Bougie",
+    "ja": "キャンドル",
+    "ko": "양초",
+    "pt-BR": "Vela",
+    "zh-Hans": "蜡烛",
+    "zh-Hant": "蠟燭"
+   },
+   "size": 1
+  },
+  {
+   "category": "decor",
+   "id": "picture_frame",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Bilderrahmen",
+    "en": "Picture Frame",
+    "es": "Marco de fotos",
+    "fr": "Cadre photo",
+    "ja": "写真立て",
+    "ko": "액자",
+    "pt-BR": "Porta-retrato",
+    "zh-Hans": "相框",
+    "zh-Hant": "相框"
+   },
+   "size": 2
+  },
+  {
+   "category": "decor",
+   "id": "vase",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Vase",
+    "en": "Vase",
+    "es": "Jarrón",
+    "fr": "Vase",
+    "ja": "花瓶",
+    "ko": "꽃병",
+    "pt-BR": "Vaso decorativo",
+    "zh-Hans": "花瓶",
+    "zh-Hant": "花瓶"
+   },
+   "size": 2
+  },
+  {
+   "category": "decor",
+   "id": "coaster",
+   "material": "wood",
+   "materialBinnable": false,
+   "names": {
+    "de": "Untersetzer",
+    "en": "Coaster",
+    "es": "Posavasos",
+    "fr": "Sous-verre",
+    "ja": "コースター",
+    "ko": "컵받침",
+    "pt-BR": "Porta-copos",
+    "zh-Hans": "杯垫",
+    "zh-Hant": "杯墊"
+   },
+   "size": 1
+  },
+  {
+   "category": "decor",
+   "id": "tissue_box",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Taschentuchbox",
+    "en": "Tissue Box",
+    "es": "Caja de pañuelos",
+    "fr": "Boîte de mouchoirs",
+    "ja": "ティッシュ箱",
+    "ko": "티슈 상자",
+    "pt-BR": "Caixa de lenços",
+    "zh-Hans": "纸巾盒",
+    "zh-Hant": "面紙盒"
+   },
+   "size": 2
+  },
+  {
+   "category": "decor",
+   "id": "snow_globe",
+   "material": "glass",
+   "materialBinnable": false,
+   "names": {
+    "de": "Schneekugel",
+    "en": "Snow Globe",
+    "es": "Bola de nieve",
+    "fr": "Boule à neige",
+    "ja": "スノードーム",
+    "ko": "스노볼",
+    "pt-BR": "Globo de neve",
+    "zh-Hans": "雪花水晶球",
+    "zh-Hant": "雪花球"
+   },
+   "size": 1
+  },
+  {
+   "category": "decor",
+   "id": "hourglass",
+   "material": "glass",
+   "materialBinnable": false,
+   "names": {
+    "de": "Sanduhr",
+    "en": "Hourglass",
+    "es": "Reloj de arena",
+    "fr": "Sablier",
+    "ja": "砂時計",
+    "ko": "모래시계",
+    "pt-BR": "Ampulheta",
+    "zh-Hans": "沙漏",
+    "zh-Hant": "沙漏"
+   },
+   "size": 2
+  },
+  {
+   "category": "travel",
+   "id": "key_card",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Hotel-Schlüsselkarte",
+    "en": "Hotel Key Card",
+    "es": "Tarjeta de habitación",
+    "fr": "Carte-clé d'hôtel",
+    "ja": "ホテルのカードキー",
+    "ko": "호텔 카드키",
+    "pt-BR": "Cartão-chave",
+    "zh-Hans": "酒店房卡",
+    "zh-Hant": "飯店房卡"
+   },
+   "size": 1
+  },
+  {
+   "category": "travel",
+   "id": "service_bell",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Empfangsklingel",
+    "en": "Service Bell",
+    "es": "Timbre de recepción",
+    "fr": "Sonnette de comptoir",
+    "ja": "呼び鈴",
+    "ko": "호출 벨",
+    "pt-BR": "Campainha de balcão",
+    "zh-Hans": "服务铃",
+    "zh-Hant": "服務鈴"
+   },
+   "size": 1
+  },
+  {
+   "category": "travel",
+   "id": "luggage_tag",
+   "material": "leather",
+   "materialBinnable": true,
+   "names": {
+    "de": "Kofferanhänger",
+    "en": "Luggage Tag",
+    "es": "Etiqueta de equipaje",
+    "fr": "Étiquette de bagage",
+    "ja": "ネームタグ",
+    "ko": "수하물 태그",
+    "pt-BR": "Etiqueta de bagagem",
+    "zh-Hans": "行李牌",
+    "zh-Hant": "行李吊牌"
+   },
+   "size": 1
+  },
+  {
+   "category": "travel",
+   "id": "door_hanger",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Türanhänger",
+    "en": "Door Hanger",
+    "es": "Cartel de puerta",
+    "fr": "Affichette de porte",
+    "ja": "ドアプレート",
+    "ko": "문고리 안내판",
+    "pt-BR": "Aviso de porta",
+    "zh-Hans": "门挂牌",
+    "zh-Hant": "門把吊牌"
+   },
+   "size": 2
+  },
+  {
+   "category": "travel",
+   "id": "passport",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Reisepass",
+    "en": "Passport",
+    "es": "Pasaporte",
+    "fr": "Passeport",
+    "ja": "パスポート",
+    "ko": "여권",
+    "pt-BR": "Passaporte",
+    "zh-Hans": "护照",
+    "zh-Hant": "護照"
+   },
+   "size": 1
+  },
+  {
+   "category": "travel",
+   "id": "travel_pillow",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Nackenkissen",
+    "en": "Travel Pillow",
+    "es": "Almohada de viaje",
+    "fr": "Coussin de voyage",
+    "ja": "ネックピロー",
+    "ko": "목베개",
+    "pt-BR": "Travesseiro de viagem",
+    "zh-Hans": "旅行颈枕",
+    "zh-Hant": "旅行頸枕"
+   },
+   "size": 2
+  },
+  {
+   "category": "travel",
+   "id": "mini_toiletry",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Reiseflasche",
+    "en": "Travel Toiletry Bottle",
+    "es": "Bote de viaje",
+    "fr": "Flacon de voyage",
+    "ja": "トラベルボトル",
+    "ko": "여행용 용기",
+    "pt-BR": "Frasco de viagem",
+    "zh-Hans": "旅行分装瓶",
+    "zh-Hant": "旅行分裝瓶"
+   },
+   "size": 1
+  },
+  {
+   "category": "outdoor",
+   "id": "lantern",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Campinglaterne",
+    "en": "Camping Lantern",
+    "es": "Farol de camping",
+    "fr": "Lanterne de camping",
+    "ja": "ランタン",
+    "ko": "캠핑 랜턴",
+    "pt-BR": "Lampião",
+    "zh-Hans": "露营灯",
+    "zh-Hant": "露營燈"
+   },
+   "size": 2
+  },
+  {
+   "category": "outdoor",
+   "id": "compass",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Kompass",
+    "en": "Compass",
+    "es": "Brújula",
+    "fr": "Boussole",
+    "ja": "方位磁針",
+    "ko": "나침반",
+    "pt-BR": "Bússola",
+    "zh-Hans": "指南针",
+    "zh-Hant": "指南針"
+   },
+   "size": 1
+  },
+  {
+   "category": "outdoor",
+   "id": "canteen",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Feldflasche",
+    "en": "Canteen",
+    "es": "Cantimplora",
+    "fr": "Gourde militaire",
+    "ja": "水筒（キャンプ用）",
+    "ko": "수통",
+    "pt-BR": "Cantil",
+    "zh-Hans": "军用水壶",
+    "zh-Hant": "行軍水壺"
+   },
+   "size": 2
+  },
+  {
+   "category": "outdoor",
+   "id": "binoculars",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Fernglas",
+    "en": "Binoculars",
+    "es": "Prismáticos",
+    "fr": "Jumelles",
+    "ja": "双眼鏡",
+    "ko": "쌍안경",
+    "pt-BR": "Binóculo",
+    "zh-Hans": "双筒望远镜",
+    "zh-Hant": "雙筒望遠鏡"
+   },
+   "size": 2
+  },
+  {
+   "category": "outdoor",
+   "id": "pinecone",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Tannenzapfen",
+    "en": "Pinecone",
+    "es": "Piña de pino",
+    "fr": "Pomme de pin",
+    "ja": "松ぼっくり",
+    "ko": "솔방울",
+    "pt-BR": "Pinha",
+    "zh-Hans": "松果",
+    "zh-Hant": "松果"
+   },
+   "size": 1
+  },
+  {
+   "category": "outdoor",
+   "id": "matchbox",
+   "material": "paper",
+   "materialBinnable": true,
+   "names": {
+    "de": "Streichholzschachtel",
+    "en": "Matchbox",
+    "es": "Caja de cerillas",
+    "fr": "Boîte d'allumettes",
+    "ja": "マッチ箱",
+    "ko": "성냥갑",
+    "pt-BR": "Caixa de fósforos",
+    "zh-Hans": "火柴盒",
+    "zh-Hant": "火柴盒"
+   },
+   "size": 1
+  },
+  {
+   "category": "outdoor",
+   "id": "firewood",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Holzscheit",
+    "en": "Firewood Log",
+    "es": "Leño",
+    "fr": "Bûche",
+    "ja": "薪",
+    "ko": "장작",
+    "pt-BR": "Lenha",
+    "zh-Hans": "木柴",
+    "zh-Hant": "木柴"
+   },
+   "size": 2
+  },
+  {
+   "category": "outdoor",
+   "id": "multitool",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Taschenmesser",
+    "en": "Pocket Multitool",
+    "es": "Navaja multiusos",
+    "fr": "Couteau multifonction",
+    "ja": "十徳ナイフ",
+    "ko": "맥가이버 칼",
+    "pt-BR": "Canivete multiuso",
+    "zh-Hans": "多功能折刀",
+    "zh-Hant": "多功能折刀"
+   },
+   "size": 1
+  },
+  {
+   "category": "beach",
+   "id": "seashell",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Muschel",
+    "en": "Seashell",
+    "es": "Concha",
+    "fr": "Coquillage",
+    "ja": "貝がら",
+    "ko": "조개껍데기",
+    "pt-BR": "Concha",
+    "zh-Hans": "贝壳",
+    "zh-Hant": "貝殼"
+   },
+   "size": 1
+  },
+  {
+   "category": "beach",
+   "id": "starfish",
+   "material": "natural",
+   "materialBinnable": false,
+   "names": {
+    "de": "Seestern",
+    "en": "Starfish",
+    "es": "Estrella de mar",
+    "fr": "Étoile de mer",
+    "ja": "ヒトデ",
+    "ko": "불가사리",
+    "pt-BR": "Estrela-do-mar",
+    "zh-Hans": "海星",
+    "zh-Hant": "海星"
+   },
+   "size": 1
+  },
+  {
+   "category": "beach",
+   "id": "sunscreen",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Sonnencreme",
+    "en": "Sunscreen",
+    "es": "Protector solar",
+    "fr": "Crème solaire",
+    "ja": "日焼け止め",
+    "ko": "선크림",
+    "pt-BR": "Protetor solar",
+    "zh-Hans": "防晒霜",
+    "zh-Hant": "防曬乳"
+   },
+   "size": 2
+  },
+  {
+   "category": "beach",
+   "id": "sand_bucket",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Sandeimer",
+    "en": "Sand Bucket",
+    "es": "Cubo de playa",
+    "fr": "Seau de plage",
+    "ja": "砂遊びバケツ",
+    "ko": "모래 양동이",
+    "pt-BR": "Baldinho de praia",
+    "zh-Hans": "沙滩桶",
+    "zh-Hant": "沙灘桶"
+   },
+   "size": 2
+  },
+  {
+   "category": "beach",
+   "id": "snorkel_mask",
+   "material": "rubber",
+   "materialBinnable": false,
+   "names": {
+    "de": "Schnorchelmaske",
+    "en": "Snorkel Mask",
+    "es": "Gafas de buceo",
+    "fr": "Masque de plongée",
+    "ja": "シュノーケルマスク",
+    "ko": "스노클 마스크",
+    "pt-BR": "Máscara de mergulho",
+    "zh-Hans": "浮潜面罩",
+    "zh-Hant": "浮潛面罩"
+   },
+   "size": 2
+  },
+  {
+   "category": "beach",
+   "id": "lifebuoy",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Rettungsring",
+    "en": "Lifebuoy",
+    "es": "Salvavidas",
+    "fr": "Bouée de sauvetage",
+    "ja": "浮き輪",
+    "ko": "구명 튜브",
+    "pt-BR": "Boia salva-vidas",
+    "zh-Hans": "救生圈",
+    "zh-Hant": "救生圈"
+   },
+   "size": 3
+  },
+  {
+   "category": "holiday",
+   "id": "ornament",
+   "material": "glass",
+   "materialBinnable": true,
+   "names": {
+    "de": "Christbaumkugel",
+    "en": "Tree Ornament",
+    "es": "Bola de árbol",
+    "fr": "Boule de sapin",
+    "ja": "オーナメント",
+    "ko": "트리 장식볼",
+    "pt-BR": "Bola de árvore",
+    "zh-Hans": "圣诞球",
+    "zh-Hant": "聖誕球"
+   },
+   "size": 1
+  },
+  {
+   "category": "holiday",
+   "id": "candy_cane",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Zuckerstange",
+    "en": "Candy Cane",
+    "es": "Bastón de caramelo",
+    "fr": "Sucre d'orge",
+    "ja": "キャンディケイン",
+    "ko": "지팡이 사탕",
+    "pt-BR": "Bengala doce",
+    "zh-Hans": "拐杖糖",
+    "zh-Hant": "拐杖糖"
+   },
+   "size": 2
+  },
+  {
+   "category": "holiday",
+   "id": "gift_box",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Geschenkbox",
+    "en": "Gift Box",
+    "es": "Caja de regalo",
+    "fr": "Paquet cadeau",
+    "ja": "プレゼントの箱",
+    "ko": "선물 상자",
+    "pt-BR": "Caixa de presente",
+    "zh-Hans": "礼物盒",
+    "zh-Hant": "禮物盒"
+   },
+   "size": 2
+  },
+  {
+   "category": "holiday",
+   "id": "star_topper",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Christbaumspitze",
+    "en": "Star Tree Topper",
+    "es": "Estrella del árbol",
+    "fr": "Étoile de sapin",
+    "ja": "ツリーの星",
+    "ko": "트리 꼭대기 별",
+    "pt-BR": "Estrela de árvore",
+    "zh-Hans": "树顶星",
+    "zh-Hant": "樹頂星"
+   },
+   "size": 2
+  },
+  {
+   "category": "holiday",
+   "id": "stocking",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Weihnachtsstrumpf",
+    "en": "Holiday Stocking",
+    "es": "Calcetín navideño",
+    "fr": "Chaussette de Noël",
+    "ja": "クリスマスの靴下",
+    "ko": "크리스마스 양말",
+    "pt-BR": "Meia natalina",
+    "zh-Hans": "圣诞袜",
+    "zh-Hant": "聖誕襪"
+   },
+   "size": 2
+  },
+  {
+   "category": "holiday",
+   "id": "gingerbread",
+   "material": "food",
+   "materialBinnable": false,
+   "names": {
+    "de": "Lebkuchenmann",
+    "en": "Gingerbread Cookie",
+    "es": "Galleta de jengibre",
+    "fr": "Bonhomme en pain d'épice",
+    "ja": "ジンジャーブレッド",
+    "ko": "진저브레드 쿠키",
+    "pt-BR": "Biscoito de gengibre",
+    "zh-Hans": "姜饼人",
+    "zh-Hant": "薑餅人"
+   },
+   "size": 1
+  },
+  {
+   "category": "holiday",
+   "id": "jingle_bell",
+   "material": "metal",
+   "materialBinnable": true,
+   "names": {
+    "de": "Schelle",
+    "en": "Jingle Bell",
+    "es": "Cascabel",
+    "fr": "Grelot",
+    "ja": "鈴",
+    "ko": "방울",
+    "pt-BR": "Guizo",
+    "zh-Hans": "铃铛",
+    "zh-Hant": "鈴鐺"
+   },
+   "size": 1
+  },
+  {
+   "category": "miniature",
+   "id": "mini_chair",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Puppenstuhl",
+    "en": "Dollhouse Chair",
+    "es": "Silla en miniatura",
+    "fr": "Chaise miniature",
+    "ja": "ミニチュアの椅子",
+    "ko": "미니어처 의자",
+    "pt-BR": "Cadeira em miniatura",
+    "zh-Hans": "迷你椅子",
+    "zh-Hant": "迷你椅子"
+   },
+   "size": 1
+  },
+  {
+   "category": "miniature",
+   "id": "mini_bed",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Puppenbett",
+    "en": "Dollhouse Bed",
+    "es": "Cama en miniatura",
+    "fr": "Lit miniature",
+    "ja": "ミニチュアのベッド",
+    "ko": "미니어처 침대",
+    "pt-BR": "Cama em miniatura",
+    "zh-Hans": "迷你床",
+    "zh-Hant": "迷你床"
+   },
+   "size": 2
+  },
+  {
+   "category": "miniature",
+   "id": "mini_lamp",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Puppenlampe",
+    "en": "Dollhouse Lamp",
+    "es": "Lámpara en miniatura",
+    "fr": "Lampe miniature",
+    "ja": "ミニチュアのランプ",
+    "ko": "미니어처 램프",
+    "pt-BR": "Abajur em miniatura",
+    "zh-Hans": "迷你台灯",
+    "zh-Hant": "迷你檯燈"
+   },
+   "size": 1
+  },
+  {
+   "category": "miniature",
+   "id": "mini_bathtub",
+   "material": "ceramic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Puppenbadewanne",
+    "en": "Dollhouse Bathtub",
+    "es": "Bañera en miniatura",
+    "fr": "Baignoire miniature",
+    "ja": "ミニチュアのバスタブ",
+    "ko": "미니어처 욕조",
+    "pt-BR": "Banheira em miniatura",
+    "zh-Hans": "迷你浴缸",
+    "zh-Hant": "迷你浴缸"
+   },
+   "size": 2
+  },
+  {
+   "category": "miniature",
+   "id": "mini_piano",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Puppenklavier",
+    "en": "Dollhouse Piano",
+    "es": "Piano en miniatura",
+    "fr": "Piano miniature",
+    "ja": "ミニチュアのピアノ",
+    "ko": "미니어처 피아노",
+    "pt-BR": "Piano em miniatura",
+    "zh-Hans": "迷你钢琴",
+    "zh-Hant": "迷你鋼琴"
+   },
+   "size": 2
+  },
+  {
+   "category": "miniature",
+   "id": "mini_sofa",
+   "material": "fabric",
+   "materialBinnable": true,
+   "names": {
+    "de": "Puppensofa",
+    "en": "Dollhouse Sofa",
+    "es": "Sofá en miniatura",
+    "fr": "Canapé miniature",
+    "ja": "ミニチュアのソファ",
+    "ko": "미니어처 소파",
+    "pt-BR": "Sofá em miniatura",
+    "zh-Hans": "迷你沙发",
+    "zh-Hant": "迷你沙發"
+   },
+   "size": 2
+  },
+  {
+   "category": "miniature",
+   "id": "mini_fridge",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Puppenkühlschrank",
+    "en": "Dollhouse Fridge",
+    "es": "Nevera en miniatura",
+    "fr": "Frigo miniature",
+    "ja": "ミニチュアの冷蔵庫",
+    "ko": "미니어처 냉장고",
+    "pt-BR": "Geladeira em miniatura",
+    "zh-Hans": "迷你冰箱",
+    "zh-Hant": "迷你冰箱"
+   },
+   "size": 2
+  },
+  {
+   "category": "laundry",
+   "id": "detergent",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Waschmittel",
+    "en": "Laundry Detergent",
+    "es": "Detergente",
+    "fr": "Lessive",
+    "ja": "洗濯洗剤",
+    "ko": "세탁 세제",
+    "pt-BR": "Sabão líquido",
+    "zh-Hans": "洗衣液",
+    "zh-Hant": "洗衣精"
+   },
+   "size": 2
+  },
+  {
+   "category": "laundry",
+   "id": "clothespin",
+   "material": "wood",
+   "materialBinnable": true,
+   "names": {
+    "de": "Wäscheklammer",
+    "en": "Clothespin",
+    "es": "Pinza de ropa",
+    "fr": "Pince à linge",
+    "ja": "洗濯ばさみ",
+    "ko": "빨래집게",
+    "pt-BR": "Prendedor de roupa",
+    "zh-Hans": "晾衣夹",
+    "zh-Hant": "曬衣夾"
+   },
+   "size": 1
+  },
+  {
+   "category": "laundry",
+   "id": "clothes_iron",
+   "material": "metal",
+   "materialBinnable": false,
+   "names": {
+    "de": "Bügeleisen",
+    "en": "Clothes Iron",
+    "es": "Plancha",
+    "fr": "Fer à repasser",
+    "ja": "アイロン",
+    "ko": "다리미",
+    "pt-BR": "Ferro de passar",
+    "zh-Hans": "熨斗",
+    "zh-Hant": "熨斗"
+   },
+   "size": 2
+  },
+  {
+   "category": "laundry",
+   "id": "lint_roller",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Fusselrolle",
+    "en": "Lint Roller",
+    "es": "Rodillo quitapelusas",
+    "fr": "Rouleau antipeluches",
+    "ja": "粘着クリーナー",
+    "ko": "돌돌이",
+    "pt-BR": "Rolo tira-pelos",
+    "zh-Hans": "粘毛器",
+    "zh-Hant": "黏毛滾輪"
+   },
+   "size": 2
+  },
+  {
+   "category": "laundry",
+   "id": "spray_bottle",
+   "material": "plastic",
+   "materialBinnable": true,
+   "names": {
+    "de": "Sprühflasche",
+    "en": "Spray Bottle",
+    "es": "Pulverizador",
+    "fr": "Vaporisateur",
+    "ja": "霧吹き",
+    "ko": "분무기",
+    "pt-BR": "Borrifador",
+    "zh-Hans": "喷壶",
+    "zh-Hant": "噴霧瓶"
+   },
+   "size": 2
+  },
+  {
+   "category": "laundry",
+   "id": "dryer_sheets",
+   "material": "packaging",
+   "materialBinnable": false,
+   "names": {
+    "de": "Trocknertücher",
+    "en": "Dryer Sheets Box",
+    "es": "Toallitas para secadora",
+    "fr": "Lingettes de séchage",
+    "ja": "乾燥機シート",
+    "ko": "건조기 시트",
+    "pt-BR": "Lenços para secadora",
+    "zh-Hans": "烘衣纸",
+    "zh-Hant": "烘衣紙"
+   },
+   "size": 1
+  }
+ ],
+ "languages": [
+  "en",
+  "es",
+  "fr",
+  "de",
+  "pt-BR",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "zh-Hant"
+ ],
+ "materials": [
+  {
+   "binnable": true,
+   "id": "glass",
+   "names": {
+    "de": "Glas",
+    "en": "Glass",
+    "es": "Vidrio",
+    "fr": "Verre",
+    "ja": "ガラス",
+    "ko": "유리",
+    "pt-BR": "Vidro",
+    "zh-Hans": "玻璃",
+    "zh-Hant": "玻璃"
+   },
+   "sound": "glass"
+  },
+  {
+   "binnable": true,
+   "id": "metal",
+   "names": {
+    "de": "Metall",
+    "en": "Metal",
+    "es": "Metal",
+    "fr": "Métal",
+    "ja": "金属",
+    "ko": "금속",
+    "pt-BR": "Metal",
+    "zh-Hans": "金属",
+    "zh-Hant": "金屬"
+   },
+   "sound": "metal"
+  },
+  {
+   "binnable": true,
+   "id": "plastic",
+   "names": {
+    "de": "Kunststoff",
+    "en": "Plastic",
+    "es": "Plástico",
+    "fr": "Plastique",
+    "ja": "プラスチック",
+    "ko": "플라스틱",
+    "pt-BR": "Plástico",
+    "zh-Hans": "塑料",
+    "zh-Hant": "塑膠"
+   },
+   "sound": "plastic"
+  },
+  {
+   "binnable": true,
+   "id": "fabric",
+   "names": {
+    "de": "Stoff",
+    "en": "Fabric",
+    "es": "Tela",
+    "fr": "Tissu",
+    "ja": "布",
+    "ko": "천",
+    "pt-BR": "Tecido",
+    "zh-Hans": "布料",
+    "zh-Hant": "布料"
+   },
+   "sound": "fabric"
+  },
+  {
+   "binnable": true,
+   "id": "paper",
+   "names": {
+    "de": "Papier",
+    "en": "Paper",
+    "es": "Papel",
+    "fr": "Papier",
+    "ja": "紙",
+    "ko": "종이",
+    "pt-BR": "Papel",
+    "zh-Hans": "纸",
+    "zh-Hant": "紙"
+   },
+   "sound": "paper"
+  },
+  {
+   "binnable": true,
+   "id": "wood",
+   "names": {
+    "de": "Holz",
+    "en": "Wood",
+    "es": "Madera",
+    "fr": "Bois",
+    "ja": "木",
+    "ko": "나무",
+    "pt-BR": "Madeira",
+    "zh-Hans": "木头",
+    "zh-Hant": "木頭"
+   },
+   "sound": "wood"
+  },
+  {
+   "binnable": true,
+   "id": "ceramic",
+   "names": {
+    "de": "Keramik",
+    "en": "Ceramic",
+    "es": "Cerámica",
+    "fr": "Céramique",
+    "ja": "陶器",
+    "ko": "도자기",
+    "pt-BR": "Cerâmica",
+    "zh-Hans": "陶瓷",
+    "zh-Hant": "陶瓷"
+   },
+   "sound": "ceramic"
+  },
+  {
+   "binnable": false,
+   "id": "packaging",
+   "names": {
+    "de": "Verpackung",
+    "en": "Packaging",
+    "es": "Envase",
+    "fr": "Emballage",
+    "ja": "パッケージ",
+    "ko": "포장재",
+    "pt-BR": "Embalagem",
+    "zh-Hans": "包装",
+    "zh-Hant": "包裝"
+   },
+   "sound": "packaging"
+  },
+  {
+   "binnable": false,
+   "id": "food",
+   "names": {
+    "de": "Essen",
+    "en": "Food",
+    "es": "Comida",
+    "fr": "Nourriture",
+    "ja": "食べ物",
+    "ko": "음식",
+    "pt-BR": "Comida",
+    "zh-Hans": "食物",
+    "zh-Hant": "食物"
+   },
+   "sound": "soft"
+  },
+  {
+   "binnable": true,
+   "id": "rubber",
+   "names": {
+    "de": "Gummi",
+    "en": "Rubber",
+    "es": "Goma",
+    "fr": "Caoutchouc",
+    "ja": "ゴム",
+    "ko": "고무",
+    "pt-BR": "Borracha",
+    "zh-Hans": "橡胶",
+    "zh-Hant": "橡膠"
+   },
+   "sound": "rubber"
+  },
+  {
+   "binnable": true,
+   "id": "leather",
+   "names": {
+    "de": "Leder",
+    "en": "Leather",
+    "es": "Cuero",
+    "fr": "Cuir",
+    "ja": "革",
+    "ko": "가죽",
+    "pt-BR": "Couro",
+    "zh-Hans": "皮革",
+    "zh-Hant": "皮革"
+   },
+   "sound": "fabric"
+  },
+  {
+   "binnable": false,
+   "id": "natural",
+   "names": {
+    "de": "Natur",
+    "en": "Natural",
+    "es": "Natural",
+    "fr": "Naturel",
+    "ja": "自然素材",
+    "ko": "천연 소재",
+    "pt-BR": "Natural",
+    "zh-Hans": "天然材料",
+    "zh-Hant": "天然材料"
+   },
+   "sound": "soft"
+  },
+  {
+   "binnable": false,
+   "id": "wax",
+   "names": {
+    "de": "Wachs",
+    "en": "Wax",
+    "es": "Cera",
+    "fr": "Cire",
+    "ja": "ろう",
+    "ko": "왁스",
+    "pt-BR": "Cera",
+    "zh-Hans": "蜡",
+    "zh-Hant": "蠟"
+   },
+   "sound": "soft"
+  },
+  {
+   "binnable": false,
+   "id": "soap",
+   "names": {
+    "de": "Seife",
+    "en": "Soap",
+    "es": "Jabón",
+    "fr": "Savon",
+    "ja": "せっけん",
+    "ko": "비누",
+    "pt-BR": "Sabão",
+    "zh-Hans": "皂",
+    "zh-Hant": "皂"
+   },
+   "sound": "soft"
+  },
+  {
+   "binnable": false,
+   "id": "clay",
+   "names": {
+    "de": "Ton",
+    "en": "Clay",
+    "es": "Arcilla",
+    "fr": "Argile",
+    "ja": "ねんど",
+    "ko": "점토",
+    "pt-BR": "Argila",
+    "zh-Hans": "黏土",
+    "zh-Hant": "黏土"
+   },
+   "sound": "soft"
+  }
+ ],
+ "version": 1
+}

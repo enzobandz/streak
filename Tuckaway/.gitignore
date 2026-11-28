@@ -1,0 +1,9 @@
+Engine/.build/
+Engine/.swiftpm/
+Engine/.campaign.log
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+node_modules/
+.DS_Store
